@@ -2031,6 +2031,14 @@
 "MTL",
 "2026-11-30T21:30:00.000-05:00"
 ],
+"17656389": [
+2.5,
+"NHL",
+"Jacob Fowler",
+"Goals Allowed",
+"MTL",
+"2026-11-30T21:30:00.000-05:00"
+],
 "17647593": [
 2.0,
 "NHL",
@@ -2743,6 +2751,14 @@
 "BOS",
 "2026-12-01T20:00:00.000-05:00"
 ],
+"17673385": [
+0.5,
+"NHL",
+"T.J. Hughes",
+"Points",
+"COL",
+"2026-12-01T20:00:00.000-05:00"
+],
 "17673386": [
 0.5,
 "NHL",
@@ -3359,1053 +3375,2125 @@
 "VGK",
 "2026-12-01T22:00:00.000-05:00"
 ],
-"17664567": [
-1.5,
-"NFL",
-"Sam Martin",
-"Punts Inside 20",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17632978": [
+38.0,
+"NBA",
+"Darius Acuff Jr.",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17664610": [
-1.5,
-"NFL",
-"Riley Dixon",
-"Punts Inside 20",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394897": [
-240.5,
-"NFL",
-"Bryce Young",
-"Pass+Rush Yds",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17371830": [
-235.5,
-"NFL",
-"Bryce Young",
-"Pass Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394886": [
-221.5,
-"NFL",
-"Baker Mayfield",
-"Pass+Rush Yds",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17371831": [
-203.5,
-"NFL",
-"Baker Mayfield",
-"Pass Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424696": [
-107.5,
-"NFL",
-"Bucky Irving",
-"Rush+Rec Yds",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17567992": [
-93.5,
-"NFL",
-"Baker Mayfield",
-"Passer Rating",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17423262": [
-89.5,
-"NFL",
-"Chuba Hubbard",
-"Rush+Rec Yds",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17567991": [
-87.5,
-"NFL",
-"Bryce Young",
-"Passer Rating",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17372078": [
-82.5,
-"NFL",
-"Bucky Irving",
-"Rush Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17372077": [
-65.5,
-"NFL",
-"Chuba Hubbard",
-"Rush Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424831": [
-64.9,
-"NFL",
-"Baker Mayfield",
-"Completion Percentage",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424575": [
-61.2,
-"NFL",
-"Bryce Young",
-"Completion Percentage",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17372157": [
-56.5,
-"NFL",
-"Tetairoa McMillan",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17372158": [
-45.5,
-"NFL",
-"Jalen Coker",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424693": [
-44.5,
-"NFL",
-"Kenny Gainwell",
-"Rush+Rec Yds",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17372159": [
-39.5,
-"NFL",
-"Emeka Egbuka",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394849": [
+"17632975": [
 34.5,
-"NFL",
-"Bryce Young",
-"Longest Completion",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Darius Acuff Jr.",
+"Pts+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394908": [
+"17633208": [
 34.5,
-"NFL",
-"Baker Mayfield",
-"Longest Completion",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Domantas Sabonis",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394788": [
-33.5,
-"NFL",
-"Bryce Young",
-"Pass Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17632927": [
+32.5,
+"NBA",
+"Zion Williamson",
+"Pts+Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394676": [
-28.5,
-"NFL",
-"Baker Mayfield",
-"Pass Attempts",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"17632771": [
+31.0,
+"NBA",
+"Jeremiah Fears",
+"Pts+Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394834": [
-28.5,
-"NFL",
-"Darren Waller",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17632911": [
+29.5,
+"NBA",
+"Darius Acuff Jr.",
+"Pts+Rebs",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394842": [
+"17632934": [
+29.5,
+"NBA",
+"Zion Williamson",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17633226": [
+29.5,
+"NBA",
+"Domantas Sabonis",
+"Pts+Rebs",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632908": [
+27.0,
+"NBA",
+"Zion Williamson",
+"Pts+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632954": [
+26.5,
+"NBA",
+"Darius Acuff Jr.",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632761": [
 25.5,
-"NFL",
-"Cade Otton",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jeremiah Fears",
+"Pts+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394865": [
+"17632751": [
 24.5,
-"NFL",
-"Ted Hurst III",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jeremiah Fears",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394894": [
+"17661769": [
+24.5,
+"NBA",
+"Saddiq Bey",
+"Pts+Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632961": [
 23.5,
-"NFL",
-"Chris Godwin Jr.",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Zion Williamson",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394801": [
-22.5,
-"NFL",
-"Kenny Gainwell",
-"Rush Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"17637923": [
+23.5,
+"NBA",
+"De'Andre Hunter",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17441948": [
-22.5,
-"NFL",
-"Bucky Irving",
-"Rush Yards in First 5 Attempts",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"17638355": [
+23.5,
+"NBA",
+"Darius Acuff Jr.",
+"FG Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394853": [
+"17664589": [
+23.5,
+"NBA",
+"Derik Queen",
+"Pts+Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17637924": [
 21.5,
-"NFL",
-"Tommy Tremble",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Domantas Sabonis",
+"Pts+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394752": [
+"17661779": [
+21.5,
+"NBA",
+"Saddiq Bey",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17633131": [
 20.5,
-"NFL",
-"Tetairoa McMillan",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"De'Andre Hunter",
+"Pts+Rebs",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394866": [
+"17664586": [
 20.5,
-"NFL",
-"Bryce Young",
-"Pass Completions",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Derik Queen",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394773": [
+"17661777": [
 19.5,
-"NFL",
-"Jalen Coker",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jordan Poole",
+"Pts+Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17441944": [
-19.5,
-"NFL",
-"Chuba Hubbard",
-"Rush Yards in First 5 Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394838": [
+"17661783": [
 19.0,
-"NFL",
-"Baker Mayfield",
-"Pass Completions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Saddiq Bey",
+"Pts+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394827": [
+"17632767": [
 18.5,
-"NFL",
-"Bucky Irving",
-"Rush Attempts",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jeremiah Fears",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394839": [
+"17633248": [
 18.5,
-"NFL",
-"Chuba Hubbard",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Domantas Sabonis",
+"Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394699": [
+"17650784": [
+18.5,
+"NBA",
+"De'Andre Hunter",
+"Pts+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661462": [
+18.5,
+"NBA",
+"Keegan Murray",
+"Pts+Rebs",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17664697": [
 17.5,
-"NFL",
-"Bucky Irving",
-"Longest Rush",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jordan Poole",
+"Pts+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394821": [
-17.5,
-"NFL",
-"Emeka Egbuka",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394895": [
-17.5,
-"NFL",
-"Bucky Irving",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424725": [
-17.0,
-"NFL",
-"Bucky Irving",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394687": [
+"17637991": [
 16.5,
-"NFL",
-"Darren Waller",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Domantas Sabonis",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394785": [
+"17661787": [
 16.5,
-"NFL",
-"Chuba Hubbard",
-"Rush Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Saddiq Bey",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394812": [
-16.5,
-"NFL",
-"Kenny Gainwell",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17586883": [
+"17664689": [
 16.0,
-"NFL",
-"Baker Mayfield",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Jordan Poole",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17371816": [
+"17633252": [
 15.5,
-"NFL",
-"Baker Mayfield",
-"Rush Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"De'Andre Hunter",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394690": [
+"17637140": [
 15.5,
-"NFL",
-"Chuba Hubbard",
-"Longest Rush",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Zion Williamson",
+"FG Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394798": [
+"17663485": [
 15.5,
-"NFL",
-"Ted Hurst III",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Malik Monk",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17600805": [
+"17664619": [
 15.5,
-"NFL",
-"Bryce Young",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Derik Queen",
+"Pts+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17423274": [
-15.0,
-"NFL",
-"Chuba Hubbard",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17637907": [
+14.5,
+"NBA",
+"Zion Williamson",
+"Two Pointers Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394743": [
+"17661782": [
+14.5,
+"NBA",
+"Jordan Poole",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663371": [
+14.5,
+"NBA",
+"Precious Achiuwa",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663682": [
+14.5,
+"NBA",
+"Malik Monk",
+"Pts+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17633312": [
+13.5,
+"NBA",
+"Keegan Murray",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661866": [
+13.5,
+"NBA",
+"Saddiq Bey",
+"FG Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17634270": [
+13.0,
+"NBA",
+"Domantas Sabonis",
+"Rebounds",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638044": [
 12.5,
-"NFL",
-"Tommy Tremble",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"De'Andre Hunter",
+"FG Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394779": [
+"17664578": [
 12.5,
-"NFL",
-"Chris Godwin Jr.",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Derik Queen",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17423277": [
-12.0,
-"NFL",
-"Tetairoa McMillan",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17673382": [
+12.5,
+"NBA",
+"Precious Achiuwa",
+"Pts+Rebs",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394747": [
+"17663481": [
 11.5,
-"NFL",
-"Cade Otton",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Emanuel Sharp",
+"Pts+Rebs+Asts",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394737": [
+"17672846": [
+11.5,
+"NBA",
+"Trendon Watford",
+"Pts+Rebs",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632739": [
+11.0,
+"NBA",
+"Jeremiah Fears",
+"Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661949": [
+11.0,
+"NBA",
+"Jordan Poole",
+"FG Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638042": [
 10.5,
-"NFL",
-"Tez Johnson",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Domantas Sabonis",
+"FG Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394858": [
+"17638049": [
 10.5,
-"NFL",
-"Kenny Gainwell",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Keegan Murray",
+"FG Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17394879": [
+"17663492": [
 10.5,
-"NFL",
-"Tez Johnson",
-"Receiving Yards",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Malik Monk",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17423265": [
+"17664599": [
 10.5,
-"NFL",
-"Mitchell Evans",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Derik Queen",
+"Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17569746": [
-10.5,
-"NFL",
-"Tetairoa McMillan",
-"Yards on First Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394666": [
+"17638149": [
 9.5,
-"NFL",
-"Bucky Irving",
-"Longest Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394677": [
-9.5,
-"NFL",
-"Chuba Hubbard",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424570": [
-9.5,
-"NFL",
-"Jalen Coker",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424731": [
-9.5,
-"NFL",
-"Emeka Egbuka",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17438378": [
-9.5,
-"NFL",
-"Kenny Gainwell",
-"Longest Rush",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17444104": [
-9.5,
-"NFL",
-"Baker Mayfield",
-"Longest Rush",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569747": [
-9.5,
-"NFL",
-"Jalen Coker",
-"Yards on First Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569751": [
-9.5,
-"NFL",
-"Emeka Egbuka",
-"Yards on First Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599634": [
-9.5,
-"NFL",
-"Josiah Trotter",
-"Tackles+Ast",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17604261": [
-9.0,
-"NFL",
-"Chase McLaughlin",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17423264": [
-8.5,
-"NFL",
-"John Metchie III",
-"Receiving Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17444099": [
-8.5,
-"NFL",
-"Mitchell Evans",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424797": [
-8.0,
-"NFL",
-"Kenny Gainwell",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599689": [
-8.0,
-"NFL",
-"Tyrel Dodson",
-"Tackles+Ast",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394680": [
-7.5,
-"NFL",
-"Chase McLaughlin",
-"Kicking Points",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17444158": [
-7.5,
-"NFL",
-"John Metchie III",
-"Longest Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565616": [
-7.5,
-"NFL",
-"Tetairoa McMillan",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569750": [
-7.5,
-"NFL",
-"Cade Otton",
-"Yards on First Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17663703": [
-7.5,
-"NFL",
-"Trevor Etienne",
-"Rush Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17666433": [
-7.5,
-"NFL",
-"Ryan Fitzgerald",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424576": [
-6.5,
-"NFL",
-"Bryce Young",
-"Completions in First 10 Pass Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424720": [
-6.5,
-"NFL",
-"Cade Otton",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424834": [
-6.5,
-"NFL",
-"Baker Mayfield",
-"Completions in First 10 Pass Attempts",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424862": [
-6.5,
-"NFL",
-"Darren Waller",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17614950": [
-6.5,
-"NFL",
-"Ryan Fitzgerald",
-"Kicking Points",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424763": [
-6.0,
-"NFL",
-"Chris Godwin Jr.",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424823": [
-6.0,
-"NFL",
-"Ted Hurst III",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565757": [
-6.0,
-"NFL",
-"Emeka Egbuka",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599646": [
-6.0,
-"NFL",
-"Tykee Smith",
-"Tackles+Ast",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599682": [
-6.0,
-"NFL",
-"Zakee Wheatley",
-"Tackles+Ast",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17371815": [
-5.5,
-"NFL",
-"Bryce Young",
-"Rush Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394659": [
-5.5,
-"NFL",
-"Kenny Gainwell",
-"Rush Attempts",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394691": [
-5.5,
-"NFL",
-"Bryce Young",
-"Longest Rush",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17441475": [
-5.5,
-"NFL",
-"Tommy Tremble",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565615": [
-5.5,
-"NFL",
-"Jalen Coker",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569409": [
-5.5,
-"NFL",
-"Bryce Young",
-"Consecutive Pass Completions",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569410": [
-5.5,
-"NFL",
-"Baker Mayfield",
-"Consecutive Pass Completions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599639": [
-5.5,
-"NFL",
-"Alex Anzalone",
-"Tackles+Ast",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17663688": [
-5.5,
-"NFL",
-"Trevor Etienne",
-"Longest Rush",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17599675": [
-5.0,
-"NFL",
-"Tre'von Moehrig",
-"Tackles+Ast",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17441940": [
-4.5,
-"NFL",
-"Bucky Irving",
-"Rush Yards Per Carry",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569748": [
-4.5,
-"NFL",
-"Chuba Hubbard",
-"Yards on First Reception",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17569749": [
-4.5,
-"NFL",
-"Bucky Irving",
-"Yards on First Reception",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17441935": [
-4.0,
-"NFL",
-"Chuba Hubbard",
-"Rush Yards Per Carry",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565755": [
-4.0,
-"NFL",
-"Cade Otton",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565756": [
-4.0,
-"NFL",
-"Chris Godwin Jr.",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17570306": [
-4.0,
-"NFL",
-"Sam Martin",
-"Punts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394648": [
-3.5,
-"NFL",
-"Jalen Coker",
-"Receptions",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424790": [
-3.5,
-"NFL",
-"Tez Johnson",
-"Fantasy Score",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17441961": [
-3.5,
-"NFL",
-"Emeka Egbuka",
-"Receptions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565613": [
-3.5,
-"NFL",
-"Chuba Hubbard",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565614": [
-3.5,
-"NFL",
-"Darren Waller",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565754": [
-3.5,
-"NFL",
-"Bucky Irving",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565758": [
-3.5,
-"NFL",
-"Ted Hurst III",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17654201": [
-3.5,
-"NFL",
-"Bryce Young",
-"Quarters with 25+ Pass Yards",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17424711": [
-3.0,
-"NFL",
-"Mitchell Evans",
-"Fantasy Score",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17492674": [
-3.0,
-"NFL",
-"Bucky Irving",
-"Receptions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565617": [
-3.0,
-"NFL",
-"Tommy Tremble",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17442330": [
-2.5,
-"NFL",
-"Chris Godwin Jr.",
-"Receptions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17444136": [
-2.5,
-"NFL",
-"Darren Waller",
-"Receptions",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17672629": [
-2.5,
-"NFL",
-"Trevor Etienne",
-"Rush Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565619": [
-2.0,
-"NFL",
-"John Metchie III",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565759": [
-2.0,
-"NFL",
-"Tez Johnson",
-"Rec Targets",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17588555": [
-2.0,
-"NFL",
-"Ted Hurst III",
-"Receptions",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17394664": [
-1.5,
-"NFL",
-"Bryce Young",
-"Rush Attempts",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17433884": [
-1.5,
-"NFL",
-"Baker Mayfield",
-"Pass+Rush+Rec TDs",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17433885": [
-1.5,
-"NFL",
-"Bryce Young",
-"Pass+Rush+Rec TDs",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17565618": [
-1.5,
-"NFL",
-"Mitchell Evans",
-"Rec Targets",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
-],
-"17614945": [
-1.5,
-"NFL",
-"Ryan Fitzgerald",
+"NBA",
+"Darius Acuff Jr.",
 "FG Made",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17423025": [
-0.5,
-"NFL",
-"Chuba Hubbard",
-"Anytime TDs",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17638038": [
+9.0,
+"NBA",
+"Darius Acuff Jr.",
+"3-PT Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17444156": [
-0.5,
-"NFL",
-"Bryce Young",
-"INT",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"17638053": [
+9.0,
+"NBA",
+"Domantas Sabonis",
+"Two Pointers Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17510016": [
-0.5,
-"NFL",
-"Baker Mayfield",
-"INT",
-"TB",
-"2026-11-30T20:15:00.000-05:00"
+"17637154": [
+8.0,
+"NBA",
+"Zion Williamson",
+"Free Throws Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
 ],
-"17663696": [
+"17663355": [
+8.0,
+"NBA",
+"Darius Acuff Jr.",
+"Assists",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17665368": [
+8.0,
+"NBA",
+"Derik Queen",
+"Rebounds",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661976": [
+7.5,
+"NBA",
+"Saddiq Bey",
+"Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663377": [
+7.5,
+"NBA",
+"Precious Achiuwa",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663461": [
+7.5,
+"NBA",
+"Emanuel Sharp",
+"Points",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17672842": [
+7.5,
+"NBA",
+"Trendon Watford",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17637155": [
+7.0,
+"NBA",
+"Jeremiah Fears",
+"FG Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638047": [
+6.5,
+"NBA",
+"Domantas Sabonis",
+"FG Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638059": [
+6.5,
+"NBA",
+"De'Andre Hunter",
+"Two Pointers Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661869": [
+6.5,
+"NBA",
+"Saddiq Bey",
+"Two Pointers Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661877": [
+6.5,
+"NBA",
+"Saddiq Bey",
+"3-PT Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663494": [
+6.5,
+"NBA",
+"Precious Achiuwa",
+"FG Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17637147": [
+6.0,
+"NBA",
+"Zion Williamson",
+"Free Throws Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638002": [
+6.0,
+"NBA",
+"De'Andre Hunter",
+"3-PT Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17640919": [
+6.0,
+"NBA",
+"Domantas Sabonis",
+"Two Pointers Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661944": [
+6.0,
+"NBA",
+"Jordan Poole",
+"3-PT Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638041": [
+5.5,
+"NBA",
+"Darius Acuff Jr.",
+"Free Throws Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661875": [
+5.5,
+"NBA",
+"Saddiq Bey",
+"FG Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663500": [
+5.5,
+"NBA",
+"Precious Achiuwa",
+"Two Pointers Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663720": [
+5.5,
+"NBA",
+"Jeremiah Fears",
+"Two Pointers Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17664705": [
+5.5,
+"NBA",
+"Jordan Poole",
+"Rebs+Asts",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17675559": [
+5.5,
+"NBA",
+"Karlo Matković",
+"Points",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17637096": [
+5.0,
+"NBA",
+"Jeremiah Fears",
+"3-PT Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638018": [
+5.0,
+"NBA",
+"De'Andre Hunter",
+"FG Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17640891": [
+5.0,
+"NBA",
+"Keegan Murray",
+"FG Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661959": [
+5.0,
+"NBA",
+"Jordan Poole",
+"Two Pointers Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17633254": [
+4.5,
+"NBA",
+"Keegan Murray",
+"Rebounds",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17633276": [
+4.5,
+"NBA",
+"De'Andre Hunter",
+"Rebounds",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638001": [
+4.5,
+"NBA",
+"Keegan Murray",
+"3-PT Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17640903": [
+4.5,
+"NBA",
+"Darius Acuff Jr.",
+"Free Throws Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661942": [
+4.5,
+"NBA",
+"Jordan Poole",
+"Free Throws Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661958": [
+4.5,
+"NBA",
+"Jordan Poole",
+"FG Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17673041": [
+4.5,
+"NBA",
+"Karlo Matković",
+"Rebounds",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638019": [
+4.0,
+"NBA",
+"De'Andre Hunter",
+"Free Throws Attempted",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17632841": [
+3.5,
+"NBA",
+"Darius Acuff Jr.",
+"Rebounds",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638058": [
+3.5,
+"NBA",
+"Domantas Sabonis",
+"Personal Fouls",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661865": [
+3.5,
+"NBA",
+"Saddiq Bey",
+"Free Throws Attempted",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661962": [
+3.5,
+"NBA",
+"Jordan Poole",
+"Free Throws Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663473": [
+3.5,
+"NBA",
+"Malik Monk",
+"Assists",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663499": [
+3.5,
+"NBA",
+"Precious Achiuwa",
+"FG Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638025": [
+3.0,
+"NBA",
+"De'Andre Hunter",
+"Free Throws Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17638045": [
+3.0,
+"NBA",
+"De'Andre Hunter",
+"Two Pointers Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661483": [
+3.0,
+"NBA",
+"Domantas Sabonis",
+"Free Throws Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661872": [
+3.0,
+"NBA",
+"Saddiq Bey",
+"Free Throws Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661763": [
+2.5,
+"NBA",
+"Saddiq Bey",
+"Assists",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661943": [
+2.5,
+"NBA",
+"Jordan Poole",
+"Two Pointers Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17665531": [
+2.5,
+"NBA",
+"Derik Queen",
+"Assists",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661351": [
+1.5,
+"NBA",
+"Jeremiah Fears",
+"3-PT Made",
+"NOP",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17661373": [
+1.5,
+"NBA",
+"Keegan Murray",
+"3-PT Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663459": [
+1.5,
+"NBA",
+"Emanuel Sharp",
+"3-PT Made",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17663505": [
 0.5,
-"NFL",
-"Trevor Etienne",
-"Receptions",
-"CAR",
-"2026-11-30T20:15:00.000-05:00"
+"NBA",
+"Precious Achiuwa",
+"Steals",
+"SAC",
+"2026-11-30T22:00:00.000-05:00"
+],
+"17649524": [
+43.0,
+"NBA",
+"Darius Acuff Jr.",
+"Fantasy Score",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649534": [
+40.0,
+"NBA",
+"Domantas Sabonis",
+"Fantasy Score",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649522": [
+39.0,
+"NBA",
+"Zion Williamson",
+"Fantasy Score",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649519": [
+38.0,
+"NBA",
+"Jeremiah Fears",
+"Fantasy Score",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649530": [
+27.5,
+"NBA",
+"De'Andre Hunter",
+"Fantasy Score",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17651423": [
+14.0,
+"NBA",
+"Darius Acuff Jr.",
+"Two Pointers Attempted",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649107": [
+11.5,
+"NBA",
+"Darius Acuff Jr.",
+"Rebs+Asts",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649695": [
+9.5,
+"NBA",
+"Domantas Sabonis",
+"Defensive Rebounds",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649106": [
+9.0,
+"NBA",
+"Zion Williamson",
+"Rebs+Asts",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17648072": [
+6.0,
+"NBA",
+"Jeremiah Fears",
+"Assists",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17651378": [
+6.0,
+"NBA",
+"Darius Acuff Jr.",
+"Two Pointers Made",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17651424": [
+6.0,
+"NBA",
+"Keegan Murray",
+"Two Pointers Attempted",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17647930": [
+5.5,
+"NBA",
+"Zion Williamson",
+"Rebounds",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17648073": [
+5.0,
+"NBA",
+"Domantas Sabonis",
+"Assists",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17652013": [
+4.0,
+"NBA",
+"Jeremiah Fears",
+"Free Throws Attempted",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17652015": [
+4.0,
+"NBA",
+"Domantas Sabonis",
+"Free Throws Attempted",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649691": [
+3.5,
+"NBA",
+"Zion Williamson",
+"Defensive Rebounds",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649693": [
+3.5,
+"NBA",
+"Jeremiah Fears",
+"Defensive Rebounds",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17649733": [
+3.5,
+"NBA",
+"Domantas Sabonis",
+"Offensive Rebounds",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17652071": [
+3.0,
+"NBA",
+"Jeremiah Fears",
+"Free Throws Made",
+"NOP",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17650237": [
+0.5,
+"NBA",
+"Domantas Sabonis",
+"Dunks",
+"SAC",
+"2026-11-30T22:10:00.000-05:00"
+],
+"17675416": [
+35.5,
+"NBA",
+"Joel Embiid",
+"Pts+Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675406": [
+33.5,
+"NBA",
+"Tyrese Maxey",
+"Pts+Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675467": [
+32.5,
+"NBA",
+"LeBron James",
+"Pts+Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675402": [
+31.5,
+"NBA",
+"Joel Embiid",
+"Pts+Rebs",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675363": [
+30.5,
+"NBA",
+"Tyrese Maxey",
+"Pts+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675433": [
+30.5,
+"NBA",
+"Ty Jerome",
+"Pts+Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675404": [
+28.5,
+"NBA",
+"Cedric Coward",
+"Pts+Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675451": [
+27.5,
+"NBA",
+"Tyrese Maxey",
+"Pts+Rebs",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675394": [
+26.5,
+"NBA",
+"Joel Embiid",
+"Pts+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675421": [
+26.5,
+"NBA",
+"Ty Jerome",
+"Pts+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675392": [
+25.5,
+"NBA",
+"LeBron James",
+"Pts+Rebs",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675400": [
+25.5,
+"NBA",
+"LeBron James",
+"Pts+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675457": [
+25.5,
+"NBA",
+"Cedric Coward",
+"Pts+Rebs",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675443": [
+24.5,
+"NBA",
+"VJ Edgecombe",
+"Pts+Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675453": [
+24.5,
+"NBA",
+"Ty Jerome",
+"Pts+Rebs",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675465": [
+24.5,
+"NBA",
+"Tyrese Maxey",
+"Points",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675408": [
+22.5,
+"NBA",
+"Joel Embiid",
+"Points",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675391": [
+21.5,
+"NBA",
+"Ty Jerome",
+"Points",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675377": [
+20.5,
+"NBA",
+"Cedric Coward",
+"Pts+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675395": [
+19.5,
+"NBA",
+"VJ Edgecombe",
+"Pts+Rebs",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675439": [
+18.5,
+"NBA",
+"LeBron James",
+"Points",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675469": [
+17.5,
+"NBA",
+"Cedric Coward",
+"Points",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675447": [
+15.5,
+"NBA",
+"Jaylen Wells",
+"Pts+Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675347": [
+13.5,
+"NBA",
+"LeBron James",
+"Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675428": [
+13.5,
+"NBA",
+"VJ Edgecombe",
+"Points",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675336": [
+12.5,
+"NBA",
+"Joel Embiid",
+"Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675384": [
+12.5,
+"NBA",
+"Kris Murray",
+"Pts+Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675409": [
+10.5,
+"NBA",
+"Cedric Coward",
+"Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675422": [
+10.5,
+"NBA",
+"Jaylen Wells",
+"Points",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675436": [
+10.5,
+"NBA",
+"VJ Edgecombe",
+"Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675454": [
+10.5,
+"NBA",
+"Kentavious Caldwell-Pope",
+"Pts+Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675368": [
+8.5,
+"NBA",
+"Ty Jerome",
+"Rebs+Asts",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675434": [
+8.5,
+"NBA",
+"Tyrese Maxey",
+"Rebs+Asts",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675452": [
+8.5,
+"NBA",
+"Joel Embiid",
+"Rebounds",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675332": [
+7.5,
+"NBA",
+"Cedric Coward",
+"Rebounds",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675380": [
+6.5,
+"NBA",
+"LeBron James",
+"Rebounds",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675390": [
+6.5,
+"NBA",
+"LeBron James",
+"Assists",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675424": [
+6.5,
+"NBA",
+"Kentavious Caldwell-Pope",
+"Points",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675459": [
+6.5,
+"NBA",
+"Kris Murray",
+"Points",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675401": [
+5.5,
+"NBA",
+"Tyrese Maxey",
+"Assists",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675415": [
+5.5,
+"NBA",
+"VJ Edgecombe",
+"Rebounds",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675438": [
+4.5,
+"NBA",
+"VJ Edgecombe",
+"Assists",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675328": [
+3.5,
+"NBA",
+"Kris Murray",
+"Rebounds",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675352": [
+3.5,
+"NBA",
+"Joel Embiid",
+"Assists",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675354": [
+2.5,
+"NBA",
+"Tyrese Maxey",
+"3-PT Made",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675387": [
+2.5,
+"NBA",
+"Cedric Coward",
+"Assists",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675396": [
+2.5,
+"NBA",
+"Kentavious Caldwell-Pope",
+"Rebounds",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675411": [
+2.5,
+"NBA",
+"Ty Jerome",
+"3-PT Made",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675326": [
+1.5,
+"NBA",
+"VJ Edgecombe",
+"3-PT Made",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675350": [
+1.5,
+"NBA",
+"Jaylen Wells",
+"3-PT Made",
+"MEM",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675399": [
+1.5,
+"NBA",
+"LeBron James",
+"3-PT Made",
+"PHI",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674861": [
+35.5,
+"NBA",
+"Donovan Mitchell",
+"Pts+Rebs+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674810": [
+31.5,
+"NBA",
+"Donovan Mitchell",
+"Pts+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674865": [
+31.5,
+"NBA",
+"James Harden",
+"Pts+Rebs+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674835": [
+30.5,
+"NBA",
+"Donovan Mitchell",
+"Pts+Rebs",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674792": [
+26.5,
+"NBA",
+"Donovan Mitchell",
+"Points",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674855": [
+26.5,
+"NBA",
+"James Harden",
+"Pts+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674840": [
+24.5,
+"NBA",
+"James Harden",
+"Pts+Rebs",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674848": [
+24.5,
+"NBA",
+"Jarrett Allen",
+"Pts+Rebs+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674795": [
+22.5,
+"NBA",
+"Jarrett Allen",
+"Pts+Rebs",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674830": [
+19.5,
+"NBA",
+"James Harden",
+"Points",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674824": [
+15.5,
+"NBA",
+"Jarrett Allen",
+"Pts+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674796": [
+13.5,
+"NBA",
+"Jarrett Allen",
+"Points",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674772": [
+9.5,
+"NBA",
+"Donovan Mitchell",
+"Rebs+Asts",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674757": [
+2.5,
+"NBA",
+"Donovan Mitchell",
+"3-PT Made",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17674766": [
+2.5,
+"NBA",
+"James Harden",
+"3-PT Made",
+"CLE",
+"2026-12-01T19:00:00.000-05:00"
+],
+"17675701": [
+49.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Pts+Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675723": [
+43.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Pts+Rebs",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675749": [
+39.5,
+"NBA",
+"Jalen Johnson",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675620": [
+36.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Pts+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675614": [
+35.5,
+"NBA",
+"Bam Adebayo",
+"Pts+Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675750": [
+31.5,
+"NBA",
+"Jalen Johnson",
+"Pts+Rebs",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675757": [
+31.5,
+"NBA",
+"Bam Adebayo",
+"Pts+Rebs",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675758": [
+30.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Points",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675602": [
+29.5,
+"NBA",
+"Jalen Johnson",
+"Pts+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675683": [
+28.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675706": [
+27.5,
+"NBA",
+"Davion Mitchell",
+"Pts+Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675613": [
+26.5,
+"NBA",
+"Onyeka Okongwu",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675688": [
+25.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Rebs",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675696": [
+25.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675754": [
+25.5,
+"NBA",
+"Bam Adebayo",
+"Pts+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675621": [
+24.5,
+"NBA",
+"Dyson Daniels",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675738": [
+24.5,
+"NBA",
+"Davion Mitchell",
+"Pts+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675684": [
+23.5,
+"NBA",
+"Onyeka Okongwu",
+"Pts+Rebs",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675763": [
+22.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Points",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675718": [
+21.5,
+"NBA",
+"Jalen Johnson",
+"Points",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675727": [
+21.5,
+"NBA",
+"Bam Adebayo",
+"Points",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675702": [
+20.5,
+"NBA",
+"Klay Thompson",
+"Pts+Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675730": [
+20.5,
+"NBA",
+"Pelle Larsson",
+"Pts+Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675603": [
+18.5,
+"NBA",
+"Kingston Flemings",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675616": [
+18.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675671": [
+17.5,
+"NBA",
+"Jalen Johnson",
+"Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675666": [
+14.5,
+"NBA",
+"Onyeka Okongwu",
+"Points",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675677": [
+14.5,
+"NBA",
+"Klay Thompson",
+"Points",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675698": [
+14.5,
+"NBA",
+"Luguentz Dort",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675766": [
+14.5,
+"NBA",
+"Davion Mitchell",
+"Points",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675619": [
+13.5,
+"NBA",
+"Bam Adebayo",
+"Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675724": [
+13.5,
+"NBA",
+"Dyson Daniels",
+"Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675658": [
+12.5,
+"NBA",
+"Davion Mitchell",
+"Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675668": [
+12.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Rebounds",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675695": [
+12.5,
+"NBA",
+"Pelle Larsson",
+"Points",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675660": [
+11.5,
+"NBA",
+"Onyeka Okongwu",
+"Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675733": [
+10.5,
+"NBA",
+"Kingston Flemings",
+"Points",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675739": [
+10.5,
+"NBA",
+"Dyson Daniels",
+"Points",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675649": [
+9.5,
+"NBA",
+"Jalen Johnson",
+"Rebounds",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675652": [
+9.5,
+"NBA",
+"Bam Adebayo",
+"Rebounds",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675675": [
+9.5,
+"NBA",
+"Davion Mitchell",
+"Assists",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675692": [
+8.5,
+"NBA",
+"Onyeka Okongwu",
+"Rebounds",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675653": [
+7.5,
+"NBA",
+"Pelle Larsson",
+"Rebs+Asts",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675674": [
+7.5,
+"NBA",
+"Kingston Flemings",
+"Rebs+Asts",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675705": [
+7.5,
+"NBA",
+"Dyson Daniels",
+"Rebounds",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675719": [
+7.5,
+"NBA",
+"Jalen Johnson",
+"Assists",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675637": [
+5.5,
+"NBA",
+"Dyson Daniels",
+"Assists",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675735": [
+5.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Assists",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675654": [
+4.5,
+"NBA",
+"Kingston Flemings",
+"Assists",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675638": [
+3.5,
+"NBA",
+"Bam Adebayo",
+"Assists",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675656": [
+3.5,
+"NBA",
+"Pelle Larsson",
+"Assists",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675689": [
+3.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"3-PT Made",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675693": [
+3.5,
+"NBA",
+"Luguentz Dort",
+"Rebounds",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675707": [
+3.5,
+"NBA",
+"Klay Thompson",
+"3-PT Made",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675716": [
+3.5,
+"NBA",
+"Kingston Flemings",
+"Rebounds",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675753": [
+3.5,
+"NBA",
+"Pelle Larsson",
+"Rebounds",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675882": [
+3.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Turnovers",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675639": [
+2.5,
+"NBA",
+"Giannis Antetokounmpo",
+"Blks+Stls",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675680": [
+2.5,
+"NBA",
+"Klay Thompson",
+"Assists",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675690": [
+2.5,
+"NBA",
+"Onyeka Okongwu",
+"Assists",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675709": [
+2.5,
+"NBA",
+"Klay Thompson",
+"Rebounds",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675714": [
+2.5,
+"NBA",
+"Bam Adebayo",
+"Blks+Stls",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675741": [
+2.5,
+"NBA",
+"Davion Mitchell",
+"Rebounds",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675746": [
+2.5,
+"NBA",
+"Dyson Daniels",
+"Blks+Stls",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675755": [
+1.5,
+"NBA",
+"Luguentz Dort",
+"3-PT Made",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675900": [
+1.5,
+"NBA",
+"Onyeka Okongwu",
+"Blks+Stls",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675694": [
+0.5,
+"NBA",
+"Giannis Antetokounmpo",
+"3-PT Made",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675893": [
+0.5,
+"NBA",
+"Klay Thompson",
+"Blocked Shots",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675932": [
+0.5,
+"NBA",
+"Onyeka Okongwu",
+"Blocked Shots",
+"ATL",
+"2026-12-01T19:30:00.000-05:00"
+],
+"17675939": [
+0.5,
+"NBA",
+"Klay Thompson",
+"Steals",
+"MIA",
+"2026-12-01T19:30:00.000-05:00"
 ],
 "17658808": [
 0.5,
@@ -4456,7 +5544,7 @@
 "2026-12-03T20:15:00.000-05:00"
 ],
 "17629807": [
-91.5,
+92.5,
 "NFL",
 "Blake Corum",
 "Rush+Rec Yds",
@@ -4472,7 +5560,7 @@
 "2026-12-03T20:15:00.000-05:00"
 ],
 "17590910": [
-71.5,
+72.5,
 "NFL",
 "Blake Corum",
 "Rush Yards",
@@ -4520,7 +5608,7 @@
 "2026-12-03T20:15:00.000-05:00"
 ],
 "17590914": [
-41.5,
+40.5,
 "NFL",
 "Kyren Williams",
 "Rush Yards",
@@ -5760,7 +6848,7 @@
 "2026-12-06T13:00:00.000-05:00"
 ],
 "17656886": [
-200.5,
+202.5,
 "NFL",
 "Shedeur Sanders",
 "Pass Yards",
@@ -6112,7 +7200,7 @@
 "2026-12-06T13:00:00.000-05:00"
 ],
 "17661676": [
-224.5,
+226.5,
 "NFL",
 "J.J. McCarthy",
 "Pass+Rush Yds",
@@ -6239,6 +7327,14 @@
 "NYG",
 "2026-12-06T13:00:00.000-05:00"
 ],
+"17661683": [
+16.5,
+"NFL",
+"Darnell Mooney",
+"Receiving Yards",
+"NYG",
+"2026-12-06T13:00:00.000-05:00"
+],
 "17656866": [
 15.5,
 "NFL",
@@ -6247,16 +7343,8 @@
 "NYG",
 "2026-12-06T13:00:00.000-05:00"
 ],
-"17661683": [
-15.5,
-"NFL",
-"Darnell Mooney",
-"Receiving Yards",
-"NYG",
-"2026-12-06T13:00:00.000-05:00"
-],
 "17661677": [
-11.5,
+12.5,
 "NFL",
 "Darnell Mooney",
 "Longest Reception",
@@ -7375,1718 +8463,6 @@
 "SEA",
 "2026-12-07T20:15:00.000-05:00"
 ],
-"17660733": [
-3.0,
-"SOCCER",
-"Lio Rothenhagen",
-"Goalie Saves",
-"Holstein",
-"2026-12-01T12:00:00.000-05:00"
-],
-"17660732": [
-2.5,
-"SOCCER",
-"Ron-Robert Zieler",
-"Goalie Saves",
-"Köln",
-"2026-12-01T12:00:00.000-05:00"
-],
-"17660735": [
-4.0,
-"SOCCER",
-"Lennart Grill",
-"Goalie Saves",
-"Dresden",
-"2026-12-01T12:00:00.000-05:00"
-],
-"17660734": [
-2.0,
-"SOCCER",
-"Fabian Bredlow",
-"Goalie Saves",
-"Stuttgart",
-"2026-12-01T12:00:00.000-05:00"
-],
-"17660739": [
-4.0,
-"SOCCER",
-"Marius Gersbeck",
-"Goalie Saves",
-"Hertha",
-"2026-12-01T14:45:00.000-05:00"
-],
-"17660738": [
-2.0,
-"SOCCER",
-"Jonas Urbig",
-"Goalie Saves",
-"FC Bayern",
-"2026-12-01T14:45:00.000-05:00"
-],
-"17660737": [
-3.5,
-"SOCCER",
-"Marcel Schuhen",
-"Goalie Saves",
-"Darmstadt",
-"2026-12-01T14:45:00.000-05:00"
-],
-"17660736": [
-2.5,
-"SOCCER",
-"Daniel Batz",
-"Goalie Saves",
-"M'gladbach",
-"2026-12-01T14:45:00.000-05:00"
-],
-"17661092": [
-40.5,
-"SOCCER",
-"Andy Diouf",
-"Passes Attempted",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17661099": [
-17.5,
-"SOCCER",
-"Mikael Ellertsson",
-"Passes Attempted",
-"Genoa",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660752": [
-10.5,
-"SOCCER",
-"Ivan Provedel",
-"Goalie Fantasy Score",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660754": [
-9.5,
-"SOCCER",
-"Franz Stolz",
-"Goalie Fantasy Score",
-"Genoa",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660755": [
-9.5,
-"SOCCER",
-"Justin Bijlow",
-"Goalie Fantasy Score",
-"Genoa",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660748": [
-4.0,
-"SOCCER",
-"Franz Stolz",
-"Goalie Saves",
-"Genoa",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660751": [
-4.0,
-"SOCCER",
-"Justin Bijlow",
-"Goalie Saves",
-"Genoa",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660762": [
-4.0,
-"SOCCER",
-"Francesco Pio Esposito",
-"Shots",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660749": [
-2.0,
-"SOCCER",
-"Ivan Provedel",
-"Goalie Saves",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17660756": [
-2.0,
-"SOCCER",
-"Lautaro Martínez",
-"Shots On Target",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17610126": [
-4.5,
-"SOCCER",
-"Lautaro Martínez",
-"Shots",
-"Inter",
-"2026-12-01T15:00:00.000-05:00"
-],
-"17661492": [
-2.0,
-"SOCCER",
-"Robert Sánchez",
-"Goalie Saves",
-"Como",
-"2026-12-02T15:00:00.000-05:00"
-],
-"17632978": [
-38.0,
-"NBA",
-"Darius Acuff Jr.",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632975": [
-34.5,
-"NBA",
-"Darius Acuff Jr.",
-"Pts+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633208": [
-34.5,
-"NBA",
-"Domantas Sabonis",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632927": [
-32.5,
-"NBA",
-"Zion Williamson",
-"Pts+Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632771": [
-31.0,
-"NBA",
-"Jeremiah Fears",
-"Pts+Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632911": [
-29.5,
-"NBA",
-"Darius Acuff Jr.",
-"Pts+Rebs",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632934": [
-29.5,
-"NBA",
-"Zion Williamson",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633226": [
-29.5,
-"NBA",
-"Domantas Sabonis",
-"Pts+Rebs",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632908": [
-27.0,
-"NBA",
-"Zion Williamson",
-"Pts+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632954": [
-26.5,
-"NBA",
-"Darius Acuff Jr.",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632761": [
-25.5,
-"NBA",
-"Jeremiah Fears",
-"Pts+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632751": [
-24.5,
-"NBA",
-"Jeremiah Fears",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661769": [
-24.5,
-"NBA",
-"Saddiq Bey",
-"Pts+Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632961": [
-23.5,
-"NBA",
-"Zion Williamson",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637923": [
-23.5,
-"NBA",
-"De'Andre Hunter",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638355": [
-23.5,
-"NBA",
-"Darius Acuff Jr.",
-"FG Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664589": [
-23.5,
-"NBA",
-"Derik Queen",
-"Pts+Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637924": [
-21.5,
-"NBA",
-"Domantas Sabonis",
-"Pts+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661779": [
-21.5,
-"NBA",
-"Saddiq Bey",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633131": [
-20.5,
-"NBA",
-"De'Andre Hunter",
-"Pts+Rebs",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664586": [
-20.5,
-"NBA",
-"Derik Queen",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661777": [
-19.5,
-"NBA",
-"Jordan Poole",
-"Pts+Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661783": [
-19.0,
-"NBA",
-"Saddiq Bey",
-"Pts+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632767": [
-18.5,
-"NBA",
-"Jeremiah Fears",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633248": [
-18.5,
-"NBA",
-"Domantas Sabonis",
-"Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17650784": [
-18.5,
-"NBA",
-"De'Andre Hunter",
-"Pts+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661462": [
-18.5,
-"NBA",
-"Keegan Murray",
-"Pts+Rebs",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664697": [
-17.5,
-"NBA",
-"Jordan Poole",
-"Pts+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637991": [
-16.5,
-"NBA",
-"Domantas Sabonis",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661787": [
-16.5,
-"NBA",
-"Saddiq Bey",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664689": [
-16.0,
-"NBA",
-"Jordan Poole",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633252": [
-15.5,
-"NBA",
-"De'Andre Hunter",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637140": [
-15.5,
-"NBA",
-"Zion Williamson",
-"FG Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663485": [
-15.5,
-"NBA",
-"Malik Monk",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664619": [
-15.5,
-"NBA",
-"Derik Queen",
-"Pts+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661782": [
-14.5,
-"NBA",
-"Jordan Poole",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663371": [
-14.5,
-"NBA",
-"Precious Achiuwa",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663682": [
-14.5,
-"NBA",
-"Malik Monk",
-"Pts+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637907": [
-14.0,
-"NBA",
-"Zion Williamson",
-"Two Pointers Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633312": [
-13.5,
-"NBA",
-"Keegan Murray",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661866": [
-13.5,
-"NBA",
-"Saddiq Bey",
-"FG Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17634270": [
-13.0,
-"NBA",
-"Domantas Sabonis",
-"Rebounds",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663481": [
-12.5,
-"NBA",
-"Emanuel Sharp",
-"Pts+Rebs+Asts",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664578": [
-12.5,
-"NBA",
-"Derik Queen",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17673382": [
-12.5,
-"NBA",
-"Precious Achiuwa",
-"Pts+Rebs",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638044": [
-12.0,
-"NBA",
-"De'Andre Hunter",
-"FG Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17672846": [
-11.5,
-"NBA",
-"Trendon Watford",
-"Pts+Rebs",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632739": [
-11.0,
-"NBA",
-"Jeremiah Fears",
-"Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661949": [
-11.0,
-"NBA",
-"Jordan Poole",
-"FG Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638042": [
-10.5,
-"NBA",
-"Domantas Sabonis",
-"FG Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638049": [
-10.5,
-"NBA",
-"Keegan Murray",
-"FG Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663492": [
-10.5,
-"NBA",
-"Malik Monk",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664599": [
-10.5,
-"NBA",
-"Derik Queen",
-"Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638149": [
-9.5,
-"NBA",
-"Darius Acuff Jr.",
-"FG Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638038": [
-9.0,
-"NBA",
-"Darius Acuff Jr.",
-"3-PT Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638053": [
-9.0,
-"NBA",
-"Domantas Sabonis",
-"Two Pointers Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637154": [
-8.0,
-"NBA",
-"Zion Williamson",
-"Free Throws Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663355": [
-8.0,
-"NBA",
-"Darius Acuff Jr.",
-"Assists",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17665368": [
-8.0,
-"NBA",
-"Derik Queen",
-"Rebounds",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661976": [
-7.5,
-"NBA",
-"Saddiq Bey",
-"Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663377": [
-7.5,
-"NBA",
-"Precious Achiuwa",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663461": [
-7.5,
-"NBA",
-"Emanuel Sharp",
-"Points",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17672842": [
-7.5,
-"NBA",
-"Trendon Watford",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637155": [
-7.0,
-"NBA",
-"Jeremiah Fears",
-"FG Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638047": [
-6.5,
-"NBA",
-"Domantas Sabonis",
-"FG Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661869": [
-6.5,
-"NBA",
-"Saddiq Bey",
-"Two Pointers Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661877": [
-6.5,
-"NBA",
-"Saddiq Bey",
-"3-PT Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663494": [
-6.5,
-"NBA",
-"Precious Achiuwa",
-"FG Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637147": [
-6.0,
-"NBA",
-"Zion Williamson",
-"Free Throws Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638002": [
-6.0,
-"NBA",
-"De'Andre Hunter",
-"3-PT Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638059": [
-6.0,
-"NBA",
-"De'Andre Hunter",
-"Two Pointers Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17640919": [
-6.0,
-"NBA",
-"Domantas Sabonis",
-"Two Pointers Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638041": [
-5.5,
-"NBA",
-"Darius Acuff Jr.",
-"Free Throws Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661875": [
-5.5,
-"NBA",
-"Saddiq Bey",
-"FG Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661944": [
-5.5,
-"NBA",
-"Jordan Poole",
-"3-PT Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663500": [
-5.5,
-"NBA",
-"Precious Achiuwa",
-"Two Pointers Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663720": [
-5.5,
-"NBA",
-"Jeremiah Fears",
-"Two Pointers Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17664705": [
-5.5,
-"NBA",
-"Jordan Poole",
-"Rebs+Asts",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17675559": [
-5.5,
-"NBA",
-"Karlo Matković",
-"Points",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17637096": [
-5.0,
-"NBA",
-"Jeremiah Fears",
-"3-PT Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638018": [
-5.0,
-"NBA",
-"De'Andre Hunter",
-"FG Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17640891": [
-5.0,
-"NBA",
-"Keegan Murray",
-"FG Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661959": [
-5.0,
-"NBA",
-"Jordan Poole",
-"Two Pointers Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633254": [
-4.5,
-"NBA",
-"Keegan Murray",
-"Rebounds",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17633276": [
-4.5,
-"NBA",
-"De'Andre Hunter",
-"Rebounds",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638001": [
-4.5,
-"NBA",
-"Keegan Murray",
-"3-PT Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17640903": [
-4.5,
-"NBA",
-"Darius Acuff Jr.",
-"Free Throws Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661942": [
-4.5,
-"NBA",
-"Jordan Poole",
-"Free Throws Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661958": [
-4.5,
-"NBA",
-"Jordan Poole",
-"FG Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17673041": [
-4.5,
-"NBA",
-"Karlo Matković",
-"Rebounds",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638019": [
-4.0,
-"NBA",
-"De'Andre Hunter",
-"Free Throws Attempted",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17632841": [
-3.5,
-"NBA",
-"Darius Acuff Jr.",
-"Rebounds",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638058": [
-3.5,
-"NBA",
-"Domantas Sabonis",
-"Personal Fouls",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661865": [
-3.5,
-"NBA",
-"Saddiq Bey",
-"Free Throws Attempted",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661962": [
-3.5,
-"NBA",
-"Jordan Poole",
-"Free Throws Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663473": [
-3.5,
-"NBA",
-"Malik Monk",
-"Assists",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663499": [
-3.5,
-"NBA",
-"Precious Achiuwa",
-"FG Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17638025": [
-3.0,
-"NBA",
-"De'Andre Hunter",
-"Free Throws Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661483": [
-3.0,
-"NBA",
-"Domantas Sabonis",
-"Free Throws Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661872": [
-3.0,
-"NBA",
-"Saddiq Bey",
-"Free Throws Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661763": [
-2.5,
-"NBA",
-"Saddiq Bey",
-"Assists",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661943": [
-2.5,
-"NBA",
-"Jordan Poole",
-"Two Pointers Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17665531": [
-2.5,
-"NBA",
-"Derik Queen",
-"Assists",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661351": [
-1.5,
-"NBA",
-"Jeremiah Fears",
-"3-PT Made",
-"NOP",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17661373": [
-1.5,
-"NBA",
-"Keegan Murray",
-"3-PT Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663459": [
-1.5,
-"NBA",
-"Emanuel Sharp",
-"3-PT Made",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17663505": [
-0.5,
-"NBA",
-"Precious Achiuwa",
-"Steals",
-"SAC",
-"2026-11-30T22:00:00.000-05:00"
-],
-"17649524": [
-43.0,
-"NBA",
-"Darius Acuff Jr.",
-"Fantasy Score",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649534": [
-40.0,
-"NBA",
-"Domantas Sabonis",
-"Fantasy Score",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649522": [
-38.5,
-"NBA",
-"Zion Williamson",
-"Fantasy Score",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649519": [
-38.0,
-"NBA",
-"Jeremiah Fears",
-"Fantasy Score",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649530": [
-27.5,
-"NBA",
-"De'Andre Hunter",
-"Fantasy Score",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17651423": [
-14.0,
-"NBA",
-"Darius Acuff Jr.",
-"Two Pointers Attempted",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649107": [
-11.5,
-"NBA",
-"Darius Acuff Jr.",
-"Rebs+Asts",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649695": [
-9.5,
-"NBA",
-"Domantas Sabonis",
-"Defensive Rebounds",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649106": [
-9.0,
-"NBA",
-"Zion Williamson",
-"Rebs+Asts",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17648072": [
-6.0,
-"NBA",
-"Jeremiah Fears",
-"Assists",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17651378": [
-6.0,
-"NBA",
-"Darius Acuff Jr.",
-"Two Pointers Made",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17651424": [
-6.0,
-"NBA",
-"Keegan Murray",
-"Two Pointers Attempted",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17647930": [
-5.5,
-"NBA",
-"Zion Williamson",
-"Rebounds",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17648073": [
-5.0,
-"NBA",
-"Domantas Sabonis",
-"Assists",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17652013": [
-4.0,
-"NBA",
-"Jeremiah Fears",
-"Free Throws Attempted",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17652015": [
-4.0,
-"NBA",
-"Domantas Sabonis",
-"Free Throws Attempted",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649691": [
-3.5,
-"NBA",
-"Zion Williamson",
-"Defensive Rebounds",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649693": [
-3.5,
-"NBA",
-"Jeremiah Fears",
-"Defensive Rebounds",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17649733": [
-3.5,
-"NBA",
-"Domantas Sabonis",
-"Offensive Rebounds",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17652071": [
-3.0,
-"NBA",
-"Jeremiah Fears",
-"Free Throws Made",
-"NOP",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17650237": [
-0.5,
-"NBA",
-"Domantas Sabonis",
-"Dunks",
-"SAC",
-"2026-11-30T22:10:00.000-05:00"
-],
-"17675416": [
-35.5,
-"NBA",
-"Joel Embiid",
-"Pts+Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675406": [
-33.5,
-"NBA",
-"Tyrese Maxey",
-"Pts+Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675467": [
-32.5,
-"NBA",
-"LeBron James",
-"Pts+Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675402": [
-31.5,
-"NBA",
-"Joel Embiid",
-"Pts+Rebs",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675363": [
-30.5,
-"NBA",
-"Tyrese Maxey",
-"Pts+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675433": [
-30.5,
-"NBA",
-"Ty Jerome",
-"Pts+Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675404": [
-28.5,
-"NBA",
-"Cedric Coward",
-"Pts+Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675451": [
-27.5,
-"NBA",
-"Tyrese Maxey",
-"Pts+Rebs",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675394": [
-26.5,
-"NBA",
-"Joel Embiid",
-"Pts+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675421": [
-26.5,
-"NBA",
-"Ty Jerome",
-"Pts+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675392": [
-25.5,
-"NBA",
-"LeBron James",
-"Pts+Rebs",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675400": [
-25.5,
-"NBA",
-"LeBron James",
-"Pts+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675457": [
-25.5,
-"NBA",
-"Cedric Coward",
-"Pts+Rebs",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675443": [
-24.5,
-"NBA",
-"VJ Edgecombe",
-"Pts+Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675453": [
-24.5,
-"NBA",
-"Ty Jerome",
-"Pts+Rebs",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675465": [
-24.5,
-"NBA",
-"Tyrese Maxey",
-"Points",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675408": [
-22.5,
-"NBA",
-"Joel Embiid",
-"Points",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675391": [
-21.5,
-"NBA",
-"Ty Jerome",
-"Points",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675377": [
-20.5,
-"NBA",
-"Cedric Coward",
-"Pts+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675395": [
-19.5,
-"NBA",
-"VJ Edgecombe",
-"Pts+Rebs",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675439": [
-18.5,
-"NBA",
-"LeBron James",
-"Points",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675469": [
-17.5,
-"NBA",
-"Cedric Coward",
-"Points",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675447": [
-15.5,
-"NBA",
-"Jaylen Wells",
-"Pts+Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675347": [
-13.5,
-"NBA",
-"LeBron James",
-"Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675428": [
-13.5,
-"NBA",
-"VJ Edgecombe",
-"Points",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675336": [
-12.5,
-"NBA",
-"Joel Embiid",
-"Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675384": [
-12.5,
-"NBA",
-"Kris Murray",
-"Pts+Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675409": [
-10.5,
-"NBA",
-"Cedric Coward",
-"Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675422": [
-10.5,
-"NBA",
-"Jaylen Wells",
-"Points",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675436": [
-10.5,
-"NBA",
-"VJ Edgecombe",
-"Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675454": [
-10.5,
-"NBA",
-"Kentavious Caldwell-Pope",
-"Pts+Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675368": [
-8.5,
-"NBA",
-"Ty Jerome",
-"Rebs+Asts",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675434": [
-8.5,
-"NBA",
-"Tyrese Maxey",
-"Rebs+Asts",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675452": [
-8.5,
-"NBA",
-"Joel Embiid",
-"Rebounds",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675332": [
-7.5,
-"NBA",
-"Cedric Coward",
-"Rebounds",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675380": [
-6.5,
-"NBA",
-"LeBron James",
-"Rebounds",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675390": [
-6.5,
-"NBA",
-"LeBron James",
-"Assists",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675424": [
-6.5,
-"NBA",
-"Kentavious Caldwell-Pope",
-"Points",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675459": [
-6.5,
-"NBA",
-"Kris Murray",
-"Points",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675401": [
-5.5,
-"NBA",
-"Tyrese Maxey",
-"Assists",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675415": [
-5.5,
-"NBA",
-"VJ Edgecombe",
-"Rebounds",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675438": [
-4.5,
-"NBA",
-"VJ Edgecombe",
-"Assists",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675328": [
-3.5,
-"NBA",
-"Kris Murray",
-"Rebounds",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675352": [
-3.5,
-"NBA",
-"Joel Embiid",
-"Assists",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675354": [
-2.5,
-"NBA",
-"Tyrese Maxey",
-"3-PT Made",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675387": [
-2.5,
-"NBA",
-"Cedric Coward",
-"Assists",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675396": [
-2.5,
-"NBA",
-"Kentavious Caldwell-Pope",
-"Rebounds",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675411": [
-2.5,
-"NBA",
-"Ty Jerome",
-"3-PT Made",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675326": [
-1.5,
-"NBA",
-"VJ Edgecombe",
-"3-PT Made",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675350": [
-1.5,
-"NBA",
-"Jaylen Wells",
-"3-PT Made",
-"MEM",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17675399": [
-1.5,
-"NBA",
-"LeBron James",
-"3-PT Made",
-"PHI",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674861": [
-35.5,
-"NBA",
-"Donovan Mitchell",
-"Pts+Rebs+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674810": [
-31.5,
-"NBA",
-"Donovan Mitchell",
-"Pts+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674865": [
-31.5,
-"NBA",
-"James Harden",
-"Pts+Rebs+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674835": [
-30.5,
-"NBA",
-"Donovan Mitchell",
-"Pts+Rebs",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674792": [
-26.5,
-"NBA",
-"Donovan Mitchell",
-"Points",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674855": [
-26.5,
-"NBA",
-"James Harden",
-"Pts+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674840": [
-24.5,
-"NBA",
-"James Harden",
-"Pts+Rebs",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674848": [
-24.5,
-"NBA",
-"Jarrett Allen",
-"Pts+Rebs+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674795": [
-22.5,
-"NBA",
-"Jarrett Allen",
-"Pts+Rebs",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674830": [
-19.5,
-"NBA",
-"James Harden",
-"Points",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674824": [
-15.5,
-"NBA",
-"Jarrett Allen",
-"Pts+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674796": [
-13.5,
-"NBA",
-"Jarrett Allen",
-"Points",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674772": [
-9.5,
-"NBA",
-"Donovan Mitchell",
-"Rebs+Asts",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674757": [
-2.5,
-"NBA",
-"Donovan Mitchell",
-"3-PT Made",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
-"17674766": [
-2.5,
-"NBA",
-"James Harden",
-"3-PT Made",
-"CLE",
-"2026-12-01T19:00:00.000-05:00"
-],
 "17666023": [
 249.5,
 "CFB",
@@ -9167,14 +8543,6 @@
 "LIB",
 "2026-12-04T18:00:00.000-05:00"
 ],
-"17654964": [
-28.5,
-"CFB",
-"Darius Cannon",
-"Receiving Yards",
-"JVST",
-"2026-12-04T18:00:00.000-05:00"
-],
 "17654994": [
 28.5,
 "CFB",
@@ -9205,6 +8573,14 @@
 "Darius Copeland",
 "Receiving Yards",
 "LIB",
+"2026-12-04T18:00:00.000-05:00"
+],
+"17654964": [
+25.5,
+"CFB",
+"Darius Cannon",
+"Receiving Yards",
+"JVST",
 "2026-12-04T18:00:00.000-05:00"
 ],
 "17655032": [
@@ -9389,6 +8765,14 @@
 "Eli Finley",
 "Receptions",
 "LT",
+"2026-12-04T19:00:00.000-05:00"
+],
+"17657469": [
+4.5,
+"CFB",
+"Josh Dallas",
+"Receptions",
+"GASO",
 "2026-12-04T19:00:00.000-05:00"
 ],
 "17653138": [
@@ -11070,6 +10454,166 @@
 "INT",
 "IND",
 "2026-12-05T20:00:00.000-05:00"
+],
+"17660733": [
+3.0,
+"SOCCER",
+"Lio Rothenhagen",
+"Goalie Saves",
+"Holstein",
+"2026-12-01T12:00:00.000-05:00"
+],
+"17660732": [
+2.5,
+"SOCCER",
+"Ron-Robert Zieler",
+"Goalie Saves",
+"Köln",
+"2026-12-01T12:00:00.000-05:00"
+],
+"17660735": [
+4.0,
+"SOCCER",
+"Lennart Grill",
+"Goalie Saves",
+"Dresden",
+"2026-12-01T12:00:00.000-05:00"
+],
+"17660734": [
+2.0,
+"SOCCER",
+"Fabian Bredlow",
+"Goalie Saves",
+"Stuttgart",
+"2026-12-01T12:00:00.000-05:00"
+],
+"17660739": [
+4.0,
+"SOCCER",
+"Marius Gersbeck",
+"Goalie Saves",
+"Hertha",
+"2026-12-01T14:45:00.000-05:00"
+],
+"17660738": [
+2.0,
+"SOCCER",
+"Jonas Urbig",
+"Goalie Saves",
+"FC Bayern",
+"2026-12-01T14:45:00.000-05:00"
+],
+"17660737": [
+3.5,
+"SOCCER",
+"Marcel Schuhen",
+"Goalie Saves",
+"Darmstadt",
+"2026-12-01T14:45:00.000-05:00"
+],
+"17660736": [
+2.5,
+"SOCCER",
+"Daniel Batz",
+"Goalie Saves",
+"M'gladbach",
+"2026-12-01T14:45:00.000-05:00"
+],
+"17661092": [
+40.5,
+"SOCCER",
+"Andy Diouf",
+"Passes Attempted",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17661099": [
+17.5,
+"SOCCER",
+"Mikael Ellertsson",
+"Passes Attempted",
+"Genoa",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660752": [
+10.5,
+"SOCCER",
+"Ivan Provedel",
+"Goalie Fantasy Score",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660754": [
+9.5,
+"SOCCER",
+"Franz Stolz",
+"Goalie Fantasy Score",
+"Genoa",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660755": [
+9.5,
+"SOCCER",
+"Justin Bijlow",
+"Goalie Fantasy Score",
+"Genoa",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660748": [
+4.0,
+"SOCCER",
+"Franz Stolz",
+"Goalie Saves",
+"Genoa",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660751": [
+4.0,
+"SOCCER",
+"Justin Bijlow",
+"Goalie Saves",
+"Genoa",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660762": [
+4.0,
+"SOCCER",
+"Francesco Pio Esposito",
+"Shots",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660749": [
+2.0,
+"SOCCER",
+"Ivan Provedel",
+"Goalie Saves",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17660756": [
+2.0,
+"SOCCER",
+"Lautaro Martínez",
+"Shots On Target",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17610126": [
+4.5,
+"SOCCER",
+"Lautaro Martínez",
+"Shots",
+"Inter",
+"2026-12-01T15:00:00.000-05:00"
+],
+"17661492": [
+2.0,
+"SOCCER",
+"Robert Sánchez",
+"Goalie Saves",
+"Como",
+"2026-12-02T15:00:00.000-05:00"
 ],
 "17659493": [
 29.5,
