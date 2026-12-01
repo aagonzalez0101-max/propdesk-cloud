@@ -1,6 +1,10 @@
 {
-"utc": "2026-12-01T20:20:15.329886+00:00",
-"lines": 1627,
-"promos": 2,
-"alerts": []
+"utc": "2026-12-01T20:30:15.430054+00:00",
+"lines": 2639,
+"promos": 3,
+"alerts": [
+"🟢 PROMO -- NFL Kenneth Walker III Rush Yards: 61.5 -> 39.5 (taco) Thu 12/03 07:15 PM TX (02:35 PM TX)",
+"🔁 MOVE -- NFL -- 1 moved, 0 pulled (02:35 PM TX)",
+"🔁 MOVE -- NBA -- 1 moved, 0 pulled (02:35 PM TX)"
+]
 }
