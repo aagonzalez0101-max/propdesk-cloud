@@ -1,8 +1,10 @@
 {
-"utc": "2026-12-02T17:50:15.703136+00:00",
-"lines": 2137,
-"promos": 0,
+"utc": "2026-12-02T18:00:15.274780+00:00",
+"lines": 3188,
+"promos": 1,
 "alerts": [
-"🔁 MOVE -- CFB -- 1 moved, 0 pulled (11:52 AM TX)"
+"🔁 MOVE -- NFL -- 1 moved, 0 pulled (12:07 PM TX)",
+"🔁 MOVE -- NBA -- 1 moved, 0 pulled (12:07 PM TX)",
+"🔁 MOVE -- CFB -- 2 moved, 0 pulled (12:07 PM TX)"
 ]
 }
