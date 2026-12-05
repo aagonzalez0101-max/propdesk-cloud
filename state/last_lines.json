@@ -18623,6 +18623,14 @@
 "BOS",
 "2026-12-05T19:30:00.000-05:00"
 ],
+"17829758": [
+1.5,
+"NBA",
+"John Collins",
+"Turnovers",
+"DET",
+"2026-12-05T19:30:00.000-05:00"
+],
 "17829771": [
 1.5,
 "NBA",
@@ -18636,14 +18644,6 @@
 "NBA",
 "Jayson Tatum",
 "Blks+Stls",
-"BOS",
-"2026-12-05T19:30:00.000-05:00"
-],
-"17827890": [
-0.5,
-"NBA",
-"Derrick White",
-"Blocked Shots",
 "BOS",
 "2026-12-05T19:30:00.000-05:00"
 ],
@@ -18767,6 +18767,54 @@
 "DET",
 "2026-12-05T19:40:00.000-05:00"
 ],
+"17833480": [
+5.0,
+"NBA",
+"Paul George",
+"Rebounds",
+"BOS",
+"2026-12-05T19:40:00.000-05:00"
+],
+"17833482": [
+5.0,
+"NBA",
+"John Collins",
+"Rebounds",
+"DET",
+"2026-12-05T19:40:00.000-05:00"
+],
+"17833485": [
+5.0,
+"NBA",
+"Daniss Jenkins",
+"Assists",
+"DET",
+"2026-12-05T19:40:00.000-05:00"
+],
+"17833481": [
+4.0,
+"NBA",
+"Daniss Jenkins",
+"Rebounds",
+"DET",
+"2026-12-05T19:40:00.000-05:00"
+],
+"17833484": [
+4.0,
+"NBA",
+"Derrick White",
+"Assists",
+"BOS",
+"2026-12-05T19:40:00.000-05:00"
+],
+"17833513": [
+0.5,
+"NBA",
+"Jayson Tatum",
+"Dunks",
+"BOS",
+"2026-12-05T19:40:00.000-05:00"
+],
 "17774765": [
 38.5,
 "NBA",
@@ -18776,7 +18824,7 @@
 "2026-12-05T22:00:00.000-05:00"
 ],
 "17774772": [
-32.5,
+33.5,
 "NBA",
 "Deni Avdija",
 "Pts+Rebs",
@@ -18808,7 +18856,7 @@
 "2026-12-05T22:00:00.000-05:00"
 ],
 "17774753": [
-27.5,
+28.5,
 "NBA",
 "Ja Morant",
 "Pts+Rebs+Asts",
@@ -19197,6 +19245,14 @@
 "Zach Edey",
 "Points",
 "MEM",
+"2026-12-05T22:00:00.000-05:00"
+],
+"17775005": [
+7.5,
+"NBA",
+"Sidy Cissoko",
+"Points",
+"POR",
 "2026-12-05T22:00:00.000-05:00"
 ],
 "17776304": [
@@ -19743,486 +19799,6 @@
 "OKC",
 "2026-12-06T19:00:00.000-05:00"
 ],
-"17674475": [
-0.5,
-"CFB",
-"Braden Pegan",
-"Anytime TDs",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653470": [
-295.5,
-"CFB",
-"Thomas Castellanos",
-"Pass+Rush Yds",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651821": [
-238.5,
-"CFB",
-"Devon Dampier",
-"Pass Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651906": [
-231.5,
-"CFB",
-"Thomas Castellanos",
-"Pass Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653261": [
-107.5,
-"CFB",
-"J'Koby Williams",
-"Rush+Rec Yds",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651817": [
-85.5,
-"CFB",
-"J'Koby Williams",
-"Rush Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17763101": [
-72.5,
-"CFB",
-"Wayshawn Parker",
-"Rush+Rec Yds",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651822": [
-64.5,
-"CFB",
-"Devon Dampier",
-"Rush Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651818": [
-63.5,
-"CFB",
-"Braden Pegan",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651896": [
-60.5,
-"CFB",
-"Kenny Johnson",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651811": [
-54.5,
-"CFB",
-"Thomas Castellanos",
-"Rush Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17756446": [
-51.5,
-"CFB",
-"Wayshawn Parker",
-"Rush Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653399": [
-45.5,
-"CFB",
-"Thomas Castellanos",
-"Longest Completion",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17662990": [
-45.5,
-"CFB",
-"Devon Dampier",
-"Longest Completion",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651819": [
-39.5,
-"CFB",
-"Terrance Carter Jr.",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651880": [
-36.5,
-"CFB",
-"Creed Whittemore",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17751799": [
-32.5,
-"CFB",
-"Larry Simmons",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17756452": [
-32.5,
-"CFB",
-"Daniel Bray",
-"Rush Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653350": [
-31.5,
-"CFB",
-"Kenny Johnson",
-"Longest Reception",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676062": [
-29.5,
-"CFB",
-"Devon Dampier",
-"Fantasy Score",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17662995": [
-29.0,
-"CFB",
-"Devon Dampier",
-"Pass Attempts",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17663001": [
-28.5,
-"CFB",
-"Braden Pegan",
-"Longest Reception",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17819818": [
-28.5,
-"CFB",
-"Malcolm Simmons",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653436": [
-26.5,
-"CFB",
-"Thomas Castellanos",
-"Pass Attempts",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651890": [
-23.5,
-"CFB",
-"Micah Hudson",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676061": [
-23.5,
-"CFB",
-"Thomas Castellanos",
-"Fantasy Score",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651812": [
-22.5,
-"CFB",
-"Noah Bennee",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653453": [
-21.5,
-"CFB",
-"J'Koby Williams",
-"Longest Rush",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653463": [
-20.5,
-"CFB",
-"Devon Dampier",
-"Longest Rush",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653343": [
-19.5,
-"CFB",
-"Micah Hudson",
-"Longest Reception",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653396": [
-19.5,
-"CFB",
-"Terrance Carter Jr.",
-"Longest Reception",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653393": [
-18.5,
-"CFB",
-"J'Koby Williams",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653397": [
-18.5,
-"CFB",
-"Ricky Johnson",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653459": [
-18.5,
-"CFB",
-"Thomas Castellanos",
-"Longest Rush",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17662922": [
-18.0,
-"CFB",
-"Devon Dampier",
-"Pass Completions",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676218": [
-17.0,
-"CFB",
-"J'Koby Williams",
-"Fantasy Score",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17678450": [
-16.0,
-"CFB",
-"J'Koby Williams",
-"Rush Attempts",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17663120": [
-15.5,
-"CFB",
-"Devon Dampier",
-"Rush Attempts",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17811140": [
-15.5,
-"CFB",
-"Wayshawn Parker",
-"Longest Rush",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17662994": [
-15.0,
-"CFB",
-"Thomas Castellanos",
-"Pass Completions",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653290": [
-14.5,
-"CFB",
-"Thomas Castellanos",
-"Rush Attempts",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17756444": [
-14.5,
-"CFB",
-"Wayshawn Parker",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676474": [
-13.5,
-"CFB",
-"Braden Pegan",
-"Fantasy Score",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17779060": [
-13.0,
-"CFB",
-"Wayshawn Parker",
-"Fantasy Score",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676473": [
-12.0,
-"CFB",
-"Kenny Johnson",
-"Fantasy Score",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653355": [
-11.5,
-"CFB",
-"J'Koby Williams",
-"Longest Reception",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17811142": [
-11.5,
-"CFB",
-"Wayshawn Parker",
-"Rush Attempts",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17811141": [
-9.5,
-"CFB",
-"Wayshawn Parker",
-"Longest Reception",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17676475": [
-9.0,
-"CFB",
-"Terrance Carter Jr.",
-"Fantasy Score",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17755722": [
-8.5,
-"CFB",
-"Hunter Andrews",
-"Receiving Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17678430": [
-7.0,
-"CFB",
-"Stone Harrington",
-"Kicking Points",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17662965": [
-4.0,
-"CFB",
-"Braden Pegan",
-"Receptions",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17651795": [
-3.5,
-"CFB",
-"Kenny Johnson",
-"Receptions",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17674449": [
-2.5,
-"CFB",
-"Devon Dampier",
-"Pass+Rush+Rec TDs",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17756450": [
-2.5,
-"CFB",
-"Wayshawn Parker",
-"Receptions",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653248": [
-1.5,
-"CFB",
-"Micah Hudson",
-"Receptions",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653388": [
-0.5,
-"CFB",
-"Devon Dampier",
-"INT",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17653411": [
-0.5,
-"CFB",
-"Jett Carpenter",
-"Receiving Yards",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17698421": [
-0.5,
-"CFB",
-"Jett Carpenter",
-"Longest Reception",
-"TTU",
-"2026-12-04T20:15:00.000-05:00"
-],
-"17772221": [
-0.5,
-"CFB",
-"Hunter Andrews",
-"Rush Yards",
-"UTAH",
-"2026-12-04T20:15:00.000-05:00"
-],
 "17820169": [
 208.5,
 "CFB",
@@ -20296,7 +19872,7 @@
 "2026-12-04T21:00:00.000-05:00"
 ],
 "17701530": [
-47.5,
+43.5,
 "CFB",
 "DJ Scott",
 "Rush Yards",
@@ -21624,7 +21200,7 @@
 "2026-12-05T12:00:00.000-05:00"
 ],
 "17653276": [
-243.5,
+241.5,
 "CFB",
 "Gunner Stockton",
 "Pass+Rush Yds",
@@ -21712,7 +21288,7 @@
 "2026-12-05T16:00:00.000-05:00"
 ],
 "17653280": [
-38.5,
+37.5,
 "CFB",
 "Arch Manning",
 "Longest Completion",
@@ -21783,14 +21359,6 @@
 "TEX",
 "2026-12-05T16:00:00.000-05:00"
 ],
-"17653381": [
-20.5,
-"CFB",
-"Emmett Mosley V",
-"Longest Reception",
-"TEX",
-"2026-12-05T16:00:00.000-05:00"
-],
 "17653433": [
 20.5,
 "CFB",
@@ -21805,6 +21373,14 @@
 "Jaden Reddell",
 "Receiving Yards",
 "UGA",
+"2026-12-05T16:00:00.000-05:00"
+],
+"17653381": [
+19.5,
+"CFB",
+"Emmett Mosley V",
+"Longest Reception",
+"TEX",
 "2026-12-05T16:00:00.000-05:00"
 ],
 "17656901": [
@@ -21879,20 +21455,20 @@
 "TEX",
 "2026-12-05T16:00:00.000-05:00"
 ],
+"17653275": [
+14.5,
+"CFB",
+"Arch Manning",
+"Longest Rush",
+"TEX",
+"2026-12-05T16:00:00.000-05:00"
+],
 "17653281": [
 14.5,
 "CFB",
 "Lawson Luckie",
 "Receiving Yards",
 "UGA",
-"2026-12-05T16:00:00.000-05:00"
-],
-"17653275": [
-13.5,
-"CFB",
-"Arch Manning",
-"Longest Rush",
-"TEX",
 "2026-12-05T16:00:00.000-05:00"
 ],
 "17653435": [
