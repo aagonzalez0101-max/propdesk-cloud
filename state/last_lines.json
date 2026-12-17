@@ -3343,6 +3343,46 @@
 "Synapse",
 "2026-12-16T07:00:00.000-05:00"
 ],
+"18249466": [
+1.5,
+"NHL",
+"Morgan Frost",
+"Shots On Goal",
+"CGY",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249492": [
+1.5,
+"NHL",
+"Charle-Edouard D'Astous",
+"Shots On Goal",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249497": [
+1.5,
+"NHL",
+"Anthony Cirelli",
+"Shots On Goal",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249503": [
+1.5,
+"NHL",
+"Zayne Parekh",
+"Shots On Goal",
+"CGY",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249507": [
+1.5,
+"NHL",
+"Yegor Sharangovich",
+"Shots On Goal",
+"CGY",
+"2026-12-17T19:00:00.000-05:00"
+],
 "18244530": [
 0.5,
 "NHL",
@@ -3373,6 +3413,182 @@
 "Matt Coronato",
 "Points",
 "CGY",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249482": [
+0.5,
+"NHL",
+"Charle-Edouard D'Astous",
+"Points",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249489": [
+0.5,
+"NHL",
+"Gage Goncalves",
+"Points",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249501": [
+0.5,
+"NHL",
+"Jake Guentzel",
+"Assists",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249513": [
+0.5,
+"NHL",
+"Brayden Point",
+"Assists",
+"TB",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249430": [
+1.5,
+"NHL",
+"Philip Broberg",
+"Shots On Goal",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249431": [
+1.5,
+"NHL",
+"Connor McMichael",
+"Shots On Goal",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249439": [
+1.5,
+"NHL",
+"Jake Neighbours",
+"Shots On Goal",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249471": [
+1.5,
+"NHL",
+"James Hagens",
+"Shots On Goal",
+"BOS",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249500": [
+1.5,
+"NHL",
+"Matthew Poitras",
+"Shots On Goal",
+"BOS",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249411": [
+0.5,
+"NHL",
+"Philip Broberg",
+"Points",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249415": [
+0.5,
+"NHL",
+"Mason McTavish",
+"Points",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249424": [
+0.5,
+"NHL",
+"Jake Neighbours",
+"Points",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249443": [
+0.5,
+"NHL",
+"Dylan Holloway",
+"Points",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249458": [
+0.5,
+"NHL",
+"Charlie McAvoy",
+"Assists",
+"BOS",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249459": [
+0.5,
+"NHL",
+"Pavel Buchnevich",
+"Points",
+"STL",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249493": [
+0.5,
+"NHL",
+"Casey Mittelstadt",
+"Points",
+"BOS",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249506": [
+0.5,
+"NHL",
+"Fraser Minten",
+"Points",
+"BOS",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249399": [
+2.5,
+"NHL",
+"Artemi Panarin",
+"Shots On Goal",
+"LA",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249451": [
+2.5,
+"NHL",
+"Adrian Kempe",
+"Shots On Goal",
+"LA",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249405": [
+1.5,
+"NHL",
+"Trevor Moore",
+"Shots On Goal",
+"LA",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249445": [
+1.5,
+"NHL",
+"Kris Letang",
+"Shots On Goal",
+"PIT",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249449": [
+1.5,
+"NHL",
+"Tommy Novak",
+"Shots On Goal",
+"PIT",
 "2026-12-17T19:00:00.000-05:00"
 ],
 "18244500": [
@@ -3407,12 +3623,36 @@
 "LA",
 "2026-12-17T19:00:00.000-05:00"
 ],
-"18249328": [
+"18249423": [
 0.5,
 "NHL",
-"Sidney Crosby",
-"Assists",
+"Mats Zuccarello",
+"Points",
+"LA",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249433": [
+0.5,
+"NHL",
+"Ben Kindel",
+"Points",
 "PIT",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249436": [
+0.5,
+"NHL",
+"Tommy Novak",
+"Points",
+"PIT",
+"2026-12-17T19:00:00.000-05:00"
+],
+"18249444": [
+0.5,
+"NHL",
+"Kevin Fiala",
+"Points",
+"LA",
 "2026-12-17T19:00:00.000-05:00"
 ],
 "18245446": [
@@ -3495,6 +3735,14 @@
 "EDM",
 "2026-12-17T20:00:00.000-05:00"
 ],
+"18249389": [
+1.5,
+"NHL",
+"Miro Heiskanen",
+"Shots On Goal",
+"DAL",
+"2026-12-17T20:00:00.000-05:00"
+],
 "18245436": [
 0.5,
 "NHL",
@@ -3565,6 +3813,254 @@
 "Shayne Gostisbehere",
 "Points",
 "CAR",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247140": [
+28.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247154": [
+26.5,
+"NBA",
+"Onyeka Okongwu",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247232": [
+26.5,
+"NBA",
+"Dyson Daniels",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247106": [
+25.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247207": [
+25.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Pts+Rebs",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247183": [
+23.5,
+"NBA",
+"Onyeka Okongwu",
+"Pts+Rebs",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247193": [
+22.5,
+"NBA",
+"Kingston Flemings",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247243": [
+22.5,
+"NBA",
+"Aaron Wiggins",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247218": [
+21.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247200": [
+20.5,
+"NBA",
+"Aaron Wiggins",
+"Pts+Rebs",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247210": [
+19.5,
+"NBA",
+"Dyson Daniels",
+"Pts+Rebs",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247225": [
+16.5,
+"NBA",
+"Luguentz Dort",
+"Pts+Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247146": [
+15.5,
+"NBA",
+"Aaron Wiggins",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247194": [
+15.5,
+"NBA",
+"Onyeka Okongwu",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247239": [
+15.5,
+"NBA",
+"Dyson Daniels",
+"Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247115": [
+11.5,
+"NBA",
+"Kingston Flemings",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247145": [
+11.5,
+"NBA",
+"Dyson Daniels",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247170": [
+11.5,
+"NBA",
+"Luguentz Dort",
+"Points",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247188": [
+10.5,
+"NBA",
+"Kingston Flemings",
+"Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18249375": [
+10.5,
+"NBA",
+"Onyeka Okongwu",
+"Rebs+Asts",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247130": [
+8.5,
+"NBA",
+"Dyson Daniels",
+"Rebounds",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247221": [
+8.5,
+"NBA",
+"Onyeka Okongwu",
+"Rebounds",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247097": [
+3.5,
+"NBA",
+"Nickeil Alexander-Walker",
+"Rebounds",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247151": [
+3.5,
+"NBA",
+"Luguentz Dort",
+"Rebounds",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18249373": [
+3.5,
+"NBA",
+"Kingston Flemings",
+"Rebounds",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247096": [
+2.5,
+"NBA",
+"Aaron Wiggins",
+"3-PT Made",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247177": [
+2.5,
+"NBA",
+"Dyson Daniels",
+"Blks+Stls",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18248592": [
+1.5,
+"NBA",
+"Onyeka Okongwu",
+"Turnovers",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18248677": [
+1.5,
+"NBA",
+"Onyeka Okongwu",
+"Blks+Stls",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18249374": [
+1.5,
+"NBA",
+"Luguentz Dort",
+"3-PT Made",
+"ATL",
+"2026-12-17T21:00:00.000-05:00"
+],
+"18247109": [
+0.5,
+"NBA",
+"Dyson Daniels",
+"3-PT Made",
+"ATL",
 "2026-12-17T21:00:00.000-05:00"
 ],
 "18194947": [
@@ -3688,7 +4184,7 @@
 "2026-12-17T20:15:00.000-05:00"
 ],
 "18121571": [
-56.5,
+55.5,
 "NFL",
 "Mike Evans",
 "Receiving Yards",
@@ -3704,7 +4200,7 @@
 "2026-12-17T20:15:00.000-05:00"
 ],
 "18121412": [
-49.5,
+50.5,
 "NFL",
 "Deebo Samuel Sr.",
 "Rush+Rec Yds",
@@ -3895,6 +4391,14 @@
 "LAC",
 "2026-12-17T20:15:00.000-05:00"
 ],
+"18122084": [
+17.5,
+"NFL",
+"Deebo Samuel Sr.",
+"Longest Reception",
+"SF",
+"2026-12-17T20:15:00.000-05:00"
+],
 "18121743": [
 16.5,
 "NFL",
@@ -3907,14 +4411,6 @@
 16.5,
 "NFL",
 "Keenan Allen",
-"Longest Reception",
-"SF",
-"2026-12-17T20:15:00.000-05:00"
-],
-"18122084": [
-16.5,
-"NFL",
-"Deebo Samuel Sr.",
 "Longest Reception",
 "SF",
 "2026-12-17T20:15:00.000-05:00"
@@ -4253,14 +4749,6 @@
 "Deebo Samuel Sr.",
 "Rec Targets",
 "SF",
-"2026-12-17T20:15:00.000-05:00"
-],
-"18157329": [
-5.5,
-"NFL",
-"Cameron Dicker",
-"Kicking Points",
-"LAC",
 "2026-12-17T20:15:00.000-05:00"
 ],
 "18195130": [
@@ -5375,20 +5863,20 @@
 "CHI",
 "2026-12-19T20:20:00.000-05:00"
 ],
-"18144446": [
-254.5,
-"NFL",
-"Caleb Williams",
-"Pass Yards",
-"CHI",
-"2026-12-19T20:20:00.000-05:00"
-],
 "18144531": [
 253.5,
 "NFL",
 "Josh Allen",
 "Pass Yards",
 "BUF",
+"2026-12-19T20:20:00.000-05:00"
+],
+"18144446": [
+252.5,
+"NFL",
+"Caleb Williams",
+"Pass Yards",
+"CHI",
 "2026-12-19T20:20:00.000-05:00"
 ],
 "18145525": [
@@ -7472,7 +7960,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18204704": [
-25.5,
+24.5,
 "NFL",
 "Rico Dowdle",
 "Rush Yards",
@@ -7544,7 +8032,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18204537": [
-16.5,
+17.5,
 "NFL",
 "Justice Hill",
 "Receiving Yards",
@@ -13271,430 +13759,6 @@
 "KC",
 "2026-12-21T20:15:00.000-05:00"
 ],
-"18246204": [
-44.5,
-"SOCCER",
-"Houssem Aouar",
-"Passes Attempted",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246099": [
-28.5,
-"SOCCER",
-"Mohammed Al Khaibari",
-"Passes Attempted",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246000": [
-18.5,
-"SOCCER",
-"Leandro Antunes",
-"Passes Attempted",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246035": [
-16.5,
-"SOCCER",
-"Teddy Okou",
-"Passes Attempted",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246205": [
-11.0,
-"SOCCER",
-"Houssem Aouar",
-"Outfield Fantasy Score",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246224": [
-11.0,
-"SOCCER",
-"Danilo Pereira",
-"Outfield Fantasy Score",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18242648": [
-9.5,
-"SOCCER",
-"Predrag Rajkovic",
-"Goalie Fantasy Score",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18242647": [
-9.0,
-"SOCCER",
-"Milan Borjan",
-"Goalie Fantasy Score",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246100": [
-9.0,
-"SOCCER",
-"Mohammed Al Khaibari",
-"Outfield Fantasy Score",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18246019": [
-6.0,
-"SOCCER",
-"Victor Lekhal",
-"Outfield Fantasy Score",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18245984": [
-4.0,
-"SOCCER",
-"Youssef En-Nesyri",
-"Shots",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18242645": [
-3.5,
-"SOCCER",
-"Milan Borjan",
-"Goalie Saves",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18242646": [
-2.5,
-"SOCCER",
-"Predrag Rajkovic",
-"Goalie Saves",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18245985": [
-2.5,
-"SOCCER",
-"Leandro Antunes",
-"Shots",
-"Riyadh",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18245987": [
-2.5,
-"SOCCER",
-"Georginio Wijnaldum",
-"Shots",
-"Ittihad",
-"2026-12-17T09:45:00.000-05:00"
-],
-"18187580": [
-10.5,
-"SOCCER",
-"Jordan Pickford",
-"Goalie Fantasy Score",
-"Everton",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18188356": [
-9.5,
-"SOCCER",
-"Jay Lynch",
-"Goalie Fantasy Score",
-"Fleetwood",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18188075": [
-4.0,
-"SOCCER",
-"Thierno Barry",
-"Shots",
-"Everton",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18188086": [
-2.5,
-"SOCCER",
-"Kiernan Dewsbury-Hall",
-"Shots",
-"Everton",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18187579": [
-2.0,
-"SOCCER",
-"Jordan Pickford",
-"Goalie Saves",
-"Everton",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18188070": [
-4.0,
-"SOCCER",
-"Jay Lynch",
-"Goalie Saves",
-"Fleetwood",
-"2026-12-17T15:00:00.000-05:00"
-],
-"18247140": [
-28.5,
-"NBA",
-"Nickeil Alexander-Walker",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247154": [
-26.5,
-"NBA",
-"Onyeka Okongwu",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247232": [
-26.5,
-"NBA",
-"Dyson Daniels",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247106": [
-25.5,
-"NBA",
-"Nickeil Alexander-Walker",
-"Pts+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247207": [
-25.5,
-"NBA",
-"Nickeil Alexander-Walker",
-"Pts+Rebs",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247183": [
-23.5,
-"NBA",
-"Onyeka Okongwu",
-"Pts+Rebs",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247193": [
-22.5,
-"NBA",
-"Kingston Flemings",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247243": [
-22.5,
-"NBA",
-"Aaron Wiggins",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247218": [
-21.5,
-"NBA",
-"Nickeil Alexander-Walker",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247200": [
-19.5,
-"NBA",
-"Aaron Wiggins",
-"Pts+Rebs",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247210": [
-19.5,
-"NBA",
-"Dyson Daniels",
-"Pts+Rebs",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247212": [
-19.5,
-"NBA",
-"Kingston Flemings",
-"Pts+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247225": [
-16.5,
-"NBA",
-"Luguentz Dort",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247146": [
-15.5,
-"NBA",
-"Aaron Wiggins",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247194": [
-15.5,
-"NBA",
-"Onyeka Okongwu",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247239": [
-15.5,
-"NBA",
-"Dyson Daniels",
-"Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247115": [
-11.5,
-"NBA",
-"Kingston Flemings",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247145": [
-11.5,
-"NBA",
-"Dyson Daniels",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247170": [
-11.5,
-"NBA",
-"Luguentz Dort",
-"Points",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247188": [
-10.5,
-"NBA",
-"Kingston Flemings",
-"Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18249375": [
-10.5,
-"NBA",
-"Onyeka Okongwu",
-"Rebs+Asts",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247130": [
-8.5,
-"NBA",
-"Dyson Daniels",
-"Rebounds",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247221": [
-8.5,
-"NBA",
-"Onyeka Okongwu",
-"Rebounds",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247097": [
-3.5,
-"NBA",
-"Nickeil Alexander-Walker",
-"Rebounds",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247151": [
-3.5,
-"NBA",
-"Luguentz Dort",
-"Rebounds",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18249373": [
-3.5,
-"NBA",
-"Kingston Flemings",
-"Rebounds",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247096": [
-2.5,
-"NBA",
-"Aaron Wiggins",
-"3-PT Made",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247177": [
-2.5,
-"NBA",
-"Dyson Daniels",
-"Blks+Stls",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18248592": [
-1.5,
-"NBA",
-"Onyeka Okongwu",
-"Turnovers",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18248677": [
-1.5,
-"NBA",
-"Onyeka Okongwu",
-"Blks+Stls",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18249374": [
-1.5,
-"NBA",
-"Luguentz Dort",
-"3-PT Made",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
-"18247109": [
-0.5,
-"NBA",
-"Dyson Daniels",
-"3-PT Made",
-"ATL",
-"2026-12-17T21:00:00.000-05:00"
-],
 "18090795": [
 351.5,
 "CFB",
@@ -16615,6 +16679,174 @@
 "STAN",
 "2026-12-23T19:30:00.000-05:00"
 ],
+"18246204": [
+48.5,
+"SOCCER",
+"Houssem Aouar",
+"Passes Attempted",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246099": [
+28.5,
+"SOCCER",
+"Mohammed Al Khaibari",
+"Passes Attempted",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246000": [
+18.5,
+"SOCCER",
+"Leandro Antunes",
+"Passes Attempted",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246035": [
+16.5,
+"SOCCER",
+"Teddy Okou",
+"Passes Attempted",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246205": [
+11.0,
+"SOCCER",
+"Houssem Aouar",
+"Outfield Fantasy Score",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246224": [
+11.0,
+"SOCCER",
+"Danilo Pereira",
+"Outfield Fantasy Score",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18242648": [
+9.5,
+"SOCCER",
+"Predrag Rajkovic",
+"Goalie Fantasy Score",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18242647": [
+9.0,
+"SOCCER",
+"Milan Borjan",
+"Goalie Fantasy Score",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246100": [
+9.0,
+"SOCCER",
+"Mohammed Al Khaibari",
+"Outfield Fantasy Score",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18246019": [
+6.0,
+"SOCCER",
+"Victor Lekhal",
+"Outfield Fantasy Score",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18245984": [
+4.0,
+"SOCCER",
+"Youssef En-Nesyri",
+"Shots",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18242645": [
+3.5,
+"SOCCER",
+"Milan Borjan",
+"Goalie Saves",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18242646": [
+2.5,
+"SOCCER",
+"Predrag Rajkovic",
+"Goalie Saves",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18245985": [
+2.5,
+"SOCCER",
+"Leandro Antunes",
+"Shots",
+"Riyadh",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18245987": [
+2.5,
+"SOCCER",
+"Georginio Wijnaldum",
+"Shots",
+"Ittihad",
+"2026-12-17T09:45:00.000-05:00"
+],
+"18187580": [
+10.5,
+"SOCCER",
+"Jordan Pickford",
+"Goalie Fantasy Score",
+"Everton",
+"2026-12-17T15:00:00.000-05:00"
+],
+"18188356": [
+9.5,
+"SOCCER",
+"Jay Lynch",
+"Goalie Fantasy Score",
+"Fleetwood",
+"2026-12-17T15:00:00.000-05:00"
+],
+"18188075": [
+4.0,
+"SOCCER",
+"Thierno Barry",
+"Shots",
+"Everton",
+"2026-12-17T15:00:00.000-05:00"
+],
+"18188086": [
+2.5,
+"SOCCER",
+"Kiernan Dewsbury-Hall",
+"Shots",
+"Everton",
+"2026-12-17T15:00:00.000-05:00"
+],
+"18187579": [
+2.0,
+"SOCCER",
+"Jordan Pickford",
+"Goalie Saves",
+"Everton",
+"2026-12-17T15:00:00.000-05:00"
+],
+"18188070": [
+4.0,
+"SOCCER",
+"Jay Lynch",
+"Goalie Saves",
+"Fleetwood",
+"2026-12-17T15:00:00.000-05:00"
+],
 "18248469": [
 26.5,
 "VAL",
@@ -16640,7 +16872,7 @@
 "2026-12-17T13:00:00.000-05:00"
 ],
 "18248472": [
-33.5,
+32.5,
 "VAL",
 "Notexxd",
 "MAPS 1-2 Kills",
@@ -16648,7 +16880,7 @@
 "2026-12-17T13:00:00.000-05:00"
 ],
 "18248473": [
-27.5,
+28.5,
 "VAL",
 "toozy",
 "MAPS 1-2 Kills",
@@ -16672,7 +16904,7 @@
 "2026-12-17T13:00:00.000-05:00"
 ],
 "18248476": [
-27.5,
+26.5,
 "VAL",
 "kon4n",
 "MAPS 1-2 Kills",
