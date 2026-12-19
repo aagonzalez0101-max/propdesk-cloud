@@ -9263,6 +9263,22 @@
 "UTA",
 "2026-12-19T15:30:00.000-05:00"
 ],
+"18308571": [
+2.5,
+"NHL",
+"Dylan Guenther",
+"Shots On Goal",
+"UTA",
+"2026-12-19T15:30:00.000-05:00"
+],
+"18308576": [
+2.5,
+"NHL",
+"Evan Bouchard",
+"Shots On Goal",
+"EDM",
+"2026-12-19T15:30:00.000-05:00"
+],
 "18302852": [
 1.5,
 "NHL",
@@ -9271,11 +9287,19 @@
 "EDM",
 "2026-12-19T15:30:00.000-05:00"
 ],
-"18302927": [
+"18308567": [
 1.5,
 "NHL",
-"Leon Draisaitl",
-"Points",
+"Vincent Trocheck",
+"Shots On Goal",
+"UTA",
+"2026-12-19T15:30:00.000-05:00"
+],
+"18308572": [
+1.5,
+"NHL",
+"Vasily Podkolzin",
+"Shots On Goal",
 "EDM",
 "2026-12-19T15:30:00.000-05:00"
 ],
@@ -9735,6 +9759,46 @@
 "LA",
 "2026-12-19T19:00:00.000-05:00"
 ],
+"18307391": [
+26.0,
+"NHL",
+"Lane Hutson",
+"Time On Ice",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307392": [
+19.75,
+"NHL",
+"Nick Suzuki",
+"Time On Ice",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307500": [
+8.5,
+"NHL",
+"Dylan Larkin",
+"Faceoffs Won",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307781": [
+3.5,
+"NHL",
+"Florian Xhekaj",
+"Hits",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307782": [
+3.5,
+"NHL",
+"Arber Xhekaj",
+"Hits",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
 "18302692": [
 0.5,
 "NHL",
@@ -9772,6 +9836,22 @@
 "NHL",
 "Dylan Larkin",
 "Points",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307803": [
+0.5,
+"NHL",
+"Phillip Danault",
+"Hits",
+"MTL",
+"2026-12-19T19:00:00.000-05:00"
+],
+"18307856": [
+0.5,
+"NHL",
+"Nick Suzuki",
+"Blocked Shots",
 "MTL",
 "2026-12-19T19:00:00.000-05:00"
 ],
@@ -10639,14 +10719,6 @@
 "SEA",
 "2026-12-19T17:00:00.000-05:00"
 ],
-"18145962": [
-5.5,
-"NFL",
-"Saquon Barkley",
-"Receiving Yards",
-"PHI",
-"2026-12-19T17:00:00.000-05:00"
-],
 "18167657": [
 5.5,
 "NFL",
@@ -10692,6 +10764,14 @@
 "NFL",
 "Makai Lemon",
 "Rec Targets",
+"PHI",
+"2026-12-19T17:00:00.000-05:00"
+],
+"18145962": [
+4.5,
+"NFL",
+"Saquon Barkley",
+"Receiving Yards",
 "PHI",
 "2026-12-19T17:00:00.000-05:00"
 ],
@@ -10943,6 +11023,14 @@
 "PHI",
 "2026-12-19T17:00:00.000-05:00"
 ],
+"18277538": [
+1.5,
+"NFL",
+"Zach Charbonnet",
+"Halves with 25+ Rush Yards",
+"SEA",
+"2026-12-19T17:00:00.000-05:00"
+],
 "18301523": [
 1.5,
 "NFL",
@@ -11063,8 +11151,8 @@
 "BUF",
 "2026-12-19T20:20:00.000-05:00"
 ],
-"18145430": [
-65.5,
+"18145964": [
+64.5,
 "NFL",
 "Rome Odunze",
 "Receiving Yards",
@@ -12031,6 +12119,22 @@
 "CHI",
 "2026-12-19T20:20:00.000-05:00"
 ],
+"18308539": [
+1.5,
+"NFL",
+"Josh Allen",
+"Halves with 100+ Pass Yards",
+"BUF",
+"2026-12-19T20:20:00.000-05:00"
+],
+"18308540": [
+1.5,
+"NFL",
+"Caleb Williams",
+"Halves with 100+ Pass Yards",
+"CHI",
+"2026-12-19T20:20:00.000-05:00"
+],
 "18145517": [
 0.5,
 "NFL",
@@ -12184,7 +12288,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18213208": [
-66.2,
+69.2,
 "NFL",
 "Cam Ward",
 "Completion Percentage",
@@ -12216,7 +12320,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18150241": [
-38.5,
+37.5,
 "NFL",
 "Anthony Richardson Sr.",
 "Longest Completion",
@@ -12240,7 +12344,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18150288": [
-30.5,
+31.5,
 "NFL",
 "Laquon Treadwell",
 "Receiving Yards",
@@ -12255,19 +12359,19 @@
 "TEN",
 "2026-12-20T13:00:00.000-05:00"
 ],
-"18150281": [
-28.5,
-"NFL",
-"Anthony Gould",
-"Receiving Yards",
-"IND",
-"2026-12-20T13:00:00.000-05:00"
-],
 "18150146": [
 27.5,
 "NFL",
 "Anthony Richardson Sr.",
 "Pass Attempts",
+"IND",
+"2026-12-20T13:00:00.000-05:00"
+],
+"18150281": [
+27.5,
+"NFL",
+"Anthony Gould",
+"Receiving Yards",
 "IND",
 "2026-12-20T13:00:00.000-05:00"
 ],
@@ -12280,7 +12384,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18150277": [
-26.5,
+25.5,
 "NFL",
 "Carnell Tate",
 "Longest Reception",
@@ -12319,6 +12423,14 @@
 "IND",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18150170": [
+20.5,
+"NFL",
+"Tony Pollard",
+"Rush Attempts",
+"TEN",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18292483": [
 20.5,
 "NFL",
@@ -12335,28 +12447,20 @@
 "TEN",
 "2026-12-20T13:00:00.000-05:00"
 ],
-"18150170": [
-19.5,
-"NFL",
-"Tony Pollard",
-"Rush Attempts",
-"TEN",
-"2026-12-20T13:00:00.000-05:00"
-],
-"18262637": [
-19.5,
-"NFL",
-"Tony Pollard",
-"Rush Yards in First 5 Attempts",
-"TEN",
-"2026-12-20T13:00:00.000-05:00"
-],
 "18242318": [
 18.5,
 "NFL",
 "Anthony Richardson Sr.",
 "Fantasy Score",
 "IND",
+"2026-12-20T13:00:00.000-05:00"
+],
+"18262637": [
+18.5,
+"NFL",
+"Tony Pollard",
+"Rush Yards in First 5 Attempts",
+"TEN",
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18269808": [
@@ -12439,6 +12543,14 @@
 "IND",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18150359": [
+16.5,
+"NFL",
+"Tyler Warren",
+"Longest Reception",
+"IND",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18213746": [
 16.0,
 "NFL",
@@ -12452,14 +12564,6 @@
 "NFL",
 "Jonathan Taylor",
 "Longest Rush",
-"IND",
-"2026-12-20T13:00:00.000-05:00"
-],
-"18150359": [
-15.5,
-"NFL",
-"Tyler Warren",
-"Longest Reception",
 "IND",
 "2026-12-20T13:00:00.000-05:00"
 ],
@@ -12752,7 +12856,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18262639": [
-3.9,
+3.7,
 "NFL",
 "Tony Pollard",
 "Rush Yards Per Carry",
@@ -12967,6 +13071,14 @@
 "HOU",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18308185": [
+79.5,
+"NFL",
+"Quinn Ewers",
+"Passer Rating",
+"JAC",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18290016": [
 78.5,
 "NFL",
@@ -13047,14 +13159,6 @@
 "HOU",
 "2026-12-20T13:00:00.000-05:00"
 ],
-"18183498": [
-33.5,
-"NFL",
-"Xavier Hutchinson",
-"Receiving Yards",
-"HOU",
-"2026-12-20T13:00:00.000-05:00"
-],
 "18201478": [
 31.5,
 "NFL",
@@ -13069,6 +13173,14 @@
 "Quinn Ewers",
 "Longest Completion",
 "JAC",
+"2026-12-20T13:00:00.000-05:00"
+],
+"18183498": [
+30.5,
+"NFL",
+"Xavier Hutchinson",
+"Receiving Yards",
+"HOU",
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18265080": [
@@ -13703,6 +13815,14 @@
 "JAC",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18308187": [
+2.5,
+"NFL",
+"Quinn Ewers",
+"Sacks Taken",
+"JAC",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18240068": [
 2.0,
 "NFL",
@@ -13768,7 +13888,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18213321": [
-240.5,
+238.5,
 "NFL",
 "Jacoby Brissett",
 "Pass+Rush Yds",
@@ -13784,7 +13904,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18213536": [
-212.5,
+207.5,
 "NFL",
 "Mason Rudolph",
 "Pass+Rush Yds",
@@ -13832,7 +13952,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18247680": [
-71.5,
+72.5,
 "NFL",
 "Derrick Henry",
 "Rush+Rec Yds",
@@ -14655,6 +14775,14 @@
 "BAL",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18282669": [
+1.5,
+"NFL",
+"Josh Cuevas",
+"Receptions",
+"BAL",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18293826": [
 1.5,
 "NFL",
@@ -15111,14 +15239,6 @@
 "NO",
 "2026-12-20T13:00:00.000-05:00"
 ],
-"18281549": [
-10.5,
-"NFL",
-"Josh Williams",
-"Longest Reception",
-"TB",
-"2026-12-20T13:00:00.000-05:00"
-],
 "18302509": [
 10.5,
 "NFL",
@@ -15141,6 +15261,14 @@
 "Travis Etienne Jr.",
 "Fantasy Score",
 "NO",
+"2026-12-20T13:00:00.000-05:00"
+],
+"18281549": [
+9.5,
+"NFL",
+"Josh Williams",
+"Longest Reception",
+"TB",
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18256885": [
@@ -16399,6 +16527,14 @@
 "CIN",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18147990": [
+0.5,
+"NFL",
+"Chase Brown",
+"Rush TDs",
+"CIN",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18162925": [
 0.5,
 "NFL",
@@ -16496,7 +16632,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18293867": [
-56.5,
+58.5,
 "NFL",
 "Dylan Sampson",
 "Rush+Rec Yds",
@@ -16671,20 +16807,20 @@
 "CLE",
 "2026-12-20T13:00:00.000-05:00"
 ],
-"18151182": [
-18.5,
-"NFL",
-"KC Concepcion Jr.",
-"Longest Reception",
-"CLE",
-"2026-12-20T13:00:00.000-05:00"
-],
 "18151206": [
 18.5,
 "NFL",
 "Malachi Fields",
 "Longest Reception",
 "NYG",
+"2026-12-20T13:00:00.000-05:00"
+],
+"18151182": [
+17.5,
+"NFL",
+"KC Concepcion Jr.",
+"Longest Reception",
+"CLE",
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18295822": [
@@ -17768,7 +17904,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18155511": [
-209.5,
+211.5,
 "NFL",
 "Andy Dalton",
 "Pass Yards",
@@ -17920,7 +18056,7 @@
 "2026-12-20T13:00:00.000-05:00"
 ],
 "18260262": [
-28.5,
+29.5,
 "NFL",
 "Treylon Burks",
 "Receiving Yards",
@@ -18431,6 +18567,14 @@
 "ATL",
 "2026-12-20T13:00:00.000-05:00"
 ],
+"18155494": [
+0.5,
+"NFL",
+"Bijan Robinson",
+"Rush TDs",
+"ATL",
+"2026-12-20T13:00:00.000-05:00"
+],
 "18155496": [
 0.5,
 "NFL",
@@ -18552,7 +18696,7 @@
 "2026-12-20T16:05:00.000-05:00"
 ],
 "18145993": [
-57.5,
+58.5,
 "NFL",
 "Garrett Wilson",
 "Receiving Yards",
@@ -21048,7 +21192,7 @@
 "2026-12-20T20:20:00.000-05:00"
 ],
 "18167963": [
-15.5,
+15.0,
 "NFL",
 "Jared Goff",
 "Fantasy Score",
@@ -21492,6 +21636,14 @@
 "NFL",
 "Rhamondre Stevenson",
 "Rush+Rec Yds",
+"NE",
+"2026-12-21T20:15:00.000-05:00"
+],
+"18308186": [
+67.5,
+"NFL",
+"Tommy DeVito",
+"Passer Rating",
 "NE",
 "2026-12-21T20:15:00.000-05:00"
 ],
@@ -22087,6 +22239,14 @@
 "NE",
 "2026-12-21T20:15:00.000-05:00"
 ],
+"18308188": [
+4.0,
+"NFL",
+"Tommy DeVito",
+"Sacks Taken",
+"NE",
+"2026-12-21T20:15:00.000-05:00"
+],
 "18158978": [
 3.5,
 "NFL",
@@ -22230,390 +22390,6 @@
 "Rec Targets",
 "KC",
 "2026-12-21T20:15:00.000-05:00"
-],
-"18261908": [
-44.5,
-"SOCCER",
-"Bill Tuiloma",
-"Passes Attempted",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262168": [
-41.5,
-"SOCCER",
-"Francis de Vries",
-"Passes Attempted",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261890": [
-29.5,
-"SOCCER",
-"Kazuki Nagasawa",
-"Passes Attempted",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261925": [
-21.5,
-"SOCCER",
-"Sam Cosgrove",
-"Passes Attempted",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261877": [
-16.5,
-"SOCCER",
-"Corban Piper",
-"Passes Attempted",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262169": [
-16.5,
-"SOCCER",
-"Francis de Vries",
-"Outfield Fantasy Score",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262037": [
-16.0,
-"SOCCER",
-"Lachlan Brook",
-"Outfield Fantasy Score",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261891": [
-11.0,
-"SOCCER",
-"Kazuki Nagasawa",
-"Outfield Fantasy Score",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261909": [
-10.0,
-"SOCCER",
-"Bill Tuiloma",
-"Outfield Fantasy Score",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260017": [
-9.0,
-"SOCCER",
-"Henry Gray",
-"Goalie Fantasy Score",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260018": [
-9.0,
-"SOCCER",
-"Michael Woud",
-"Goalie Fantasy Score",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261922": [
-8.0,
-"SOCCER",
-"Matthew Sheridan",
-"Outfield Fantasy Score",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262166": [
-6.5,
-"SOCCER",
-"Francis de Vries",
-"Crosses",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261907": [
-5.5,
-"SOCCER",
-"Bill Tuiloma",
-"Clearances",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260015": [
-3.0,
-"SOCCER",
-"Henry Gray",
-"Goalie Saves",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260016": [
-3.0,
-"SOCCER",
-"Michael Woud",
-"Goalie Saves",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260101": [
-2.5,
-"SOCCER",
-"Lachlan Brook",
-"Shots",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260102": [
-2.5,
-"SOCCER",
-"Sam Cosgrove",
-"Shots",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262167": [
-2.5,
-"SOCCER",
-"Francis de Vries",
-"Shots Assisted",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18261889": [
-2.0,
-"SOCCER",
-"Kazuki Nagasawa",
-"Shots Assisted",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18262036": [
-2.0,
-"SOCCER",
-"Lachlan Brook",
-"Attempted Dribbles",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260103": [
-1.5,
-"SOCCER",
-"Lachlan Bayliss",
-"Shots",
-"Auckland",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18260104": [
-0.5,
-"SOCCER",
-"Bill Tuiloma",
-"Shots",
-"Wellington",
-"2026-12-18T23:00:00.000-05:00"
-],
-"18301672": [
-62.5,
-"SOCCER",
-"Dylan Scicluna",
-"Passes Attempted",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301399": [
-42.5,
-"SOCCER",
-"Noah Maieroni",
-"Passes Attempted",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301276": [
-23.5,
-"SOCCER",
-"Sabit Ngor",
-"Passes Attempted",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301439": [
-18.5,
-"SOCCER",
-"Brandon Borrello",
-"Passes Attempted",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301278": [
-11.5,
-"SOCCER",
-"Sabit Ngor",
-"Outfield Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301674": [
-11.5,
-"SOCCER",
-"Dylan Scicluna",
-"Outfield Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301696": [
-11.5,
-"SOCCER",
-"Germán Ferreyra",
-"Outfield Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300960": [
-9.0,
-"SOCCER",
-"Lawrence Thomas",
-"Goalie Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300959": [
-8.5,
-"SOCCER",
-"George Plusnin",
-"Goalie Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301400": [
-8.0,
-"SOCCER",
-"Noah Maieroni",
-"Outfield Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301695": [
-6.5,
-"SOCCER",
-"Germán Ferreyra",
-"Clearances",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301277": [
-4.5,
-"SOCCER",
-"Sabit Ngor",
-"Attempted Dribbles",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301445": [
-3.5,
-"SOCCER",
-"Brandon Borrello",
-"Shots",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300957": [
-3.0,
-"SOCCER",
-"George Plusnin",
-"Goalie Saves",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300958": [
-3.0,
-"SOCCER",
-"Lawrence Thomas",
-"Goalie Saves",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18303807": [
-31.5,
-"SOCCER",
-"Guillermo May",
-"Passes Attempted",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303721": [
-22.5,
-"SOCCER",
-"Andrew Nabbout",
-"Passes Attempted",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303845": [
-9.5,
-"SOCCER",
-"Jack Duncan",
-"Goalie Fantasy Score",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303848": [
-9.5,
-"SOCCER",
-"James Nieuwenhuizen",
-"Goalie Fantasy Score",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303756": [
-6.5,
-"SOCCER",
-"Harrison Delbridge",
-"Clearances",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303554": [
-1.5,
-"SOCCER",
-"Medin Memeti",
-"Shots",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303726": [
-1.5,
-"SOCCER",
-"Kavian Rahmani",
-"Shots Assisted",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18292395": [
-3.0,
-"SOCCER",
-"James Nieuwenhuizen",
-"Goalie Saves",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18292396": [
-3.0,
-"SOCCER",
-"Jack Duncan",
-"Goalie Saves",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18237679": [
-2.5,
-"SOCCER",
-"Andrew Nabbout",
-"Shots",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
 ],
 "18048410": [
 168.5,
@@ -25302,6 +25078,206 @@
 "Receptions",
 "SDSU",
 "2026-12-24T19:00:00.000-05:00"
+],
+"18301672": [
+62.5,
+"SOCCER",
+"Dylan Scicluna",
+"Passes Attempted",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301399": [
+42.5,
+"SOCCER",
+"Noah Maieroni",
+"Passes Attempted",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301276": [
+23.5,
+"SOCCER",
+"Sabit Ngor",
+"Passes Attempted",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301439": [
+18.5,
+"SOCCER",
+"Brandon Borrello",
+"Passes Attempted",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301278": [
+11.5,
+"SOCCER",
+"Sabit Ngor",
+"Outfield Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301674": [
+11.5,
+"SOCCER",
+"Dylan Scicluna",
+"Outfield Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301696": [
+11.5,
+"SOCCER",
+"Germán Ferreyra",
+"Outfield Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300960": [
+9.0,
+"SOCCER",
+"Lawrence Thomas",
+"Goalie Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300959": [
+8.5,
+"SOCCER",
+"George Plusnin",
+"Goalie Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301400": [
+8.0,
+"SOCCER",
+"Noah Maieroni",
+"Outfield Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301695": [
+6.5,
+"SOCCER",
+"Germán Ferreyra",
+"Clearances",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301277": [
+4.5,
+"SOCCER",
+"Sabit Ngor",
+"Attempted Dribbles",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301445": [
+3.5,
+"SOCCER",
+"Brandon Borrello",
+"Shots",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300957": [
+3.0,
+"SOCCER",
+"George Plusnin",
+"Goalie Saves",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300958": [
+3.0,
+"SOCCER",
+"Lawrence Thomas",
+"Goalie Saves",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18303807": [
+31.5,
+"SOCCER",
+"Guillermo May",
+"Passes Attempted",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303721": [
+22.5,
+"SOCCER",
+"Andrew Nabbout",
+"Passes Attempted",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303845": [
+9.5,
+"SOCCER",
+"Jack Duncan",
+"Goalie Fantasy Score",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303848": [
+9.5,
+"SOCCER",
+"James Nieuwenhuizen",
+"Goalie Fantasy Score",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303756": [
+6.5,
+"SOCCER",
+"Harrison Delbridge",
+"Clearances",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303554": [
+1.5,
+"SOCCER",
+"Medin Memeti",
+"Shots",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303726": [
+1.5,
+"SOCCER",
+"Kavian Rahmani",
+"Shots Assisted",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18292395": [
+3.0,
+"SOCCER",
+"James Nieuwenhuizen",
+"Goalie Saves",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18292396": [
+3.0,
+"SOCCER",
+"Jack Duncan",
+"Goalie Saves",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18237679": [
+2.5,
+"SOCCER",
+"Andrew Nabbout",
+"Shots",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
 ],
 "18261123": [
 28.5,
