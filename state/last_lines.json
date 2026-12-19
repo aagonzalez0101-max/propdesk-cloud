@@ -4151,38 +4151,6 @@
 "SJ",
 "2026-12-19T22:00:00.000-05:00"
 ],
-"18308835": [
-1.5,
-"NBA",
-"Daniel Gafford",
-"Blocked Shots",
-"DAL",
-"2026-12-19T20:00:00.000-05:00"
-],
-"18308879": [
-1.5,
-"NBA",
-"Matas Buzelis",
-"Blks+Stls",
-"CHI",
-"2026-12-19T20:00:00.000-05:00"
-],
-"18308918": [
-0.5,
-"NBA",
-"Santi Aldama",
-"Steals",
-"DAL",
-"2026-12-19T20:00:00.000-05:00"
-],
-"18308926": [
-0.5,
-"NBA",
-"Jalen Smith",
-"Steals",
-"CHI",
-"2026-12-19T20:00:00.000-05:00"
-],
 "18152602": [
 0.5,
 "NFL",
@@ -16623,6 +16591,238 @@
 "KC",
 "2026-12-21T20:15:00.000-05:00"
 ],
+"18301672": [
+62.5,
+"SOCCER",
+"Dylan Scicluna",
+"Passes Attempted",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301399": [
+47.5,
+"SOCCER",
+"Noah Maieroni",
+"Passes Attempted",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301276": [
+27.5,
+"SOCCER",
+"Sabit Ngor",
+"Passes Attempted",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301439": [
+18.5,
+"SOCCER",
+"Brandon Borrello",
+"Passes Attempted",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301278": [
+11.5,
+"SOCCER",
+"Sabit Ngor",
+"Outfield Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301674": [
+11.5,
+"SOCCER",
+"Dylan Scicluna",
+"Outfield Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301696": [
+11.5,
+"SOCCER",
+"Germán Ferreyra",
+"Outfield Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300960": [
+9.0,
+"SOCCER",
+"Lawrence Thomas",
+"Goalie Fantasy Score",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300959": [
+8.5,
+"SOCCER",
+"George Plusnin",
+"Goalie Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301400": [
+8.0,
+"SOCCER",
+"Noah Maieroni",
+"Outfield Fantasy Score",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301695": [
+6.5,
+"SOCCER",
+"Germán Ferreyra",
+"Clearances",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301277": [
+4.5,
+"SOCCER",
+"Sabit Ngor",
+"Attempted Dribbles",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18301445": [
+3.5,
+"SOCCER",
+"Brandon Borrello",
+"Shots",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300957": [
+3.0,
+"SOCCER",
+"George Plusnin",
+"Goalie Saves",
+"Brisbane",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18300958": [
+3.0,
+"SOCCER",
+"Lawrence Thomas",
+"Goalie Saves",
+"Wanderers",
+"2026-12-19T01:00:00.000-05:00"
+],
+"18303807": [
+31.5,
+"SOCCER",
+"Guillermo May",
+"Passes Attempted",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303721": [
+22.5,
+"SOCCER",
+"Andrew Nabbout",
+"Passes Attempted",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303845": [
+9.5,
+"SOCCER",
+"Jack Duncan",
+"Goalie Fantasy Score",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303848": [
+9.5,
+"SOCCER",
+"James Nieuwenhuizen",
+"Goalie Fantasy Score",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303756": [
+6.5,
+"SOCCER",
+"Harrison Delbridge",
+"Clearances",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303554": [
+1.5,
+"SOCCER",
+"Medin Memeti",
+"Shots",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18303726": [
+1.5,
+"SOCCER",
+"Kavian Rahmani",
+"Shots Assisted",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18292395": [
+3.0,
+"SOCCER",
+"James Nieuwenhuizen",
+"Goalie Saves",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18292396": [
+3.0,
+"SOCCER",
+"Jack Duncan",
+"Goalie Saves",
+"Mel Victory",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18237679": [
+2.5,
+"SOCCER",
+"Andrew Nabbout",
+"Shots",
+"Melbourne City",
+"2026-12-19T03:40:00.000-05:00"
+],
+"18308835": [
+1.5,
+"NBA",
+"Daniel Gafford",
+"Blocked Shots",
+"DAL",
+"2026-12-19T20:00:00.000-05:00"
+],
+"18308879": [
+1.5,
+"NBA",
+"Matas Buzelis",
+"Blks+Stls",
+"CHI",
+"2026-12-19T20:00:00.000-05:00"
+],
+"18308918": [
+0.5,
+"NBA",
+"Santi Aldama",
+"Steals",
+"DAL",
+"2026-12-19T20:00:00.000-05:00"
+],
+"18308926": [
+0.5,
+"NBA",
+"Jalen Smith",
+"Steals",
+"CHI",
+"2026-12-19T20:00:00.000-05:00"
+],
 "18048410": [
 168.5,
 "CFB",
@@ -19311,206 +19511,6 @@
 "SDSU",
 "2026-12-24T19:00:00.000-05:00"
 ],
-"18301672": [
-62.5,
-"SOCCER",
-"Dylan Scicluna",
-"Passes Attempted",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301399": [
-47.5,
-"SOCCER",
-"Noah Maieroni",
-"Passes Attempted",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301276": [
-27.5,
-"SOCCER",
-"Sabit Ngor",
-"Passes Attempted",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301439": [
-18.5,
-"SOCCER",
-"Brandon Borrello",
-"Passes Attempted",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301278": [
-11.5,
-"SOCCER",
-"Sabit Ngor",
-"Outfield Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301674": [
-11.5,
-"SOCCER",
-"Dylan Scicluna",
-"Outfield Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301696": [
-11.5,
-"SOCCER",
-"Germán Ferreyra",
-"Outfield Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300960": [
-9.0,
-"SOCCER",
-"Lawrence Thomas",
-"Goalie Fantasy Score",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300959": [
-8.5,
-"SOCCER",
-"George Plusnin",
-"Goalie Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301400": [
-8.0,
-"SOCCER",
-"Noah Maieroni",
-"Outfield Fantasy Score",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301695": [
-6.5,
-"SOCCER",
-"Germán Ferreyra",
-"Clearances",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301277": [
-4.5,
-"SOCCER",
-"Sabit Ngor",
-"Attempted Dribbles",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18301445": [
-3.5,
-"SOCCER",
-"Brandon Borrello",
-"Shots",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300957": [
-3.0,
-"SOCCER",
-"George Plusnin",
-"Goalie Saves",
-"Brisbane",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18300958": [
-3.0,
-"SOCCER",
-"Lawrence Thomas",
-"Goalie Saves",
-"Wanderers",
-"2026-12-19T01:00:00.000-05:00"
-],
-"18303807": [
-31.5,
-"SOCCER",
-"Guillermo May",
-"Passes Attempted",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303721": [
-22.5,
-"SOCCER",
-"Andrew Nabbout",
-"Passes Attempted",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303845": [
-9.5,
-"SOCCER",
-"Jack Duncan",
-"Goalie Fantasy Score",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303848": [
-9.5,
-"SOCCER",
-"James Nieuwenhuizen",
-"Goalie Fantasy Score",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303756": [
-6.5,
-"SOCCER",
-"Harrison Delbridge",
-"Clearances",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303554": [
-1.5,
-"SOCCER",
-"Medin Memeti",
-"Shots",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18303726": [
-1.5,
-"SOCCER",
-"Kavian Rahmani",
-"Shots Assisted",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18292395": [
-3.0,
-"SOCCER",
-"James Nieuwenhuizen",
-"Goalie Saves",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18292396": [
-3.0,
-"SOCCER",
-"Jack Duncan",
-"Goalie Saves",
-"Mel Victory",
-"2026-12-19T03:40:00.000-05:00"
-],
-"18237679": [
-2.5,
-"SOCCER",
-"Andrew Nabbout",
-"Shots",
-"Melbourne City",
-"2026-12-19T03:40:00.000-05:00"
-],
 "18261123": [
 28.5,
 "VAL",
@@ -19563,6 +19563,14 @@
 32.5,
 "VAL",
 "Jemkin",
+"MAPS 1-2 Kills",
+"Rex Regum Qeon",
+"2026-12-19T00:00:00.000-05:00"
+],
+"18261130": [
+28.5,
+"VAL",
+"Monyet",
 "MAPS 1-2 Kills",
 "Rex Regum Qeon",
 "2026-12-19T00:00:00.000-05:00"
