@@ -1,6 +1,10 @@
 {
-"utc": "2026-12-22T20:20:15.974500+00:00",
-"lines": 893,
-"promos": 2,
-"alerts": []
+"utc": "2026-12-22T20:30:15.175418+00:00",
+"lines": 2187,
+"promos": 3,
+"alerts": [
+"🟢 PROMO -- NBA Cooper Flagg Pts+Rebs+Asts: 45 -> 39 (taco) Tue 12/22 09:30 PM TX (02:35 PM TX)",
+"🔁 MOVE -- NFL -- 1 moved, 0 pulled (02:35 PM TX)",
+"🔁 MOVE -- NBA -- 0 moved, 1 pulled (02:35 PM TX)"
+]
 }
