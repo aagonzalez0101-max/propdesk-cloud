@@ -1,9 +1,9 @@
 {
-"utc": "2026-12-22T19:30:15.380679+00:00",
-"lines": 2244,
-"promos": 1,
+"utc": "2026-12-22T19:40:15.903505+00:00",
+"lines": 947,
+"promos": 2,
 "alerts": [
-"🔁 MOVE -- NHL -- 1 moved, 0 pulled (01:35 PM TX)",
-"🔁 MOVE -- NFL -- 3 moved, 0 pulled (01:35 PM TX)"
+"🟢 PROMO -- NBA Shai Gilgeous-Alexander Points: 31.5 -> 26.5 (taco) Tue 12/22 07:00 PM TX (01:42 PM TX)",
+"🔁 MOVE -- NBA -- 1 moved, 1 pulled (01:42 PM TX)"
 ]
 }
