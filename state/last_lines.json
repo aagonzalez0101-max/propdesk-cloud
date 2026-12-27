@@ -1727,6 +1727,182 @@
 "YeS",
 "2026-12-26T11:00:00.000-05:00"
 ],
+"18512850": [
+70.5,
+"SOCCER",
+"Jordan Courtney-Perkins",
+"Passes Attempted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512445": [
+51.5,
+"SOCCER",
+"Rhys Youlley",
+"Passes Attempted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511496": [
+29.5,
+"SOCCER",
+"Harrison Devenish-Meares",
+"Passes Attempted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511438": [
+26.5,
+"SOCCER",
+"Alexander Robinson",
+"Passes Attempted",
+"Macarthur",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511982": [
+19.5,
+"SOCCER",
+"Al Hassan Touré",
+"Passes Attempted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512362": [
+18.5,
+"SOCCER",
+"Oriola Sunday",
+"Passes Attempted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512852": [
+12.5,
+"SOCCER",
+"Jordan Courtney-Perkins",
+"Outfield Fantasy Score",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511985": [
+12.0,
+"SOCCER",
+"Al Hassan Touré",
+"Outfield Fantasy Score",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511437": [
+9.5,
+"SOCCER",
+"Alexander Robinson",
+"Goalie Fantasy Score",
+"Macarthur",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511495": [
+9.5,
+"SOCCER",
+"Harrison Devenish-Meares",
+"Goalie Fantasy Score",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512364": [
+9.5,
+"SOCCER",
+"Oriola Sunday",
+"Outfield Fantasy Score",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512447": [
+9.5,
+"SOCCER",
+"Rhys Youlley",
+"Outfield Fantasy Score",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512851": [
+6.0,
+"SOCCER",
+"Jordan Courtney-Perkins",
+"Clearances",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511981": [
+3.0,
+"SOCCER",
+"Al Hassan Touré",
+"Shots",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512363": [
+2.5,
+"SOCCER",
+"Oriola Sunday",
+"Attempted Dribbles",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512862": [
+2.5,
+"SOCCER",
+"Rhys Youlley",
+"Crosses",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511984": [
+2.0,
+"SOCCER",
+"Al Hassan Touré",
+"Attempted Dribbles",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512361": [
+2.0,
+"SOCCER",
+"Oriola Sunday",
+"Shots",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18512446": [
+2.0,
+"SOCCER",
+"Rhys Youlley",
+"Tackles",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511983": [
+0.5,
+"SOCCER",
+"Al Hassan Touré",
+"Shots Assisted",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511042": [
+3.5,
+"SOCCER",
+"Alexander Robinson",
+"Goalie Saves",
+"Macarthur",
+"2026-12-28T03:00:00.000-05:00"
+],
+"18511041": [
+2.5,
+"SOCCER",
+"Harrison Devenish-Meares",
+"Goalie Saves",
+"Sydney",
+"2026-12-28T03:00:00.000-05:00"
+],
 "18523554": [
 24.25,
 "NHL",
@@ -3136,7 +3312,7 @@
 "2026-12-27T15:30:00.000-05:00"
 ],
 "18519791": [
-27.5,
+26.5,
 "NBA",
 "Aday Mara",
 "Pts+Rebs",
@@ -3223,14 +3399,6 @@
 "OKC",
 "2026-12-27T15:30:00.000-05:00"
 ],
-"18519809": [
-20.5,
-"NBA",
-"Aday Mara",
-"Pts+Asts",
-"OKC",
-"2026-12-27T15:30:00.000-05:00"
-],
 "18519839": [
 20.5,
 "NBA",
@@ -3253,6 +3421,14 @@
 "Jabari Smith Jr.",
 "Pts+Rebs",
 "HOU",
+"2026-12-27T15:30:00.000-05:00"
+],
+"18519809": [
+19.5,
+"NBA",
+"Aday Mara",
+"Pts+Asts",
+"OKC",
 "2026-12-27T15:30:00.000-05:00"
 ],
 "18519956": [
@@ -3327,18 +3503,18 @@
 "OKC",
 "2026-12-27T15:30:00.000-05:00"
 ],
-"18519861": [
-15.5,
+"18523444": [
+16.5,
 "NBA",
-"Kenrich Williams",
+"Nikola Topić",
 "Pts+Asts",
 "OKC",
 "2026-12-27T15:30:00.000-05:00"
 ],
-"18520099": [
+"18519861": [
 15.5,
 "NBA",
-"Nikola Topić",
+"Kenrich Williams",
 "Pts+Asts",
 "OKC",
 "2026-12-27T15:30:00.000-05:00"
@@ -3391,14 +3567,6 @@
 "HOU",
 "2026-12-27T15:30:00.000-05:00"
 ],
-"18519968": [
-13.5,
-"NBA",
-"Bennett Stirtz",
-"Points",
-"OKC",
-"2026-12-27T15:30:00.000-05:00"
-],
 "18520551": [
 13.5,
 "NBA",
@@ -3419,6 +3587,14 @@
 12.5,
 "NBA",
 "Kenrich Williams",
+"Points",
+"OKC",
+"2026-12-27T15:30:00.000-05:00"
+],
+"18519968": [
+12.5,
+"NBA",
+"Bennett Stirtz",
 "Points",
 "OKC",
 "2026-12-27T15:30:00.000-05:00"
@@ -3974,6 +4150,94 @@
 "Steals",
 "HOU",
 "2026-12-27T15:30:00.000-05:00"
+],
+"18541497": [
+44.0,
+"NBA",
+"Alperen Şengün",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541496": [
+37.5,
+"NBA",
+"Aday Mara",
+"Fantasy Score",
+"OKC",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541503": [
+34.5,
+"NBA",
+"Kevin Durant",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541501": [
+31.0,
+"NBA",
+"Jared McCain",
+"Fantasy Score",
+"OKC",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541499": [
+27.0,
+"NBA",
+"Fred VanVleet",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541502": [
+26.0,
+"NBA",
+"Kenrich Williams",
+"Fantasy Score",
+"OKC",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541500": [
+25.5,
+"NBA",
+"Jabari Smith Jr.",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541498": [
+24.5,
+"NBA",
+"Bennett Stirtz",
+"Fantasy Score",
+"OKC",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541505": [
+24.0,
+"NBA",
+"Nikola Topić",
+"Fantasy Score",
+"OKC",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541506": [
+24.0,
+"NBA",
+"Tari Eason",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
+],
+"18541504": [
+17.0,
+"NBA",
+"Marcus Smart",
+"Fantasy Score",
+"HOU",
+"2026-12-27T15:40:00.000-05:00"
 ],
 "18529349": [
 13.0,
@@ -5071,14 +5335,6 @@
 "CHA",
 "2026-12-27T18:00:00.000-05:00"
 ],
-"18525730": [
-1.5,
-"NBA",
-"Ryan Conwell",
-"3-PT Made",
-"MIA",
-"2026-12-27T18:00:00.000-05:00"
-],
 "18525761": [
 1.5,
 "NBA",
@@ -5216,7 +5472,7 @@
 "2026-12-27T18:00:00.000-05:00"
 ],
 "18527435": [
-29.5,
+28.5,
 "NBA",
 "Julius Randle",
 "Pts+Rebs",
@@ -5287,20 +5543,20 @@
 "BKN",
 "2026-12-27T18:00:00.000-05:00"
 ],
-"18527518": [
-22.5,
-"NBA",
-"Mikel Brown Jr.",
-"Pts+Asts",
-"BKN",
-"2026-12-27T18:00:00.000-05:00"
-],
 "18523169": [
 21.5,
 "NBA",
 "OG Anunoby",
 "Pts+Rebs",
 "NYK",
+"2026-12-27T18:00:00.000-05:00"
+],
+"18527518": [
+21.5,
+"NBA",
+"Mikel Brown Jr.",
+"Pts+Asts",
+"BKN",
 "2026-12-27T18:00:00.000-05:00"
 ],
 "18527526": [
@@ -5796,14 +6052,6 @@
 "NBA",
 "Danny Wolf",
 "3-PT Attempted",
-"BKN",
-"2026-12-27T18:00:00.000-05:00"
-],
-"18527547": [
-4.5,
-"NBA",
-"Julius Randle",
-"Free Throws Made",
 "BKN",
 "2026-12-27T18:00:00.000-05:00"
 ],
@@ -9071,20 +9319,20 @@
 "SAS",
 "2026-12-27T19:00:00.000-05:00"
 ],
-"18526571": [
-27.5,
-"NBA",
-"Onyeka Okongwu",
-"Pts+Rebs+Asts",
-"ATL",
-"2026-12-27T19:00:00.000-05:00"
-],
 "18526323": [
 26.5,
 "NBA",
 "Stephon Castle",
 "Pts+Rebs",
 "SAS",
+"2026-12-27T19:00:00.000-05:00"
+],
+"18526571": [
+26.5,
+"NBA",
+"Onyeka Okongwu",
+"Pts+Rebs+Asts",
+"ATL",
 "2026-12-27T19:00:00.000-05:00"
 ],
 "18526366": [
@@ -11975,6 +12223,14 @@
 "MIN",
 "2026-12-27T20:30:00.000-05:00"
 ],
+"18522656": [
+23.5,
+"NBA",
+"Ayo Dosunmu",
+"Pts+Rebs",
+"MIN",
+"2026-12-27T20:30:00.000-05:00"
+],
 "18522723": [
 23.5,
 "NBA",
@@ -11987,14 +12243,6 @@
 22.5,
 "NBA",
 "Rudy Gobert",
-"Pts+Rebs",
-"MIN",
-"2026-12-27T20:30:00.000-05:00"
-],
-"18522656": [
-22.5,
-"NBA",
-"Ayo Dosunmu",
 "Pts+Rebs",
 "MIN",
 "2026-12-27T20:30:00.000-05:00"
@@ -12855,6 +13103,14 @@
 "LAL",
 "2026-12-27T21:00:00.000-05:00"
 ],
+"18527854": [
+26.5,
+"NBA",
+"Quentin Grimes",
+"Pts+Rebs+Asts",
+"LAL",
+"2026-12-27T21:00:00.000-05:00"
+],
 "18527867": [
 26.5,
 "NBA",
@@ -12879,14 +13135,6 @@
 "MEM",
 "2026-12-27T21:00:00.000-05:00"
 ],
-"18527854": [
-24.5,
-"NBA",
-"Quentin Grimes",
-"Pts+Rebs+Asts",
-"LAL",
-"2026-12-27T21:00:00.000-05:00"
-],
 "18528069": [
 24.5,
 "NBA",
@@ -12903,6 +13151,22 @@
 "MEM",
 "2026-12-27T21:00:00.000-05:00"
 ],
+"18527804": [
+22.5,
+"NBA",
+"Quentin Grimes",
+"Pts+Asts",
+"LAL",
+"2026-12-27T21:00:00.000-05:00"
+],
+"18527859": [
+22.5,
+"NBA",
+"Quentin Grimes",
+"Pts+Rebs",
+"LAL",
+"2026-12-27T21:00:00.000-05:00"
+],
 "18528000": [
 22.5,
 "NBA",
@@ -12911,28 +13175,12 @@
 "MEM",
 "2026-12-27T21:00:00.000-05:00"
 ],
-"18527804": [
-21.5,
-"NBA",
-"Quentin Grimes",
-"Pts+Asts",
-"LAL",
-"2026-12-27T21:00:00.000-05:00"
-],
 "18528004": [
 21.5,
 "NBA",
 "Cameron Boozer",
 "Pts+Rebs+Asts",
 "MEM",
-"2026-12-27T21:00:00.000-05:00"
-],
-"18527883": [
-20.5,
-"NBA",
-"Quentin Grimes",
-"Pts+Rebs",
-"LAL",
 "2026-12-27T21:00:00.000-05:00"
 ],
 "18528015": [
@@ -12968,7 +13216,7 @@
 "2026-12-27T21:00:00.000-05:00"
 ],
 "18531367": [
-17.5,
+18.5,
 "NBA",
 "Quentin Grimes",
 "Points",
@@ -13085,14 +13333,6 @@
 "Cameron Boozer",
 "Points",
 "MEM",
-"2026-12-27T21:00:00.000-05:00"
-],
-"18530939": [
-12.5,
-"NBA",
-"Walker Kessler",
-"Points",
-"LAL",
 "2026-12-27T21:00:00.000-05:00"
 ],
 "18532355": [
@@ -15327,20 +15567,20 @@
 "ATL",
 "2026-12-27T13:00:00.000-05:00"
 ],
+"18539040": [
+12.5,
+"NFL",
+"Chris Blair",
+"Longest Reception",
+"ATL",
+"2026-12-27T13:00:00.000-05:00"
+],
 "18464635": [
 11.5,
 "NFL",
 "Chris Godwin Jr.",
 "Receiving Yards",
 "TB",
-"2026-12-27T13:00:00.000-05:00"
-],
-"18539040": [
-11.5,
-"NFL",
-"Chris Blair",
-"Longest Reception",
-"ATL",
 "2026-12-27T13:00:00.000-05:00"
 ],
 "18441766": [
@@ -17079,18 +17319,18 @@
 "MIA",
 "2026-12-27T13:00:00.000-05:00"
 ],
-"18444982": [
-13.0,
+"18461209": [
+13.5,
 "NFL",
-"Ladd McConkey",
+"Omarion Hampton",
 "Fantasy Score",
 "LAC",
 "2026-12-27T13:00:00.000-05:00"
 ],
-"18461209": [
+"18444982": [
 13.0,
 "NFL",
-"Omarion Hampton",
+"Ladd McConkey",
 "Fantasy Score",
 "LAC",
 "2026-12-27T13:00:00.000-05:00"
@@ -18247,20 +18487,20 @@
 "ARI",
 "2026-12-27T13:00:00.000-05:00"
 ],
+"18472140": [
+4.5,
+"NFL",
+"Reggie Virgil",
+"Rec Targets",
+"ARI",
+"2026-12-27T13:00:00.000-05:00"
+],
 "18472167": [
 4.5,
 "NFL",
 "Juwan Johnson",
 "Rec Targets",
 "NO",
-"2026-12-27T13:00:00.000-05:00"
-],
-"18472140": [
-4.0,
-"NFL",
-"Reggie Virgil",
-"Rec Targets",
-"ARI",
 "2026-12-27T13:00:00.000-05:00"
 ],
 "18472164": [
@@ -22991,20 +23231,20 @@
 "DET",
 "2026-12-28T20:15:00.000-05:00"
 ],
+"18388563": [
+66.5,
+"NFL",
+"Malik Nabers",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
 "18516798": [
 66.5,
 "NFL",
 "Jameson Williams",
 "Receiving Yards",
 "DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388563": [
-64.5,
-"NFL",
-"Malik Nabers",
-"Receiving Yards",
-"NYG",
 "2026-12-28T20:15:00.000-05:00"
 ],
 "18415092": [
@@ -25622,182 +25862,6 @@
 "INT",
 "WAKE",
 "2027-01-01T20:00:00.000-05:00"
-],
-"18512850": [
-70.5,
-"SOCCER",
-"Jordan Courtney-Perkins",
-"Passes Attempted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512445": [
-51.5,
-"SOCCER",
-"Rhys Youlley",
-"Passes Attempted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511496": [
-29.5,
-"SOCCER",
-"Harrison Devenish-Meares",
-"Passes Attempted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511438": [
-26.5,
-"SOCCER",
-"Alexander Robinson",
-"Passes Attempted",
-"Macarthur",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511982": [
-19.5,
-"SOCCER",
-"Al Hassan Touré",
-"Passes Attempted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512362": [
-18.5,
-"SOCCER",
-"Oriola Sunday",
-"Passes Attempted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512852": [
-12.5,
-"SOCCER",
-"Jordan Courtney-Perkins",
-"Outfield Fantasy Score",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511985": [
-12.0,
-"SOCCER",
-"Al Hassan Touré",
-"Outfield Fantasy Score",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511437": [
-9.5,
-"SOCCER",
-"Alexander Robinson",
-"Goalie Fantasy Score",
-"Macarthur",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511495": [
-9.5,
-"SOCCER",
-"Harrison Devenish-Meares",
-"Goalie Fantasy Score",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512364": [
-9.5,
-"SOCCER",
-"Oriola Sunday",
-"Outfield Fantasy Score",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512447": [
-9.5,
-"SOCCER",
-"Rhys Youlley",
-"Outfield Fantasy Score",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512851": [
-6.0,
-"SOCCER",
-"Jordan Courtney-Perkins",
-"Clearances",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511981": [
-3.0,
-"SOCCER",
-"Al Hassan Touré",
-"Shots",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512363": [
-2.5,
-"SOCCER",
-"Oriola Sunday",
-"Attempted Dribbles",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512862": [
-2.5,
-"SOCCER",
-"Rhys Youlley",
-"Crosses",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511984": [
-2.0,
-"SOCCER",
-"Al Hassan Touré",
-"Attempted Dribbles",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512361": [
-2.0,
-"SOCCER",
-"Oriola Sunday",
-"Shots",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18512446": [
-2.0,
-"SOCCER",
-"Rhys Youlley",
-"Tackles",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511983": [
-0.5,
-"SOCCER",
-"Al Hassan Touré",
-"Shots Assisted",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511042": [
-3.5,
-"SOCCER",
-"Alexander Robinson",
-"Goalie Saves",
-"Macarthur",
-"2026-12-28T03:00:00.000-05:00"
-],
-"18511041": [
-2.5,
-"SOCCER",
-"Harrison Devenish-Meares",
-"Goalie Saves",
-"Sydney",
-"2026-12-28T03:00:00.000-05:00"
 ],
 "18496897": [
 17.5,
