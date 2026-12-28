@@ -1887,14 +1887,6 @@
 "MIN",
 "2026-12-28T14:00:00.000-05:00"
 ],
-"18558693": [
-1.5,
-"NHL",
-"Ivan Barbashev",
-"Shots On Goal",
-"VGK",
-"2026-12-28T14:00:00.000-05:00"
-],
 "18558700": [
 1.5,
 "NHL",
@@ -2575,6 +2567,14 @@
 "EDM",
 "2026-12-28T19:00:00.000-05:00"
 ],
+"18568799": [
+1.5,
+"NHL",
+"Tom Wilson",
+"Shots On Goal",
+"WSH",
+"2026-12-28T19:00:00.000-05:00"
+],
 "18558827": [
 0.5,
 "NHL",
@@ -2942,1646 +2942,6 @@
 "Points",
 "LA",
 "2026-12-28T21:30:00.000-05:00"
-],
-"18426272": [
-264.5,
-"NFL",
-"Jared Goff",
-"Pass+Rush Yds",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388166": [
-257.5,
-"NFL",
-"Jared Goff",
-"Pass Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18417414": [
-239.5,
-"NFL",
-"J.J. McCarthy",
-"Pass+Rush Yds",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388165": [
-223.5,
-"NFL",
-"J.J. McCarthy",
-"Pass Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415123": [
-143.5,
-"NFL",
-"Jahmyr Gibbs",
-"Rush+Rec Yds",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18473904": [
-105.5,
-"NFL",
-"Jared Goff",
-"Passer Rating",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388422": [
-102.5,
-"NFL",
-"Jahmyr Gibbs",
-"Rush Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18473905": [
-88.5,
-"NFL",
-"J.J. McCarthy",
-"Passer Rating",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388563": [
-69.5,
-"NFL",
-"Malik Nabers",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18464617": [
-67.5,
-"NFL",
-"Amon-Ra St. Brown",
-"Receiving Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415489": [
-66.2,
-"NFL",
-"Jared Goff",
-"Completion Percentage",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18516798": [
-64.5,
-"NFL",
-"Jameson Williams",
-"Receiving Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415092": [
-61.5,
-"NFL",
-"Cam Skattebo",
-"Rush+Rec Yds",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415408": [
-58.7,
-"NFL",
-"J.J. McCarthy",
-"Completion Percentage",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388564": [
-52.5,
-"NFL",
-"Isaiah Likely",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388421": [
-49.5,
-"NFL",
-"Cam Skattebo",
-"Rush Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18508564": [
-42.5,
-"NFL",
-"Sam LaPorta",
-"Receiving Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407747": [
-40.5,
-"NFL",
-"Malachi Fields",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567315": [
-38.5,
-"NFL",
-"Jared Goff",
-"Longest Completion",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567318": [
-37.5,
-"NFL",
-"J.J. McCarthy",
-"Longest Completion",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415094": [
-36.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Rush+Rec Yds",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388426": [
-34.5,
-"NFL",
-"Jahmyr Gibbs",
-"Receiving Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415474": [
-32.5,
-"NFL",
-"Jared Goff",
-"Pass Attempts",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415415": [
-31.5,
-"NFL",
-"J.J. McCarthy",
-"Pass Attempts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415128": [
-25.5,
-"NFL",
-"Jahmyr Gibbs",
-"Fantasy Score",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415501": [
-25.5,
-"NFL",
-"Jahmyr Gibbs",
-"Rush Yards in First 5 Attempts",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18566679": [
-25.5,
-"NFL",
-"Jameson Williams",
-"Longest Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18426271": [
-24.5,
-"NFL",
-"Malik Nabers",
-"Longest Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407765": [
-23.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Rush Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415470": [
-22.5,
-"NFL",
-"Jared Goff",
-"Pass Completions",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18499099": [
-22.5,
-"NFL",
-"Amon-Ra St. Brown",
-"Longest Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438101": [
-20.5,
-"NFL",
-"Malachi Fields",
-"Longest Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438988": [
-20.5,
-"NFL",
-"Jahmyr Gibbs",
-"Rush Attempts",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567338": [
-20.5,
-"NFL",
-"Jahmyr Gibbs",
-"Longest Rush",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18426273": [
-19.5,
-"NFL",
-"Isaiah Likely",
-"Longest Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415409": [
-18.5,
-"NFL",
-"J.J. McCarthy",
-"Pass Completions",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415803": [
-18.5,
-"NFL",
-"Cam Skattebo",
-"Rush Yards in First 5 Attempts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18417143": [
-18.5,
-"NFL",
-"Jared Goff",
-"Fantasy Score",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18566678": [
-17.5,
-"NFL",
-"Sam LaPorta",
-"Longest Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18464680": [
-17.0,
-"NFL",
-"Amon-Ra St. Brown",
-"Fantasy Score",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18417147": [
-15.5,
-"NFL",
-"J.J. McCarthy",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438983": [
-15.5,
-"NFL",
-"Jahmyr Gibbs",
-"Longest Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415112": [
-14.0,
-"NFL",
-"Malik Nabers",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18436026": [
-13.0,
-"NFL",
-"Cam Skattebo",
-"Rush Attempts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388149": [
-12.5,
-"NFL",
-"J.J. McCarthy",
-"Rush Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567333": [
-12.5,
-"NFL",
-"Cam Skattebo",
-"Longest Rush",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415093": [
-12.0,
-"NFL",
-"Isaiah Likely",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480118": [
-11.5,
-"NFL",
-"Jameson Williams",
-"Yards on First Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480119": [
-11.5,
-"NFL",
-"Malik Nabers",
-"Yards on First Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480120": [
-10.5,
-"NFL",
-"Isaiah Likely",
-"Yards on First Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415111": [
-10.0,
-"NFL",
-"Cam Skattebo",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407677": [
-9.5,
-"NFL",
-"Cam Skattebo",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480115": [
-9.5,
-"NFL",
-"Amon-Ra St. Brown",
-"Yards on First Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567319": [
-9.5,
-"NFL",
-"J.J. McCarthy",
-"Longest Rush",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18567328": [
-9.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Longest Rush",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18479056": [
-9.0,
-"NFL",
-"Amon-Ra St. Brown",
-"Rec Targets",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423909": [
-8.5,
-"NFL",
-"Malik Nabers",
-"Rec Targets",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18507216": [
-8.5,
-"NFL",
-"Jake Bates",
-"Fantasy Score",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18555456": [
-8.5,
-"NFL",
-"Micah McFadden",
-"Tackles+Ast",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18561755": [
-8.5,
-"NFL",
-"Arvell Reese",
-"Tackles+Ast",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407726": [
-7.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415110": [
-7.5,
-"NFL",
-"Malachi Fields",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438456": [
-7.5,
-"NFL",
-"Jake Bates",
-"Kicking Points",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438997": [
-7.5,
-"NFL",
-"Cam Skattebo",
-"Longest Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480117": [
-7.5,
-"NFL",
-"Sam LaPorta",
-"Yards on First Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18507217": [
-7.5,
-"NFL",
-"Ben Sauls",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18555532": [
-7.5,
-"NFL",
-"Devin White",
-"Tackles+Ast",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18568019": [
-7.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Longest Reception",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415490": [
-6.5,
-"NFL",
-"Jared Goff",
-"Completions in First 10 Pass Attempts",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423907": [
-6.5,
-"NFL",
-"Isaiah Likely",
-"Rec Targets",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18438387": [
-6.5,
-"NFL",
-"Ben Sauls",
-"Kicking Points",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18460452": [
-6.5,
-"NFL",
-"Jared Goff",
-"Consecutive Pass Completions",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18565224": [
-6.5,
-"NFL",
-"Ar'Darius Washington",
-"Tackles+Ast",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415088": [
-6.0,
-"NFL",
-"Tyrone Tracy Jr.",
-"Fantasy Score",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415414": [
-6.0,
-"NFL",
-"J.J. McCarthy",
-"Completions in First 10 Pass Attempts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407707": [
-5.5,
-"NFL",
-"Malik Nabers",
-"Receptions",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423905": [
-5.5,
-"NFL",
-"Jahmyr Gibbs",
-"Rec Targets",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18460451": [
-5.5,
-"NFL",
-"J.J. McCarthy",
-"Consecutive Pass Completions",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415500": [
-5.0,
-"NFL",
-"Jahmyr Gibbs",
-"Rush Yards Per Carry",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423908": [
-4.5,
-"NFL",
-"Malachi Fields",
-"Rec Targets",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18480116": [
-4.5,
-"NFL",
-"Jahmyr Gibbs",
-"Yards on First Reception",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18508565": [
-4.5,
-"NFL",
-"Sam LaPorta",
-"Receptions",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415809": [
-3.7,
-"NFL",
-"Cam Skattebo",
-"Rush Yards Per Carry",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18485287": [
-3.5,
-"NFL",
-"Jordan Stout",
-"Punts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18516946": [
-3.5,
-"NFL",
-"Xavier Gipson",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18485288": [
-3.0,
-"NFL",
-"Jack Fox",
-"Punts",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18415828": [
-2.5,
-"NFL",
-"J.J. McCarthy",
-"Rush Attempts",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423906": [
-2.5,
-"NFL",
-"Cam Skattebo",
-"Rec Targets",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18471273": [
-2.0,
-"NFL",
-"Jared Goff",
-"Pass TDs",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18473906": [
-2.0,
-"NFL",
-"Jared Goff",
-"Sacks Taken",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18388150": [
-1.5,
-"NFL",
-"Jared Goff",
-"Rush Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407666": [
-1.5,
-"NFL",
-"Jake Bates",
-"FG Made",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18407753": [
-1.5,
-"NFL",
-"Cam Skattebo",
-"Receptions",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18423910": [
-1.5,
-"NFL",
-"Tyrone Tracy Jr.",
-"Rec Targets",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18485289": [
-1.5,
-"NFL",
-"Jordan Stout",
-"Punts Inside 20",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18516916": [
-0.5,
-"NFL",
-"Jalin Hyatt",
-"Receiving Yards",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18516948": [
-0.5,
-"NFL",
-"Jalin Hyatt",
-"Receptions",
-"NYG",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18519909": [
-0.5,
-"NFL",
-"Brock Wright",
-"Receiving Yards",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18561301": [
-0.5,
-"NFL",
-"Amon-Ra St. Brown",
-"Anytime TDs",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18562401": [
-0.5,
-"NFL",
-"Brock Wright",
-"Receptions",
-"DET",
-"2026-12-28T20:15:00.000-05:00"
-],
-"18560867": [
-295.5,
-"NFL",
-"Joe Burrow",
-"Pass+Rush Yds",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559160": [
-286.5,
-"NFL",
-"Joe Burrow",
-"Pass Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559179": [
-242.5,
-"NFL",
-"Jacoby Brissett",
-"Pass Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559873": [
-89.5,
-"NFL",
-"Ja'Marr Chase",
-"Receiving Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559858": [
-74.5,
-"NFL",
-"Zay Flowers",
-"Receiving Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559872": [
-67.5,
-"NFL",
-"Chase Brown",
-"Rush+Rec Yds",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559865": [
-66.5,
-"NFL",
-"Tee Higgins",
-"Receiving Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18560065": [
-55.5,
-"NFL",
-"Justice Hill",
-"Rush+Rec Yds",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561051": [
-52.5,
-"NFL",
-"Samaje Perine",
-"Rush+Rec Yds",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559230": [
-49.5,
-"NFL",
-"Derrick Henry",
-"Rush Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559214": [
-44.5,
-"NFL",
-"Chase Brown",
-"Rush Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559875": [
-40.5,
-"NFL",
-"Ja'Kobi Lane",
-"Receiving Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559229": [
-36.5,
-"NFL",
-"Justice Hill",
-"Rush Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559232": [
-36.5,
-"NFL",
-"Samaje Perine",
-"Rush Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561067": [
-34.5,
-"NFL",
-"Jacoby Brissett",
-"Pass Attempts",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18563146": [
-34.5,
-"NFL",
-"Joe Burrow",
-"Pass Attempts",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559866": [
-25.5,
-"NFL",
-"Mark Andrews",
-"Receiving Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561013": [
-25.5,
-"NFL",
-"Joe Burrow",
-"Pass Completions",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559860": [
-23.5,
-"NFL",
-"Mike Gesicki",
-"Receiving Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559857": [
-18.5,
-"NFL",
-"Chase Brown",
-"Receiving Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18560064": [
-15.5,
-"NFL",
-"Justice Hill",
-"Receiving Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561031": [
-11.5,
-"NFL",
-"Derrick Henry",
-"Rush Attempts",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561042": [
-9.5,
-"NFL",
-"Samaje Perine",
-"Rush Attempts",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561009": [
-8.5,
-"NFL",
-"Justice Hill",
-"Rush Attempts",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559201": [
-6.5,
-"NFL",
-"Jacoby Brissett",
-"Rush Yards",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559217": [
-6.5,
-"NFL",
-"Joe Burrow",
-"Rush Yards",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559864": [
-4.5,
-"NFL",
-"Tee Higgins",
-"Receptions",
-"CIN",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18559859": [
-3.5,
-"NFL",
-"Ja'Kobi Lane",
-"Receptions",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18561023": [
-2.5,
-"NFL",
-"Justice Hill",
-"Receptions",
-"BAL",
-"2026-12-31T20:15:00.000-05:00"
-],
-"18568242": [
-242.5,
-"NFL",
-"Patrick Mahomes",
-"Pass Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568247": [
-215.5,
-"NFL",
-"Justin Herbert",
-"Pass Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568424": [
-103.5,
-"NFL",
-"Kenneth Walker III",
-"Rush+Rec Yds",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568386": [
-82.5,
-"NFL",
-"Kenneth Walker III",
-"Rush Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568610": [
-72.5,
-"NFL",
-"Omarion Hampton",
-"Rush+Rec Yds",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568388": [
-59.5,
-"NFL",
-"Omarion Hampton",
-"Rush Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568404": [
-57.5,
-"NFL",
-"Travis Kelce",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568754": [
-54.5,
-"NFL",
-"Ladd McConkey",
-"Receiving Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568742": [
-47.5,
-"NFL",
-"Quentin Johnston",
-"Receiving Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568407": [
-42.5,
-"NFL",
-"Rashee Rice",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568408": [
-39.5,
-"NFL",
-"Josh Downs",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568476": [
-33.5,
-"NFL",
-"Justin Herbert",
-"Pass Attempts",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568418": [
-32.5,
-"NFL",
-"Emmett Johnson",
-"Rush+Rec Yds",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568462": [
-32.5,
-"NFL",
-"Patrick Mahomes",
-"Pass Attempts",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568753": [
-25.5,
-"NFL",
-"David Njoku",
-"Receiving Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568389": [
-23.5,
-"NFL",
-"Justin Herbert",
-"Rush Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568699": [
-22.5,
-"NFL",
-"Charlie Kolar",
-"Receiving Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568468": [
-20.5,
-"NFL",
-"Justin Herbert",
-"Pass Completions",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568477": [
-20.5,
-"NFL",
-"Patrick Mahomes",
-"Pass Completions",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568385": [
-16.5,
-"NFL",
-"Emmett Johnson",
-"Rush Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568419": [
-15.5,
-"NFL",
-"Kenneth Walker III",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568421": [
-14.5,
-"NFL",
-"Cyrus Allen",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568425": [
-14.5,
-"NFL",
-"Noah Gray",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568423": [
-11.5,
-"NFL",
-"Emmett Johnson",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568387": [
-9.5,
-"NFL",
-"Patrick Mahomes",
-"Rush Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568429": [
-9.5,
-"NFL",
-"Xavier Worthy",
-"Receiving Yards",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568622": [
-8.5,
-"NFL",
-"Omarion Hampton",
-"Receiving Yards",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568403": [
-4.5,
-"NFL",
-"Travis Kelce",
-"Receptions",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568594": [
-4.5,
-"NFL",
-"Ladd McConkey",
-"Receptions",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568426": [
-2.5,
-"NFL",
-"Kenneth Walker III",
-"Receptions",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568597": [
-2.5,
-"NFL",
-"Charlie Kolar",
-"Receptions",
-"LAC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18568422": [
-1.5,
-"NFL",
-"Noah Gray",
-"Receptions",
-"KC",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18555517": [
-50.5,
-"SOCCER",
-"Alex Rufer",
-"Passes Attempted",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555080": [
-47.5,
-"SOCCER",
-"Jordi Valadon",
-"Passes Attempted",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555128": [
-35.5,
-"SOCCER",
-"Guillermo May",
-"Passes Attempted",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555472": [
-34.5,
-"SOCCER",
-"Bryce Duke",
-"Passes Attempted",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555446": [
-16.5,
-"SOCCER",
-"Corban Piper",
-"Passes Attempted",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555631": [
-7.5,
-"SOCCER",
-"Bill Tuiloma",
-"Clearances",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18556235": [
-3.5,
-"SOCCER",
-"Jordi Valadon",
-"Tackles",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18556244": [
-3.5,
-"SOCCER",
-"Joshua Inserra",
-"Tackles",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555621": [
-2.0,
-"SOCCER",
-"Bryce Duke",
-"Attempted Dribbles",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555626": [
-2.0,
-"SOCCER",
-"Max Anderson",
-"Tackles",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555553": [
-1.5,
-"SOCCER",
-"Bryce Duke",
-"Shots Assisted",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555570": [
-1.5,
-"SOCCER",
-"Max Anderson",
-"Attempted Dribbles",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555870": [
-1.5,
-"SOCCER",
-"Guillermo May",
-"Attempted Dribbles",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555559": [
-0.5,
-"SOCCER",
-"Corban Piper",
-"Shots Assisted",
-"Wellington",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555687": [
-0.5,
-"SOCCER",
-"Jordi Valadon",
-"Shots Assisted",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18555869": [
-0.5,
-"SOCCER",
-"Guillermo May",
-"Shots Assisted",
-"Mel Victory",
-"2026-12-29T03:00:00.000-05:00"
-],
-"18542783": [
-9.5,
-"SOCCER",
-"Jack Duncan",
-"Goalie Fantasy Score",
-"Mel Victory",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18542784": [
-9.5,
-"SOCCER",
-"Henry Gray",
-"Goalie Fantasy Score",
-"Wellington",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18556264": [
-7.5,
-"SOCCER",
-"Philipp Ziereis",
-"Clearances",
-"Mel Victory",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18555648": [
-0.5,
-"SOCCER",
-"Charles Nduka",
-"Shots Assisted",
-"Mel Victory",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18555100": [
-14.5,
-"SOCCER",
-"Charles Nduka",
-"Passes Attempted",
-"Mel Victory",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18542781": [
-3.0,
-"SOCCER",
-"Jack Duncan",
-"Goalie Saves",
-"Mel Victory",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18491947": [
-2.5,
-"SOCCER",
-"Corban Piper",
-"Shots",
-"Wellington",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18542782": [
-2.5,
-"SOCCER",
-"Henry Gray",
-"Goalie Saves",
-"Wellington",
-"2026-12-29T03:45:00.000-05:00"
-],
-"18542748": [
-9.5,
-"SOCCER",
-"Lukas Jensen",
-"Goalie Fantasy Score",
-"Millwall",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542750": [
-9.5,
-"SOCCER",
-"Daniel Bielica",
-"Goalie Fantasy Score",
-"Portsmouth",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542767": [
-10.5,
-"SOCCER",
-"Adam Davies",
-"Goalie Fantasy Score",
-"Sheff Utd",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542768": [
-9.5,
-"SOCCER",
-"Jacob Widell Zetterström",
-"Goalie Fantasy Score",
-"Derby",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542771": [
-10.5,
-"SOCCER",
-"Max O'Leary",
-"Goalie Fantasy Score",
-"West Brom",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542772": [
-9.5,
-"SOCCER",
-"Lee Nicholls",
-"Goalie Fantasy Score",
-"Preston",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542775": [
-10.5,
-"SOCCER",
-"Daniel Grimshaw",
-"Goalie Fantasy Score",
-"Norwich",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542773": [
-9.5,
-"SOCCER",
-"Arthur Okonkwo",
-"Goalie Fantasy Score",
-"Charlton",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542776": [
-9.5,
-"SOCCER",
-"Viktor Johansson",
-"Goalie Fantasy Score",
-"Stoke",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542778": [
-9.5,
-"SOCCER",
-"Bradley Collins",
-"Goalie Fantasy Score",
-"Bristol C",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542662": [
-3.0,
-"SOCCER",
-"Daniel Bielica",
-"Goalie Saves",
-"Portsmouth",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542661": [
-2.5,
-"SOCCER",
-"Lukas Jensen",
-"Goalie Saves",
-"Millwall",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542659": [
-3.5,
-"SOCCER",
-"Jacob Widell Zetterström",
-"Goalie Saves",
-"Derby",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542660": [
-2.5,
-"SOCCER",
-"Adam Davies",
-"Goalie Saves",
-"Sheff Utd",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542666": [
-4.0,
-"SOCCER",
-"Lee Nicholls",
-"Goalie Saves",
-"Preston",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542665": [
-2.5,
-"SOCCER",
-"Max O'Leary",
-"Goalie Saves",
-"West Brom",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542664": [
-4.0,
-"SOCCER",
-"Arthur Okonkwo",
-"Goalie Saves",
-"Charlton",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542663": [
-2.0,
-"SOCCER",
-"Daniel Grimshaw",
-"Goalie Saves",
-"Norwich",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542657": [
-3.0,
-"SOCCER",
-"Bradley Collins",
-"Goalie Saves",
-"Bristol C",
-"2026-12-29T14:45:00.000-05:00"
-],
-"18542658": [
-2.5,
-"SOCCER",
-"Viktor Johansson",
-"Goalie Saves",
-"Stoke",
-"2026-12-29T14:45:00.000-05:00"
 ],
 "18552706": [
 32.5,
@@ -4967,6 +3327,14 @@
 "TOR",
 "2026-12-28T19:30:00.000-05:00"
 ],
+"18552690": [
+11.0,
+"NBA",
+"Yves Missi",
+"Pts+Rebs",
+"NOP",
+"2026-12-28T19:30:00.000-05:00"
+],
 "18552622": [
 10.5,
 "NBA",
@@ -4989,6 +3357,14 @@
 "Saddiq Bey",
 "Points",
 "NOP",
+"2026-12-28T19:30:00.000-05:00"
+],
+"18552682": [
+10.0,
+"NBA",
+"RJ Barrett",
+"Rebs+Asts",
+"TOR",
 "2026-12-28T19:30:00.000-05:00"
 ],
 "18552628": [
@@ -5069,6 +3445,14 @@
 "Derik Queen",
 "Rebs+Asts",
 "NOP",
+"2026-12-28T19:30:00.000-05:00"
+],
+"18552796": [
+8.0,
+"NBA",
+"Allen Graves",
+"Points",
+"TOR",
 "2026-12-28T19:30:00.000-05:00"
 ],
 "18552602": [
@@ -5253,14 +3637,6 @@
 "Jakob Poeltl",
 "Two Pointers Made",
 "TOR",
-"2026-12-28T19:30:00.000-05:00"
-],
-"18558518": [
-4.5,
-"NBA",
-"Zion Williamson",
-"Free Throws Made",
-"NOP",
 "2026-12-28T19:30:00.000-05:00"
 ],
 "18560818": [
@@ -5720,7 +4096,7 @@
 "2026-12-28T20:00:00.000-05:00"
 ],
 "18559453": [
-27.5,
+26.5,
 "NBA",
 "Evan Mobley",
 "Pts+Rebs+Asts",
@@ -6159,6 +4535,14 @@
 "BOS",
 "2026-12-28T20:00:00.000-05:00"
 ],
+"18564837": [
+8.0,
+"NBA",
+"Meleek Thomas",
+"Points",
+"CLE",
+"2026-12-28T20:00:00.000-05:00"
+],
 "18559295": [
 7.5,
 "NBA",
@@ -6247,14 +4631,6 @@
 "BOS",
 "2026-12-28T20:00:00.000-05:00"
 ],
-"18566069": [
-6.5,
-"NBA",
-"Craig Porter Jr.",
-"Rebs+Asts",
-"CLE",
-"2026-12-28T20:00:00.000-05:00"
-],
 "18559361": [
 5.5,
 "NBA",
@@ -6279,14 +4655,6 @@
 "BOS",
 "2026-12-28T20:00:00.000-05:00"
 ],
-"18562749": [
-5.5,
-"NBA",
-"Mitchell Robinson",
-"Points",
-"BOS",
-"2026-12-28T20:00:00.000-05:00"
-],
 "18559411": [
 4.5,
 "NBA",
@@ -6301,14 +4669,6 @@
 "Sam Hauser",
 "FG Attempted",
 "BOS",
-"2026-12-28T20:00:00.000-05:00"
-],
-"18559578": [
-4.5,
-"NBA",
-"Jarrett Allen",
-"Two Pointers Made",
-"CLE",
 "2026-12-28T20:00:00.000-05:00"
 ],
 "18559733": [
@@ -6332,6 +4692,14 @@
 "NBA",
 "Payton Pritchard",
 "Assists",
+"BOS",
+"2026-12-28T20:00:00.000-05:00"
+],
+"18562749": [
+4.5,
+"NBA",
+"Mitchell Robinson",
+"Points",
 "BOS",
 "2026-12-28T20:00:00.000-05:00"
 ],
@@ -7575,6 +5943,14 @@
 "PHX",
 "2026-12-28T21:00:00.000-05:00"
 ],
+"18570450": [
+1.5,
+"NBA",
+"Luke Kennard",
+"3-PT Made",
+"PHX",
+"2026-12-28T21:00:00.000-05:00"
+],
 "18563141": [
 0.5,
 "NBA",
@@ -7613,6 +5989,14 @@
 "Yaxel Lendeborg",
 "Blocked Shots",
 "GSW",
+"2026-12-28T21:00:00.000-05:00"
+],
+"18570443": [
+0.5,
+"NBA",
+"Luke Kennard",
+"Blks+Stls",
+"PHX",
 "2026-12-28T21:00:00.000-05:00"
 ],
 "18567493": [
@@ -8037,6 +6421,14 @@
 "Rui Hachimura",
 "Points",
 "DEN",
+"2026-12-28T22:30:00.000-05:00"
+],
+"18566456": [
+13.0,
+"NBA",
+"Rudy Gobert",
+"Rebs+Asts",
+"MIN",
 "2026-12-28T22:30:00.000-05:00"
 ],
 "18561965": [
@@ -8558,6 +6950,1302 @@
 "3-PT Attempted",
 "DEN",
 "2026-12-28T22:40:00.000-05:00"
+],
+"18426272": [
+264.5,
+"NFL",
+"Jared Goff",
+"Pass+Rush Yds",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388166": [
+257.5,
+"NFL",
+"Jared Goff",
+"Pass Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18417414": [
+239.5,
+"NFL",
+"J.J. McCarthy",
+"Pass+Rush Yds",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388165": [
+223.5,
+"NFL",
+"J.J. McCarthy",
+"Pass Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415123": [
+143.5,
+"NFL",
+"Jahmyr Gibbs",
+"Rush+Rec Yds",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18473904": [
+105.5,
+"NFL",
+"Jared Goff",
+"Passer Rating",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388422": [
+102.5,
+"NFL",
+"Jahmyr Gibbs",
+"Rush Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18473905": [
+88.5,
+"NFL",
+"J.J. McCarthy",
+"Passer Rating",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388563": [
+69.5,
+"NFL",
+"Malik Nabers",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18464617": [
+67.5,
+"NFL",
+"Amon-Ra St. Brown",
+"Receiving Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415489": [
+66.2,
+"NFL",
+"Jared Goff",
+"Completion Percentage",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18516798": [
+64.5,
+"NFL",
+"Jameson Williams",
+"Receiving Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415092": [
+61.5,
+"NFL",
+"Cam Skattebo",
+"Rush+Rec Yds",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415408": [
+58.7,
+"NFL",
+"J.J. McCarthy",
+"Completion Percentage",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388564": [
+52.5,
+"NFL",
+"Isaiah Likely",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388421": [
+49.5,
+"NFL",
+"Cam Skattebo",
+"Rush Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18508564": [
+42.5,
+"NFL",
+"Sam LaPorta",
+"Receiving Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407747": [
+40.5,
+"NFL",
+"Malachi Fields",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567315": [
+38.5,
+"NFL",
+"Jared Goff",
+"Longest Completion",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567318": [
+37.5,
+"NFL",
+"J.J. McCarthy",
+"Longest Completion",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415094": [
+36.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Rush+Rec Yds",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388426": [
+34.5,
+"NFL",
+"Jahmyr Gibbs",
+"Receiving Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415474": [
+32.5,
+"NFL",
+"Jared Goff",
+"Pass Attempts",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415415": [
+31.5,
+"NFL",
+"J.J. McCarthy",
+"Pass Attempts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415128": [
+25.5,
+"NFL",
+"Jahmyr Gibbs",
+"Fantasy Score",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415501": [
+25.5,
+"NFL",
+"Jahmyr Gibbs",
+"Rush Yards in First 5 Attempts",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18566679": [
+25.5,
+"NFL",
+"Jameson Williams",
+"Longest Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18426271": [
+24.5,
+"NFL",
+"Malik Nabers",
+"Longest Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407765": [
+23.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Rush Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415470": [
+22.5,
+"NFL",
+"Jared Goff",
+"Pass Completions",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18499099": [
+22.5,
+"NFL",
+"Amon-Ra St. Brown",
+"Longest Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438101": [
+20.5,
+"NFL",
+"Malachi Fields",
+"Longest Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438988": [
+20.5,
+"NFL",
+"Jahmyr Gibbs",
+"Rush Attempts",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567338": [
+20.5,
+"NFL",
+"Jahmyr Gibbs",
+"Longest Rush",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18426273": [
+19.5,
+"NFL",
+"Isaiah Likely",
+"Longest Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415409": [
+18.5,
+"NFL",
+"J.J. McCarthy",
+"Pass Completions",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415803": [
+18.5,
+"NFL",
+"Cam Skattebo",
+"Rush Yards in First 5 Attempts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18417143": [
+18.5,
+"NFL",
+"Jared Goff",
+"Fantasy Score",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18566678": [
+17.5,
+"NFL",
+"Sam LaPorta",
+"Longest Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18464680": [
+17.0,
+"NFL",
+"Amon-Ra St. Brown",
+"Fantasy Score",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18417147": [
+15.5,
+"NFL",
+"J.J. McCarthy",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438983": [
+15.5,
+"NFL",
+"Jahmyr Gibbs",
+"Longest Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415112": [
+14.0,
+"NFL",
+"Malik Nabers",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18436026": [
+13.0,
+"NFL",
+"Cam Skattebo",
+"Rush Attempts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388149": [
+12.5,
+"NFL",
+"J.J. McCarthy",
+"Rush Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567333": [
+12.5,
+"NFL",
+"Cam Skattebo",
+"Longest Rush",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415093": [
+12.0,
+"NFL",
+"Isaiah Likely",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480118": [
+11.5,
+"NFL",
+"Jameson Williams",
+"Yards on First Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480119": [
+11.5,
+"NFL",
+"Malik Nabers",
+"Yards on First Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480120": [
+10.5,
+"NFL",
+"Isaiah Likely",
+"Yards on First Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415111": [
+10.0,
+"NFL",
+"Cam Skattebo",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407677": [
+9.5,
+"NFL",
+"Cam Skattebo",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480115": [
+9.5,
+"NFL",
+"Amon-Ra St. Brown",
+"Yards on First Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567319": [
+9.5,
+"NFL",
+"J.J. McCarthy",
+"Longest Rush",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18567328": [
+9.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Longest Rush",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18479056": [
+9.0,
+"NFL",
+"Amon-Ra St. Brown",
+"Rec Targets",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423909": [
+8.5,
+"NFL",
+"Malik Nabers",
+"Rec Targets",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18507216": [
+8.5,
+"NFL",
+"Jake Bates",
+"Fantasy Score",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18555456": [
+8.5,
+"NFL",
+"Micah McFadden",
+"Tackles+Ast",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18561755": [
+8.5,
+"NFL",
+"Arvell Reese",
+"Tackles+Ast",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407726": [
+7.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415110": [
+7.5,
+"NFL",
+"Malachi Fields",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438456": [
+7.5,
+"NFL",
+"Jake Bates",
+"Kicking Points",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438997": [
+7.5,
+"NFL",
+"Cam Skattebo",
+"Longest Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480117": [
+7.5,
+"NFL",
+"Sam LaPorta",
+"Yards on First Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18507217": [
+7.5,
+"NFL",
+"Ben Sauls",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18555532": [
+7.5,
+"NFL",
+"Devin White",
+"Tackles+Ast",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18568019": [
+7.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Longest Reception",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415490": [
+6.5,
+"NFL",
+"Jared Goff",
+"Completions in First 10 Pass Attempts",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423907": [
+6.5,
+"NFL",
+"Isaiah Likely",
+"Rec Targets",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18438387": [
+6.5,
+"NFL",
+"Ben Sauls",
+"Kicking Points",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18460452": [
+6.5,
+"NFL",
+"Jared Goff",
+"Consecutive Pass Completions",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18565224": [
+6.5,
+"NFL",
+"Ar'Darius Washington",
+"Tackles+Ast",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415088": [
+6.0,
+"NFL",
+"Tyrone Tracy Jr.",
+"Fantasy Score",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415414": [
+6.0,
+"NFL",
+"J.J. McCarthy",
+"Completions in First 10 Pass Attempts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18464619": [
+6.0,
+"NFL",
+"Amon-Ra St. Brown",
+"Receptions",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407707": [
+5.5,
+"NFL",
+"Malik Nabers",
+"Receptions",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423905": [
+5.5,
+"NFL",
+"Jahmyr Gibbs",
+"Rec Targets",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18460451": [
+5.5,
+"NFL",
+"J.J. McCarthy",
+"Consecutive Pass Completions",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415500": [
+5.0,
+"NFL",
+"Jahmyr Gibbs",
+"Rush Yards Per Carry",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423908": [
+4.5,
+"NFL",
+"Malachi Fields",
+"Rec Targets",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18480116": [
+4.5,
+"NFL",
+"Jahmyr Gibbs",
+"Yards on First Reception",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18508565": [
+4.5,
+"NFL",
+"Sam LaPorta",
+"Receptions",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415809": [
+3.7,
+"NFL",
+"Cam Skattebo",
+"Rush Yards Per Carry",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18485287": [
+3.5,
+"NFL",
+"Jordan Stout",
+"Punts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18516946": [
+3.5,
+"NFL",
+"Xavier Gipson",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18485288": [
+3.0,
+"NFL",
+"Jack Fox",
+"Punts",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18415828": [
+2.5,
+"NFL",
+"J.J. McCarthy",
+"Rush Attempts",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423906": [
+2.5,
+"NFL",
+"Cam Skattebo",
+"Rec Targets",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18471273": [
+2.0,
+"NFL",
+"Jared Goff",
+"Pass TDs",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18473906": [
+2.0,
+"NFL",
+"Jared Goff",
+"Sacks Taken",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18388150": [
+1.5,
+"NFL",
+"Jared Goff",
+"Rush Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407666": [
+1.5,
+"NFL",
+"Jake Bates",
+"FG Made",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18407753": [
+1.5,
+"NFL",
+"Cam Skattebo",
+"Receptions",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18423910": [
+1.5,
+"NFL",
+"Tyrone Tracy Jr.",
+"Rec Targets",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18485289": [
+1.5,
+"NFL",
+"Jordan Stout",
+"Punts Inside 20",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18516916": [
+0.5,
+"NFL",
+"Jalin Hyatt",
+"Receiving Yards",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18516948": [
+0.5,
+"NFL",
+"Jalin Hyatt",
+"Receptions",
+"NYG",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18519909": [
+0.5,
+"NFL",
+"Brock Wright",
+"Receiving Yards",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18561301": [
+0.5,
+"NFL",
+"Amon-Ra St. Brown",
+"Anytime TDs",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18562401": [
+0.5,
+"NFL",
+"Brock Wright",
+"Receptions",
+"DET",
+"2026-12-28T20:15:00.000-05:00"
+],
+"18560867": [
+295.5,
+"NFL",
+"Joe Burrow",
+"Pass+Rush Yds",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559160": [
+286.5,
+"NFL",
+"Joe Burrow",
+"Pass Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559179": [
+242.5,
+"NFL",
+"Jacoby Brissett",
+"Pass Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559873": [
+89.5,
+"NFL",
+"Ja'Marr Chase",
+"Receiving Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559858": [
+74.5,
+"NFL",
+"Zay Flowers",
+"Receiving Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559872": [
+67.5,
+"NFL",
+"Chase Brown",
+"Rush+Rec Yds",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559865": [
+66.5,
+"NFL",
+"Tee Higgins",
+"Receiving Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18560065": [
+55.5,
+"NFL",
+"Justice Hill",
+"Rush+Rec Yds",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561051": [
+52.5,
+"NFL",
+"Samaje Perine",
+"Rush+Rec Yds",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559230": [
+49.5,
+"NFL",
+"Derrick Henry",
+"Rush Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559214": [
+44.5,
+"NFL",
+"Chase Brown",
+"Rush Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559875": [
+40.5,
+"NFL",
+"Ja'Kobi Lane",
+"Receiving Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559229": [
+36.5,
+"NFL",
+"Justice Hill",
+"Rush Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559232": [
+36.5,
+"NFL",
+"Samaje Perine",
+"Rush Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561067": [
+34.5,
+"NFL",
+"Jacoby Brissett",
+"Pass Attempts",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18563146": [
+34.5,
+"NFL",
+"Joe Burrow",
+"Pass Attempts",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559866": [
+25.5,
+"NFL",
+"Mark Andrews",
+"Receiving Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561013": [
+25.5,
+"NFL",
+"Joe Burrow",
+"Pass Completions",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559860": [
+23.5,
+"NFL",
+"Mike Gesicki",
+"Receiving Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559857": [
+18.5,
+"NFL",
+"Chase Brown",
+"Receiving Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18560064": [
+15.5,
+"NFL",
+"Justice Hill",
+"Receiving Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561031": [
+11.5,
+"NFL",
+"Derrick Henry",
+"Rush Attempts",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561042": [
+9.5,
+"NFL",
+"Samaje Perine",
+"Rush Attempts",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561009": [
+8.5,
+"NFL",
+"Justice Hill",
+"Rush Attempts",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559201": [
+6.5,
+"NFL",
+"Jacoby Brissett",
+"Rush Yards",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559217": [
+6.5,
+"NFL",
+"Joe Burrow",
+"Rush Yards",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559864": [
+4.5,
+"NFL",
+"Tee Higgins",
+"Receptions",
+"CIN",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18559859": [
+3.5,
+"NFL",
+"Ja'Kobi Lane",
+"Receptions",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18561023": [
+2.5,
+"NFL",
+"Justice Hill",
+"Receptions",
+"BAL",
+"2026-12-31T20:15:00.000-05:00"
+],
+"18568242": [
+242.5,
+"NFL",
+"Patrick Mahomes",
+"Pass Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568247": [
+215.5,
+"NFL",
+"Justin Herbert",
+"Pass Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568424": [
+103.5,
+"NFL",
+"Kenneth Walker III",
+"Rush+Rec Yds",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568386": [
+83.5,
+"NFL",
+"Kenneth Walker III",
+"Rush Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568610": [
+72.5,
+"NFL",
+"Omarion Hampton",
+"Rush+Rec Yds",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568388": [
+59.5,
+"NFL",
+"Omarion Hampton",
+"Rush Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568404": [
+57.5,
+"NFL",
+"Travis Kelce",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568754": [
+54.5,
+"NFL",
+"Ladd McConkey",
+"Receiving Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568742": [
+47.5,
+"NFL",
+"Quentin Johnston",
+"Receiving Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568407": [
+42.5,
+"NFL",
+"Rashee Rice",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568408": [
+39.5,
+"NFL",
+"Josh Downs",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568476": [
+33.5,
+"NFL",
+"Justin Herbert",
+"Pass Attempts",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568418": [
+32.5,
+"NFL",
+"Emmett Johnson",
+"Rush+Rec Yds",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568462": [
+32.5,
+"NFL",
+"Patrick Mahomes",
+"Pass Attempts",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568753": [
+25.5,
+"NFL",
+"David Njoku",
+"Receiving Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568389": [
+23.5,
+"NFL",
+"Justin Herbert",
+"Rush Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568699": [
+22.5,
+"NFL",
+"Charlie Kolar",
+"Receiving Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568468": [
+20.5,
+"NFL",
+"Justin Herbert",
+"Pass Completions",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568477": [
+20.5,
+"NFL",
+"Patrick Mahomes",
+"Pass Completions",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568385": [
+16.5,
+"NFL",
+"Emmett Johnson",
+"Rush Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568419": [
+15.5,
+"NFL",
+"Kenneth Walker III",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568421": [
+14.5,
+"NFL",
+"Cyrus Allen",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568425": [
+14.5,
+"NFL",
+"Noah Gray",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568423": [
+11.5,
+"NFL",
+"Emmett Johnson",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568387": [
+9.5,
+"NFL",
+"Patrick Mahomes",
+"Rush Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568429": [
+9.5,
+"NFL",
+"Xavier Worthy",
+"Receiving Yards",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568622": [
+8.5,
+"NFL",
+"Omarion Hampton",
+"Receiving Yards",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568403": [
+4.5,
+"NFL",
+"Travis Kelce",
+"Receptions",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568594": [
+4.5,
+"NFL",
+"Ladd McConkey",
+"Receptions",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568426": [
+2.5,
+"NFL",
+"Kenneth Walker III",
+"Receptions",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568597": [
+2.5,
+"NFL",
+"Charlie Kolar",
+"Receptions",
+"LAC",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18568422": [
+1.5,
+"NFL",
+"Noah Gray",
+"Receptions",
+"KC",
+"2027-01-02T20:00:00.000-05:00"
 ],
 "18420478": [
 190.5,
@@ -9616,7 +9304,7 @@
 "2026-12-30T19:30:00.000-05:00"
 ],
 "18378402": [
-52.5,
+54.5,
 "CFB",
 "Cooper Barkate",
 "Receiving Yards",
@@ -11222,5 +10910,357 @@
 "Pass TDs",
 "LSU",
 "2027-01-02T19:30:00.000-05:00"
+],
+"18555517": [
+50.5,
+"SOCCER",
+"Alex Rufer",
+"Passes Attempted",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555080": [
+47.5,
+"SOCCER",
+"Jordi Valadon",
+"Passes Attempted",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555128": [
+35.5,
+"SOCCER",
+"Guillermo May",
+"Passes Attempted",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555472": [
+34.5,
+"SOCCER",
+"Bryce Duke",
+"Passes Attempted",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555446": [
+16.5,
+"SOCCER",
+"Corban Piper",
+"Passes Attempted",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555631": [
+7.5,
+"SOCCER",
+"Bill Tuiloma",
+"Clearances",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18556235": [
+3.5,
+"SOCCER",
+"Jordi Valadon",
+"Tackles",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18556244": [
+3.5,
+"SOCCER",
+"Joshua Inserra",
+"Tackles",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555621": [
+2.0,
+"SOCCER",
+"Bryce Duke",
+"Attempted Dribbles",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555626": [
+2.0,
+"SOCCER",
+"Max Anderson",
+"Tackles",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555553": [
+1.5,
+"SOCCER",
+"Bryce Duke",
+"Shots Assisted",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555570": [
+1.5,
+"SOCCER",
+"Max Anderson",
+"Attempted Dribbles",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555870": [
+1.5,
+"SOCCER",
+"Guillermo May",
+"Attempted Dribbles",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555559": [
+0.5,
+"SOCCER",
+"Corban Piper",
+"Shots Assisted",
+"Wellington",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555687": [
+0.5,
+"SOCCER",
+"Jordi Valadon",
+"Shots Assisted",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18555869": [
+0.5,
+"SOCCER",
+"Guillermo May",
+"Shots Assisted",
+"Mel Victory",
+"2026-12-29T03:00:00.000-05:00"
+],
+"18542783": [
+9.5,
+"SOCCER",
+"Jack Duncan",
+"Goalie Fantasy Score",
+"Mel Victory",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18542784": [
+9.5,
+"SOCCER",
+"Henry Gray",
+"Goalie Fantasy Score",
+"Wellington",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18556264": [
+7.5,
+"SOCCER",
+"Philipp Ziereis",
+"Clearances",
+"Mel Victory",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18555648": [
+0.5,
+"SOCCER",
+"Charles Nduka",
+"Shots Assisted",
+"Mel Victory",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18555100": [
+14.5,
+"SOCCER",
+"Charles Nduka",
+"Passes Attempted",
+"Mel Victory",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18542781": [
+3.0,
+"SOCCER",
+"Jack Duncan",
+"Goalie Saves",
+"Mel Victory",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18491947": [
+2.5,
+"SOCCER",
+"Corban Piper",
+"Shots",
+"Wellington",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18542782": [
+2.5,
+"SOCCER",
+"Henry Gray",
+"Goalie Saves",
+"Wellington",
+"2026-12-29T03:45:00.000-05:00"
+],
+"18542748": [
+9.5,
+"SOCCER",
+"Lukas Jensen",
+"Goalie Fantasy Score",
+"Millwall",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542750": [
+9.5,
+"SOCCER",
+"Daniel Bielica",
+"Goalie Fantasy Score",
+"Portsmouth",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542767": [
+10.5,
+"SOCCER",
+"Adam Davies",
+"Goalie Fantasy Score",
+"Sheff Utd",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542768": [
+9.5,
+"SOCCER",
+"Jacob Widell Zetterström",
+"Goalie Fantasy Score",
+"Derby",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542771": [
+10.5,
+"SOCCER",
+"Max O'Leary",
+"Goalie Fantasy Score",
+"West Brom",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542772": [
+9.5,
+"SOCCER",
+"Lee Nicholls",
+"Goalie Fantasy Score",
+"Preston",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542775": [
+10.5,
+"SOCCER",
+"Daniel Grimshaw",
+"Goalie Fantasy Score",
+"Norwich",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542773": [
+9.5,
+"SOCCER",
+"Arthur Okonkwo",
+"Goalie Fantasy Score",
+"Charlton",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542776": [
+9.5,
+"SOCCER",
+"Viktor Johansson",
+"Goalie Fantasy Score",
+"Stoke",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542778": [
+9.5,
+"SOCCER",
+"Bradley Collins",
+"Goalie Fantasy Score",
+"Bristol C",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542662": [
+3.0,
+"SOCCER",
+"Daniel Bielica",
+"Goalie Saves",
+"Portsmouth",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542661": [
+2.5,
+"SOCCER",
+"Lukas Jensen",
+"Goalie Saves",
+"Millwall",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542659": [
+3.5,
+"SOCCER",
+"Jacob Widell Zetterström",
+"Goalie Saves",
+"Derby",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542660": [
+2.5,
+"SOCCER",
+"Adam Davies",
+"Goalie Saves",
+"Sheff Utd",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542666": [
+4.0,
+"SOCCER",
+"Lee Nicholls",
+"Goalie Saves",
+"Preston",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542665": [
+2.5,
+"SOCCER",
+"Max O'Leary",
+"Goalie Saves",
+"West Brom",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542664": [
+4.0,
+"SOCCER",
+"Arthur Okonkwo",
+"Goalie Saves",
+"Charlton",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542663": [
+2.0,
+"SOCCER",
+"Daniel Grimshaw",
+"Goalie Saves",
+"Norwich",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542657": [
+3.0,
+"SOCCER",
+"Bradley Collins",
+"Goalie Saves",
+"Bristol C",
+"2026-12-29T14:45:00.000-05:00"
+],
+"18542658": [
+2.5,
+"SOCCER",
+"Viktor Johansson",
+"Goalie Saves",
+"Stoke",
+"2026-12-29T14:45:00.000-05:00"
 ]
 }
