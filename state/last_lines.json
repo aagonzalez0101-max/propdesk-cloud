@@ -10935,6 +10935,222 @@
 "LA",
 "2026-12-30T22:00:00.000-05:00"
 ],
+"18623965": [
+56.5,
+"SOCCER",
+"Noah Maieroni",
+"Passes Attempted",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623994": [
+25.5,
+"SOCCER",
+"Sabit Ngor",
+"Passes Attempted",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623798": [
+22.5,
+"SOCCER",
+"Tadiwanashe Kuzamba",
+"Passes Attempted",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623746": [
+14.5,
+"SOCCER",
+"Sebastian Despotovski",
+"Passes Attempted",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623599": [
+9.5,
+"SOCCER",
+"Daniel Solsky",
+"Goalie Fantasy Score",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623600": [
+9.5,
+"SOCCER",
+"George Plusnin",
+"Goalie Fantasy Score",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18624004": [
+7.5,
+"SOCCER",
+"Lachlan Jackson",
+"Clearances",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18624000": [
+6.5,
+"SOCCER",
+"Tom Aldred",
+"Clearances",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623688": [
+2.0,
+"SOCCER",
+"Pieter Jacobsz",
+"Shots",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623591": [
+3.5,
+"SOCCER",
+"George Plusnin",
+"Goalie Saves",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18623592": [
+3.0,
+"SOCCER",
+"Daniel Solsky",
+"Goalie Saves",
+"Perth",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18570997": [
+1.5,
+"SOCCER",
+"Sabit Ngor",
+"Shots",
+"Brisbane",
+"2026-12-30T03:40:00.000-05:00"
+],
+"18641729": [
+3.0,
+"SOCCER",
+"Fashion Sakala",
+"Shots",
+"Fayha",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18641185": [
+2.5,
+"SOCCER",
+"Álvaro Medrán",
+"Shots",
+"Ettifaq",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18641790": [
+1.5,
+"SOCCER",
+"Lázaro",
+"Shots",
+"Fayha",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18624191": [
+9.5,
+"SOCCER",
+"Marek Rodák",
+"Goalie Fantasy Score",
+"Ettifaq",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18624193": [
+9.5,
+"SOCCER",
+"Orlando Mosquera",
+"Goalie Fantasy Score",
+"Fayha",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18624187": [
+4.0,
+"SOCCER",
+"Orlando Mosquera",
+"Goalie Saves",
+"Fayha",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18624186": [
+3.5,
+"SOCCER",
+"Marek Rodák",
+"Goalie Saves",
+"Ettifaq",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18483996": [
+1.5,
+"SOCCER",
+"Bersant Celina",
+"Shots",
+"Ettifaq",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18484008": [
+0.5,
+"SOCCER",
+"Hugo Moura",
+"Shots On Target",
+"Fayha",
+"2026-12-31T08:10:00.000-05:00"
+],
+"18641841": [
+3.0,
+"SOCCER",
+"Steven Bergwijn",
+"Shots",
+"Ittihad",
+"2026-12-31T12:00:00.000-05:00"
+],
+"18625163": [
+10.5,
+"SOCCER",
+"Predrag Rajkovic",
+"Goalie Fantasy Score",
+"Ittihad",
+"2026-12-31T12:00:00.000-05:00"
+],
+"18625167": [
+9.5,
+"SOCCER",
+"Mailson",
+"Goalie Fantasy Score",
+"Taawoun",
+"2026-12-31T12:00:00.000-05:00"
+],
+"18625161": [
+4.0,
+"SOCCER",
+"Mailson",
+"Goalie Saves",
+"Taawoun",
+"2026-12-31T12:00:00.000-05:00"
+],
+"18484897": [
+3.5,
+"SOCCER",
+"Youssef En-Nesyri",
+"Shots",
+"Ittihad",
+"2026-12-31T12:00:00.000-05:00"
+],
+"18625160": [
+2.5,
+"SOCCER",
+"Predrag Rajkovic",
+"Goalie Saves",
+"Ittihad",
+"2026-12-31T12:00:00.000-05:00"
+],
 "18642514": [
 30.0,
 "NBA",
@@ -11095,14 +11311,6 @@
 "DET",
 "2026-12-30T19:00:00.000-05:00"
 ],
-"18642380": [
-18.5,
-"NBA",
-"Jeremiah Fears",
-"Pts+Rebs",
-"NOP",
-"2026-12-30T19:00:00.000-05:00"
-],
 "18642469": [
 18.5,
 "NBA",
@@ -11173,6 +11381,14 @@
 "Kevin Huerter",
 "Pts+Rebs+Asts",
 "DET",
+"2026-12-30T19:00:00.000-05:00"
+],
+"18642380": [
+17.5,
+"NBA",
+"Jeremiah Fears",
+"Pts+Rebs",
+"NOP",
 "2026-12-30T19:00:00.000-05:00"
 ],
 "18642486": [
@@ -11405,14 +11621,6 @@
 "Derik Queen",
 "Rebs+Asts",
 "NOP",
-"2026-12-30T19:00:00.000-05:00"
-],
-"18642505": [
-6.5,
-"NBA",
-"Jalen Duren",
-"Rebounds",
-"DET",
 "2026-12-30T19:00:00.000-05:00"
 ],
 "18642195": [
@@ -13176,7 +13384,7 @@
 "2026-12-30T21:00:00.000-05:00"
 ],
 "18645074": [
-38.5,
+37.5,
 "NBA",
 "Jalen Brunson",
 "Pts+Rebs+Asts",
@@ -13888,7 +14096,7 @@
 "2026-12-30T21:00:00.000-05:00"
 ],
 "18655282": [
-32.5,
+31.5,
 "NBA",
 "Tyrese Maxey",
 "Pts+Asts",
@@ -14167,6 +14375,14 @@
 "PHX",
 "2026-12-30T21:00:00.000-05:00"
 ],
+"18655426": [
+10.5,
+"NBA",
+"Oso Ighodaro",
+"Pts+Rebs",
+"PHX",
+"2026-12-30T21:00:00.000-05:00"
+],
 "18655273": [
 10.0,
 "NBA",
@@ -14239,14 +14455,6 @@
 "PHX",
 "2026-12-30T21:00:00.000-05:00"
 ],
-"18651976": [
-6.5,
-"NBA",
-"Jordan Goodwin",
-"Rebs+Asts",
-"PHX",
-"2026-12-30T21:00:00.000-05:00"
-],
 "18652023": [
 6.5,
 "NBA",
@@ -14292,6 +14500,14 @@
 "NBA",
 "Jaylen Brown",
 "Rebounds",
+"PHI",
+"2026-12-30T21:00:00.000-05:00"
+],
+"18655640": [
+5.5,
+"NBA",
+"Tyrese Maxey",
+"Assists",
 "PHI",
 "2026-12-30T21:00:00.000-05:00"
 ],
@@ -15336,7 +15552,7 @@
 "2026-12-30T19:30:00.000-05:00"
 ],
 "18378426": [
-250.5,
+254.5,
 "CFB",
 "Devon Dampier",
 "Pass Yards",
@@ -17566,221 +17782,5 @@
 "INT",
 "ISU",
 "2027-01-02T19:30:00.000-05:00"
-],
-"18623965": [
-56.5,
-"SOCCER",
-"Noah Maieroni",
-"Passes Attempted",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623994": [
-25.5,
-"SOCCER",
-"Sabit Ngor",
-"Passes Attempted",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623798": [
-22.5,
-"SOCCER",
-"Tadiwanashe Kuzamba",
-"Passes Attempted",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623746": [
-14.5,
-"SOCCER",
-"Sebastian Despotovski",
-"Passes Attempted",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623599": [
-9.5,
-"SOCCER",
-"Daniel Solsky",
-"Goalie Fantasy Score",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623600": [
-9.5,
-"SOCCER",
-"George Plusnin",
-"Goalie Fantasy Score",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18624004": [
-7.5,
-"SOCCER",
-"Lachlan Jackson",
-"Clearances",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18624000": [
-6.5,
-"SOCCER",
-"Tom Aldred",
-"Clearances",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623688": [
-2.0,
-"SOCCER",
-"Pieter Jacobsz",
-"Shots",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623591": [
-3.5,
-"SOCCER",
-"George Plusnin",
-"Goalie Saves",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18623592": [
-3.0,
-"SOCCER",
-"Daniel Solsky",
-"Goalie Saves",
-"Perth",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18570997": [
-1.5,
-"SOCCER",
-"Sabit Ngor",
-"Shots",
-"Brisbane",
-"2026-12-30T03:40:00.000-05:00"
-],
-"18641729": [
-3.0,
-"SOCCER",
-"Fashion Sakala",
-"Shots",
-"Fayha",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18641185": [
-2.5,
-"SOCCER",
-"Álvaro Medrán",
-"Shots",
-"Ettifaq",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18641790": [
-1.5,
-"SOCCER",
-"Lázaro",
-"Shots",
-"Fayha",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18624191": [
-9.5,
-"SOCCER",
-"Marek Rodák",
-"Goalie Fantasy Score",
-"Ettifaq",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18624193": [
-9.5,
-"SOCCER",
-"Orlando Mosquera",
-"Goalie Fantasy Score",
-"Fayha",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18624187": [
-4.0,
-"SOCCER",
-"Orlando Mosquera",
-"Goalie Saves",
-"Fayha",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18624186": [
-3.5,
-"SOCCER",
-"Marek Rodák",
-"Goalie Saves",
-"Ettifaq",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18483996": [
-1.5,
-"SOCCER",
-"Bersant Celina",
-"Shots",
-"Ettifaq",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18484008": [
-0.5,
-"SOCCER",
-"Hugo Moura",
-"Shots On Target",
-"Fayha",
-"2026-12-31T08:10:00.000-05:00"
-],
-"18641841": [
-3.0,
-"SOCCER",
-"Steven Bergwijn",
-"Shots",
-"Ittihad",
-"2026-12-31T12:00:00.000-05:00"
-],
-"18625163": [
-10.5,
-"SOCCER",
-"Predrag Rajkovic",
-"Goalie Fantasy Score",
-"Ittihad",
-"2026-12-31T12:00:00.000-05:00"
-],
-"18625167": [
-9.5,
-"SOCCER",
-"Mailson",
-"Goalie Fantasy Score",
-"Taawoun",
-"2026-12-31T12:00:00.000-05:00"
-],
-"18625161": [
-4.0,
-"SOCCER",
-"Mailson",
-"Goalie Saves",
-"Taawoun",
-"2026-12-31T12:00:00.000-05:00"
-],
-"18484897": [
-3.5,
-"SOCCER",
-"Youssef En-Nesyri",
-"Shots",
-"Ittihad",
-"2026-12-31T12:00:00.000-05:00"
-],
-"18625160": [
-2.5,
-"SOCCER",
-"Predrag Rajkovic",
-"Goalie Saves",
-"Ittihad",
-"2026-12-31T12:00:00.000-05:00"
 ]
 }
