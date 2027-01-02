@@ -1615,509 +1615,573 @@
 "LEGION",
 "2026-12-28T11:00:00.000-05:00"
 ],
-"18701235": [
-25.0,
-"CS2",
-"tabseN",
-"MAPS 1-2 Kills",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
+"18678449": [
+56.5,
+"SOCCER",
+"Rhys Youlley",
+"Passes Attempted",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701236": [
-28.0,
-"CS2",
-"faveN",
-"MAPS 1-2 Kills",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
+"18678880": [
+49.5,
+"SOCCER",
+"Noah Maieroni",
+"Passes Attempted",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701237": [
-33.0,
-"CS2",
-"blameF",
-"MAPS 1-2 Kills",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701238": [
-28.5,
-"CS2",
-"JDC",
-"MAPS 1-2 Kills",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701239": [
-30.5,
-"CS2",
-"JBOEN",
-"MAPS 1-2 Kills",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701240": [
-13.5,
-"CS2",
-"tabseN",
-"MAPS 1-2 Headshots",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701241": [
-17.5,
-"CS2",
-"faveN",
-"MAPS 1-2 Headshots",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701242": [
-15.0,
-"CS2",
-"blameF",
-"MAPS 1-2 Headshots",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701243": [
-15.5,
-"CS2",
-"JDC",
-"MAPS 1-2 Headshots",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701244": [
-11.5,
-"CS2",
-"JBOEN",
-"MAPS 1-2 Headshots",
-"BIG",
-"2027-01-02T05:00:00.000-05:00"
-],
-"18701175": [
-29.0,
-"CS2",
-"cptkurtka023",
-"MAPS 1-2 Kills",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701176": [
-31.5,
-"CS2",
-"headtr1ck",
-"MAPS 1-2 Kills",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701177": [
-28.5,
-"CS2",
-"zeRRoFIX",
-"MAPS 1-2 Kills",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701178": [
-25.5,
-"CS2",
-"3ippoch",
-"MAPS 1-2 Kills",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701179": [
-32.5,
-"CS2",
-"L1seYoung",
-"MAPS 1-2 Kills",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701180": [
-28.5,
-"CS2",
-"dav1g",
-"MAPS 1-2 Kills",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701181": [
-27.5,
-"CS2",
-"alex",
-"MAPS 1-2 Kills",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701182": [
-27.5,
-"CS2",
-"mopoz",
-"MAPS 1-2 Kills",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701183": [
-29.5,
-"CS2",
-"sausol",
-"MAPS 1-2 Kills",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701184": [
-27.0,
-"CS2",
-"Ag1l",
-"MAPS 1-2 Kills",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701185": [
-18.5,
-"CS2",
-"cptkurtka023",
-"MAPS 1-2 Headshots",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701186": [
-9.5,
-"CS2",
-"headtr1ck",
-"MAPS 1-2 Headshots",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701187": [
-15.5,
-"CS2",
-"zeRRoFIX",
-"MAPS 1-2 Headshots",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701188": [
-14.5,
-"CS2",
-"3ippoch",
-"MAPS 1-2 Headshots",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701189": [
-19.5,
-"CS2",
-"L1seYoung",
-"MAPS 1-2 Headshots",
-"Inner Circle",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701190": [
-11.5,
-"CS2",
-"dav1g",
-"MAPS 1-2 Headshots",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701191": [
-13.5,
-"CS2",
-"alex",
-"MAPS 1-2 Headshots",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701192": [
-15.5,
-"CS2",
-"mopoz",
-"MAPS 1-2 Headshots",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701193": [
-16.0,
-"CS2",
-"sausol",
-"MAPS 1-2 Headshots",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701194": [
-15.0,
-"CS2",
-"Ag1l",
-"MAPS 1-2 Headshots",
-"KOI",
-"2027-01-02T08:00:00.000-05:00"
-],
-"18701195": [
-23.5,
-"CS2",
-"fear",
-"MAPS 1-2 Kills",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701196": [
-31.0,
-"CS2",
-"jambo",
-"MAPS 1-2 Kills",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701197": [
-30.5,
-"CS2",
-"jackasmo",
-"MAPS 1-2 Kills",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701198": [
-31.5,
-"CS2",
-"cairne",
-"MAPS 1-2 Kills",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701199": [
-30.0,
-"CS2",
-"mazay",
-"MAPS 1-2 Kills",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701200": [
-24.0,
-"CS2",
-"dex",
-"MAPS 1-2 Kills",
-"Johnny Speeds",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701201": [
-21.0,
-"CS2",
-"hampus",
-"MAPS 1-2 Kills",
-"Johnny Speeds",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701202": [
-28.0,
-"CS2",
-"draken",
-"MAPS 1-2 Kills",
-"Johnny Speeds",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701203": [
-23.5,
-"CS2",
-"Svedjehed",
-"MAPS 1-2 Kills",
-"Johnny Speeds",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701204": [
+"18678866": [
 26.5,
-"CS2",
-"bsover",
-"MAPS 1-2 Kills",
-"Johnny Speeds",
-"2027-01-02T11:00:00.000-05:00"
+"SOCCER",
+"Sabit Ngor",
+"Passes Attempted",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701205": [
-11.5,
-"CS2",
-"fear",
-"MAPS 1-2 Headshots",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701206": [
-11.5,
-"CS2",
-"jambo",
-"MAPS 1-2 Headshots",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
-],
-"18701207": [
+"18678501": [
 18.5,
-"CS2",
-"jackasmo",
-"MAPS 1-2 Headshots",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
+"SOCCER",
+"Oriola Sunday",
+"Passes Attempted",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701208": [
-16.5,
-"CS2",
-"cairne",
-"MAPS 1-2 Headshots",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
+"18678333": [
+11.5,
+"SOCCER",
+"Alexandar Popovic",
+"Outfield Fantasy Score",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701209": [
-17.5,
-"CS2",
-"mazay",
-"MAPS 1-2 Headshots",
-"fnatic",
-"2027-01-02T11:00:00.000-05:00"
+"18678793": [
+11.5,
+"SOCCER",
+"Tom Aldred",
+"Outfield Fantasy Score",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701216": [
-29.5,
-"CS2",
-"mir",
-"MAPS 1-2 Kills",
-"Virtus.pro",
-"2027-01-02T14:00:00.000-05:00"
+"18678451": [
+10.0,
+"SOCCER",
+"Rhys Youlley",
+"Outfield Fantasy Score",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701217": [
-31.0,
-"CS2",
-"b1sT",
-"MAPS 1-2 Kills",
-"Virtus.Pro",
-"2027-01-02T14:00:00.000-05:00"
+"18678479": [
+10.0,
+"SOCCER",
+"Rhyan Grant",
+"Outfield Fantasy Score",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701218": [
-29.5,
-"CS2",
-"tO0RO",
-"MAPS 1-2 Kills",
-"Virtus.Pro",
-"2027-01-02T14:00:00.000-05:00"
+"18678260": [
+9.0,
+"SOCCER",
+"Harrison Devenish-Meares",
+"Goalie Fantasy Score",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701219": [
-28.5,
-"CS2",
-"AquaRS",
-"MAPS 1-2 Kills",
-"Virtus.pro",
-"2027-01-02T14:00:00.000-05:00"
+"18678261": [
+8.5,
+"SOCCER",
+"George Plusnin",
+"Goalie Fantasy Score",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701220": [
-31.0,
-"CS2",
-"pleynnn",
-"MAPS 1-2 Kills",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18678881": [
+8.5,
+"SOCCER",
+"Noah Maieroni",
+"Outfield Fantasy Score",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701221": [
-26.5,
-"CS2",
-"DAN9ARMATURA",
-"MAPS 1-2 Kills",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18678792": [
+6.5,
+"SOCCER",
+"Tom Aldred",
+"Clearances",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701222": [
-30.5,
-"CS2",
-"SquEzxc",
-"MAPS 1-2 Kills",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18678867": [
+5.5,
+"SOCCER",
+"Sabit Ngor",
+"Attempted Dribbles",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701223": [
-26.5,
-"CS2",
-"tw1sterzaza",
-"MAPS 1-2 Kills",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18678259": [
+3.0,
+"SOCCER",
+"George Plusnin",
+"Goalie Saves",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701224": [
-28.5,
-"CS2",
-"synyx",
-"MAPS 1-2 Kills",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18678517": [
+3.0,
+"SOCCER",
+"Al Hassan Touré",
+"Shots",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
 ],
-"18701226": [
+"18678258": [
+2.5,
+"SOCCER",
+"Harrison Devenish-Meares",
+"Goalie Saves",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18678502": [
+2.5,
+"SOCCER",
+"Oriola Sunday",
+"Attempted Dribbles",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18678477": [
+1.5,
+"SOCCER",
+"Rhyan Grant",
+"Tackles",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18678450": [
+0.5,
+"SOCCER",
+"Rhys Youlley",
+"Attempted Dribbles",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18678478": [
+0.5,
+"SOCCER",
+"Rhyan Grant",
+"Attempted Dribbles",
+"Sydney",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18678879": [
+0.5,
+"SOCCER",
+"Noah Maieroni",
+"Shots Assisted",
+"Brisbane",
+"2027-01-02T03:40:00.000-05:00"
+],
+"18725016": [
+3.5,
+"SOCCER",
+"Alexandre Mendy",
+"Shots",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18724954": [
+2.0,
+"SOCCER",
+"Théo Bongonda",
+"Shots",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18725035": [
+1.5,
+"SOCCER",
+"Teddy Okou",
+"Shots",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571404": [
+59.5,
+"SOCCER",
+"Andrei Girotto",
+"Passes Attempted",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571402": [
+24.5,
+"SOCCER",
+"Théo Bongonda",
+"Passes Attempted",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571397": [
+18.5,
+"SOCCER",
+"Teddy Okou",
+"Passes Attempted",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571390": [
 15.5,
-"CS2",
-"mir",
-"MAPS 1-2 Headshots",
-"Virtus.pro",
-"2027-01-02T14:00:00.000-05:00"
+"SOCCER",
+"Alexandre Mendy",
+"Passes Attempted",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
 ],
-"18701227": [
-9.5,
-"CS2",
-"b1sT",
-"MAPS 1-2 Headshots",
-"Virtus.Pro",
-"2027-01-02T14:00:00.000-05:00"
-],
-"18701228": [
-18.0,
-"CS2",
-"tO0RO",
-"MAPS 1-2 Headshots",
-"Virtus.Pro",
-"2027-01-02T14:00:00.000-05:00"
-],
-"18701229": [
-18.5,
-"CS2",
-"AquaRS",
-"MAPS 1-2 Headshots",
-"Virtus.pro",
-"2027-01-02T14:00:00.000-05:00"
-],
-"18701230": [
-17.5,
-"CS2",
-"pleynnn",
-"MAPS 1-2 Headshots",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
-],
-"18701231": [
+"18571413": [
 13.5,
-"CS2",
-"DAN9ARMATURA",
-"MAPS 1-2 Headshots",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"SOCCER",
+"Alexandre Mendy",
+"Outfield Fantasy Score",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
 ],
-"18701232": [
+"18571409": [
 10.5,
-"CS2",
-"SquEzxc",
-"MAPS 1-2 Headshots",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"SOCCER",
+"Théo Bongonda",
+"Outfield Fantasy Score",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
 ],
-"18701233": [
-14.5,
-"CS2",
-"tw1sterzaza",
-"MAPS 1-2 Headshots",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"18571415": [
+9.5,
+"SOCCER",
+"Andrei Girotto",
+"Outfield Fantasy Score",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
 ],
-"18701234": [
+"18571435": [
+9.5,
+"SOCCER",
+"Teddy Okou",
+"Outfield Fantasy Score",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18724005": [
+9.5,
+"SOCCER",
+"Mohammed Al Hasawi",
+"Goalie Fantasy Score",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18724006": [
+9.5,
+"SOCCER",
+"Milan Borjan",
+"Goalie Fantasy Score",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571400": [
+6.5,
+"SOCCER",
+"Andrei Girotto",
+"Clearances",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571403": [
+4.0,
+"SOCCER",
+"Teddy Okou",
+"Crosses",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18724002": [
+3.5,
+"SOCCER",
+"Milan Borjan",
+"Goalie Saves",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18724001": [
+3.0,
+"SOCCER",
+"Mohammed Al Hasawi",
+"Goalie Saves",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571394": [
+2.5,
+"SOCCER",
+"Teddy Okou",
+"Attempted Dribbles",
+"Riyadh",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18571437": [
+2.0,
+"SOCCER",
+"Théo Bongonda",
+"Attempted Dribbles",
+"Faisaly",
+"2027-01-02T08:30:00.000-05:00"
+],
+"18700283": [
+4.0,
+"SOCCER",
+"Julián Quiñones",
+"Shots",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18700339": [
+2.5,
+"SOCCER",
+"Joshua King",
+"Shots",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18700285": [
+2.0,
+"SOCCER",
+"Julián Quiñones",
+"Shots On Target",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18700311": [
+2.0,
+"SOCCER",
+"Musab Al Juwayr",
+"Shots",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18728446": [
+1.5,
+"SOCCER",
+"Julian Weigl",
+"Tackles",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18722274": [
+63.5,
+"SOCCER",
+"Nacho",
+"Passes Attempted",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571730": [
+54.5,
+"SOCCER",
+"Tijjani Reijnders",
+"Passes Attempted",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571687": [
+30.5,
+"SOCCER",
+"Julián Quiñones",
+"Passes Attempted",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571718": [
+25.5,
+"SOCCER",
+"Musa Barrow",
+"Passes Attempted",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571688": [
+20.5,
+"SOCCER",
+"Julián Quiñones",
+"Outfield Fantasy Score",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571696": [
 15.5,
-"CS2",
-"synyx",
-"MAPS 1-2 Headshots",
-"LUNTIKI",
-"2027-01-02T14:00:00.000-05:00"
+"SOCCER",
+"Musab Al Juwayr",
+"Outfield Fantasy Score",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571755": [
+15.5,
+"SOCCER",
+"Tijjani Reijnders",
+"Outfield Fantasy Score",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571757": [
+15.5,
+"SOCCER",
+"Joshua King",
+"Passes Attempted",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571759": [
+15.5,
+"SOCCER",
+"Joshua King",
+"Outfield Fantasy Score",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18722278": [
+11.5,
+"SOCCER",
+"Nacho",
+"Outfield Fantasy Score",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18699737": [
+10.5,
+"SOCCER",
+"Koen Casteels",
+"Goalie Fantasy Score",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571722": [
+9.5,
+"SOCCER",
+"Musa Barrow",
+"Outfield Fantasy Score",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18699740": [
+9.5,
+"SOCCER",
+"Anthony Moris",
+"Goalie Fantasy Score",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571770": [
+8.5,
+"SOCCER",
+"Kiki Kouyaté",
+"Clearances",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18722276": [
+4.5,
+"SOCCER",
+"Nacho",
+"Clearances",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18557100": [
+3.5,
+"SOCCER",
+"Tijjani Reijnders",
+"Shots",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571727": [
+3.5,
+"SOCCER",
+"Musa Barrow",
+"Crosses",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571748": [
+3.5,
+"SOCCER",
+"Angelo Fulgini",
+"Attempted Dribbles",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18699734": [
+3.5,
+"SOCCER",
+"Anthony Moris",
+"Goalie Saves",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18557148": [
+3.0,
+"SOCCER",
+"Mateo Retegui",
+"Shots",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571698": [
+3.0,
+"SOCCER",
+"Musab Al Juwayr",
+"Shots Assisted",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571741": [
+2.5,
+"SOCCER",
+"Tijjani Reijnders",
+"Attempted Dribbles",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18699733": [
+2.5,
+"SOCCER",
+"Koen Casteels",
+"Goalie Saves",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571683": [
+2.0,
+"SOCCER",
+"Julián Quiñones",
+"Attempted Dribbles",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571689": [
+1.5,
+"SOCCER",
+"Julián Quiñones",
+"Shots Assisted",
+"Qadsiah",
+"2027-01-02T11:30:00.000-05:00"
+],
+"18571754": [
+1.5,
+"SOCCER",
+"Joshua King",
+"Attempted Dribbles",
+"Khaleej",
+"2027-01-02T11:30:00.000-05:00"
 ],
 "18739919": [
 25.5,
@@ -2269,14 +2333,6 @@
 "Alex Newhook",
 "Shots On Goal",
 "MTL",
-"2027-01-02T13:00:00.000-05:00"
-],
-"18740470": [
-1.5,
-"NHL",
-"Anton Lundell",
-"Shots On Goal",
-"FLA",
 "2027-01-02T13:00:00.000-05:00"
 ],
 "18733190": [
@@ -3703,14 +3759,6 @@
 "WPG",
 "2027-01-02T19:00:00.000-05:00"
 ],
-"18741475": [
-0.5,
-"NHL",
-"Kyle Connor",
-"Plus/Minus",
-"WPG",
-"2027-01-02T19:00:00.000-05:00"
-],
 "18741478": [
 0.5,
 "NHL",
@@ -4472,7 +4520,7 @@
 "2027-01-02T13:00:00.000-05:00"
 ],
 "18734575": [
-16.5,
+17.0,
 "NBA",
 "Peyton Watson",
 "Pts+Rebs+Asts",
@@ -4620,14 +4668,6 @@
 "NBA",
 "James Harden",
 "Rebs+Asts",
-"CLE",
-"2027-01-02T13:00:00.000-05:00"
-],
-"18734259": [
-10.5,
-"NBA",
-"Craig Porter Jr.",
-"Pts+Rebs+Asts",
 "CLE",
 "2027-01-02T13:00:00.000-05:00"
 ],
@@ -4904,7 +4944,7 @@
 "2027-01-02T13:00:00.000-05:00"
 ],
 "18734886": [
-42.5,
+41.5,
 "NBA",
 "Nikola Jokić",
 "Pts+Rebs+Asts",
@@ -5063,18 +5103,18 @@
 "NYK",
 "2027-01-02T17:00:00.000-05:00"
 ],
-"18735127": [
-18.5,
+"18735175": [
+19.0,
 "NBA",
-"Christian Braun",
+"Cameron Johnson",
 "Pts+Rebs+Asts",
 "DEN",
 "2027-01-02T17:00:00.000-05:00"
 ],
-"18735175": [
+"18735127": [
 18.5,
 "NBA",
-"Cameron Johnson",
+"Christian Braun",
 "Pts+Rebs+Asts",
 "DEN",
 "2027-01-02T17:00:00.000-05:00"
@@ -5471,6 +5511,14 @@
 "MIN",
 "2027-01-02T19:00:00.000-05:00"
 ],
+"18733076": [
+25.5,
+"NBA",
+"Rudy Gobert",
+"Pts+Rebs",
+"MIN",
+"2027-01-02T19:00:00.000-05:00"
+],
 "18733099": [
 25.5,
 "NBA",
@@ -5493,14 +5541,6 @@
 "Pascal Siakam",
 "Pts+Rebs",
 "IND",
-"2027-01-02T19:00:00.000-05:00"
-],
-"18733076": [
-24.5,
-"NBA",
-"Rudy Gobert",
-"Pts+Rebs",
-"MIN",
 "2027-01-02T19:00:00.000-05:00"
 ],
 "18733122": [
@@ -6152,7 +6192,7 @@
 "2027-01-02T19:00:00.000-05:00"
 ],
 "18747301": [
-17.5,
+17.0,
 "NBA",
 "Giannis Antetokounmpo",
 "Rebs+Asts",
@@ -6164,14 +6204,6 @@
 "NBA",
 "Klay Thompson",
 "Pts+Rebs+Asts",
-"MIA",
-"2027-01-02T19:00:00.000-05:00"
-],
-"18745608": [
-15.5,
-"NBA",
-"Klay Thompson",
-"Pts+Rebs",
 "MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
@@ -6207,6 +6239,14 @@
 "MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
+"18745916": [
+14.5,
+"NBA",
+"Klay Thompson",
+"Pts+Rebs",
+"MIA",
+"2027-01-02T19:00:00.000-05:00"
+],
 "18745758": [
 13.5,
 "NBA",
@@ -6228,14 +6268,6 @@
 "NBA",
 "Myron Gardner",
 "Pts+Rebs+Asts",
-"MIA",
-"2027-01-02T19:00:00.000-05:00"
-],
-"18745663": [
-12.5,
-"NBA",
-"Pelle Larsson",
-"Pts+Rebs",
 "MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
@@ -6268,6 +6300,14 @@
 "NBA",
 "Pelle Larsson",
 "Pts+Asts",
+"MIA",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18745663": [
+11.5,
+"NBA",
+"Pelle Larsson",
+"Pts+Rebs",
 "MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
@@ -6375,20 +6415,20 @@
 "MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
-"18745800": [
-7.5,
-"NBA",
-"Ryan Conwell",
-"Points",
-"MIA",
-"2027-01-02T19:00:00.000-05:00"
-],
 "18747246": [
 7.5,
 "NBA",
 "Derik Queen",
 "Rebounds",
 "NOP",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18745800": [
+6.5,
+"NBA",
+"Ryan Conwell",
+"Points",
+"MIA",
 "2027-01-02T19:00:00.000-05:00"
 ],
 "18747194": [
@@ -7024,7 +7064,7 @@
 "2027-01-02T20:00:00.000-05:00"
 ],
 "18735778": [
-42.5,
+41.5,
 "NBA",
 "Luka Dončić",
 "Pts+Asts",
@@ -7040,7 +7080,7 @@
 "2027-01-02T20:00:00.000-05:00"
 ],
 "18735801": [
-34.5,
+33.5,
 "NBA",
 "Austin Reaves",
 "Pts+Rebs+Asts",
@@ -7087,20 +7127,20 @@
 "CHI",
 "2027-01-02T20:00:00.000-05:00"
 ],
-"18735796": [
-25.5,
-"NBA",
-"Walker Kessler",
-"Pts+Rebs+Asts",
-"LAL",
-"2027-01-02T20:00:00.000-05:00"
-],
 "18735795": [
 24.5,
 "NBA",
 "Tre Jones",
 "Pts+Rebs+Asts",
 "CHI",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18735796": [
+24.5,
+"NBA",
+"Walker Kessler",
+"Pts+Rebs+Asts",
+"LAL",
 "2027-01-02T20:00:00.000-05:00"
 ],
 "18735697": [
@@ -7111,19 +7151,19 @@
 "CHI",
 "2027-01-02T20:00:00.000-05:00"
 ],
-"18735701": [
-23.5,
-"NBA",
-"Walker Kessler",
-"Pts+Rebs",
-"LAL",
-"2027-01-02T20:00:00.000-05:00"
-],
 "18745997": [
 23.5,
 "NBA",
 "Austin Reaves",
 "Points",
+"LAL",
+"2027-01-02T20:00:00.000-05:00"
+],
+"18735701": [
+22.5,
+"NBA",
+"Walker Kessler",
+"Pts+Rebs",
 "LAL",
 "2027-01-02T20:00:00.000-05:00"
 ],
@@ -7304,7 +7344,7 @@
 "2027-01-02T20:00:00.000-05:00"
 ],
 "18735815": [
-13.5,
+13.0,
 "NBA",
 "Walker Kessler",
 "Rebs+Asts",
@@ -7420,14 +7460,6 @@
 "NBA",
 "Luka Dončić",
 "Assists",
-"LAL",
-"2027-01-02T20:00:00.000-05:00"
-],
-"18746265": [
-7.5,
-"NBA",
-"Matisse Thybulle",
-"Pts+Rebs",
 "LAL",
 "2027-01-02T20:00:00.000-05:00"
 ],
@@ -7712,7 +7744,7 @@
 "2027-01-02T20:30:00.000-05:00"
 ],
 "18742804": [
-30.5,
+31.5,
 "NBA",
 "Stephen Curry",
 "Pts+Asts",
@@ -7807,19 +7839,19 @@
 "BKN",
 "2027-01-02T20:30:00.000-05:00"
 ],
-"18742881": [
-21.5,
-"NBA",
-"Mikel Brown Jr.",
-"Pts+Asts",
-"BKN",
-"2027-01-02T20:30:00.000-05:00"
-],
 "18742822": [
 20.5,
 "NBA",
 "Trey Murphy III",
 "Pts+Rebs",
+"BKN",
+"2027-01-02T20:30:00.000-05:00"
+],
+"18742881": [
+20.5,
+"NBA",
+"Mikel Brown Jr.",
+"Pts+Asts",
 "BKN",
 "2027-01-02T20:30:00.000-05:00"
 ],
@@ -7975,14 +8007,6 @@
 "BKN",
 "2027-01-02T20:30:00.000-05:00"
 ],
-"18742866": [
-11.5,
-"NBA",
-"Yaxel Lendeborg",
-"Rebs+Asts",
-"GSW",
-"2027-01-02T20:30:00.000-05:00"
-],
 "18742880": [
 11.5,
 "NBA",
@@ -8031,6 +8055,14 @@
 "BKN",
 "2027-01-02T20:30:00.000-05:00"
 ],
+"18746970": [
+10.5,
+"NBA",
+"Egor Dëmin",
+"Pts+Rebs",
+"BKN",
+"2027-01-02T20:30:00.000-05:00"
+],
 "18742886": [
 8.5,
 "NBA",
@@ -8051,6 +8083,14 @@
 8.5,
 "NBA",
 "Danny Wolf",
+"Points",
+"BKN",
+"2027-01-02T20:30:00.000-05:00"
+],
+"18747745": [
+8.5,
+"NBA",
+"Day'Ron Sharpe",
 "Points",
 "BKN",
 "2027-01-02T20:30:00.000-05:00"
@@ -8173,6 +8213,14 @@
 "Yaxel Lendeborg",
 "Turnovers",
 "GSW",
+"2027-01-02T20:30:00.000-05:00"
+],
+"18742871": [
+2.5,
+"NBA",
+"Trey Murphy III",
+"3-PT Made",
+"BKN",
 "2027-01-02T20:30:00.000-05:00"
 ],
 "18745236": [
@@ -8719,14 +8767,6 @@
 "SAC",
 "2027-01-02T21:00:00.000-05:00"
 ],
-"18745231": [
-5.5,
-"NBA",
-"Ryan Dunn",
-"Points",
-"PHX",
-"2027-01-02T21:00:00.000-05:00"
-],
 "18745161": [
 4.5,
 "NBA",
@@ -8767,6 +8807,14 @@
 "PHX",
 "2027-01-02T21:00:00.000-05:00"
 ],
+"18736564": [
+2.5,
+"NBA",
+"Devin Booker",
+"3-PT Made",
+"PHX",
+"2027-01-02T21:00:00.000-05:00"
+],
 "18736597": [
 2.5,
 "NBA",
@@ -8783,12 +8831,68 @@
 "PHX",
 "2027-01-02T21:00:00.000-05:00"
 ],
+"18736347": [
+1.5,
+"NBA",
+"Keegan Murray",
+"Blks+Stls",
+"SAC",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18736366": [
+1.5,
+"NBA",
+"Zach LaVine",
+"Turnovers",
+"SAC",
+"2027-01-02T21:00:00.000-05:00"
+],
 "18736578": [
 1.5,
 "NBA",
 "De'Andre Hunter",
 "3-PT Made",
 "SAC",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18747049": [
+1.5,
+"NBA",
+"Miles Bridges",
+"Blks+Stls",
+"PHX",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18736386": [
+0.5,
+"NBA",
+"De'Andre Hunter",
+"Steals",
+"SAC",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18736389": [
+0.5,
+"NBA",
+"Domantas Sabonis",
+"Steals",
+"SAC",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18736411": [
+0.5,
+"NBA",
+"Ryan Dunn",
+"Turnovers",
+"PHX",
+"2027-01-02T21:00:00.000-05:00"
+],
+"18747050": [
+0.5,
+"NBA",
+"Jordan Goodwin",
+"Turnovers",
+"PHX",
 "2027-01-02T21:00:00.000-05:00"
 ],
 "18590597": [
@@ -14207,14 +14311,6 @@
 "TB",
 "2027-01-03T13:00:00.000-05:00"
 ],
-"18590420": [
-29.5,
-"NFL",
-"Colby Parkinson",
-"Receiving Yards",
-"LA",
-"2027-01-03T13:00:00.000-05:00"
-],
 "18634889": [
 29.5,
 "NFL",
@@ -14227,6 +14323,14 @@
 28.5,
 "NFL",
 "Tyler Higbee",
+"Receiving Yards",
+"LA",
+"2027-01-03T13:00:00.000-05:00"
+],
+"18590420": [
+28.5,
+"NFL",
+"Colby Parkinson",
 "Receiving Yards",
 "LA",
 "2027-01-03T13:00:00.000-05:00"
@@ -14511,14 +14615,6 @@
 "TB",
 "2027-01-03T13:00:00.000-05:00"
 ],
-"18585109": [
-8.5,
-"NFL",
-"Blake Corum",
-"Receiving Yards",
-"LA",
-"2027-01-03T13:00:00.000-05:00"
-],
 "18590407": [
 8.5,
 "NFL",
@@ -14556,6 +14652,14 @@
 "NFL",
 "Colby Parkinson",
 "Fantasy Score",
+"LA",
+"2027-01-03T13:00:00.000-05:00"
+],
+"18585109": [
+7.5,
+"NFL",
+"Blake Corum",
+"Receiving Yards",
 "LA",
 "2027-01-03T13:00:00.000-05:00"
 ],
@@ -16607,6 +16711,14 @@
 "ATL",
 "2027-01-03T13:00:00.000-05:00"
 ],
+"18588866": [
+72.5,
+"NFL",
+"Drake London",
+"Receiving Yards",
+"ATL",
+"2027-01-03T13:00:00.000-05:00"
+],
 "18588916": [
 72.5,
 "NFL",
@@ -16621,14 +16733,6 @@
 "Chris Olave",
 "Receiving Yards",
 "NO",
-"2027-01-03T13:00:00.000-05:00"
-],
-"18588866": [
-70.5,
-"NFL",
-"Drake London",
-"Receiving Yards",
-"ATL",
 "2027-01-03T13:00:00.000-05:00"
 ],
 "18643597": [
@@ -17791,18 +17895,18 @@
 "ARI",
 "2027-01-03T16:05:00.000-05:00"
 ],
-"18648309": [
-17.5,
-"NFL",
-"Ashton Jeanty",
-"Longest Reception",
-"LV",
-"2027-01-03T16:05:00.000-05:00"
-],
 "18648297": [
 16.5,
 "NFL",
 "Tre Tucker",
+"Longest Reception",
+"LV",
+"2027-01-03T16:05:00.000-05:00"
+],
+"18648309": [
+16.5,
+"NFL",
+"Ashton Jeanty",
 "Longest Reception",
 "LV",
 "2027-01-03T16:05:00.000-05:00"
@@ -17887,6 +17991,14 @@
 "ARI",
 "2027-01-03T16:05:00.000-05:00"
 ],
+"18705386": [
+11.5,
+"NFL",
+"Jalen Nailor",
+"Longest Reception",
+"LV",
+"2027-01-03T16:05:00.000-05:00"
+],
 "18715938": [
 11.5,
 "NFL",
@@ -17917,14 +18029,6 @@
 "Harrison Wallace III",
 "Fantasy Score",
 "ARI",
-"2027-01-03T16:05:00.000-05:00"
-],
-"18705386": [
-10.5,
-"NFL",
-"Jalen Nailor",
-"Longest Reception",
-"LV",
 "2027-01-03T16:05:00.000-05:00"
 ],
 "18678289": [
@@ -18487,14 +18591,6 @@
 "CHI",
 "2027-01-03T16:25:00.000-05:00"
 ],
-"18619599": [
-22.5,
-"NFL",
-"D'Andre Swift",
-"Receiving Yards",
-"CHI",
-"2027-01-03T16:25:00.000-05:00"
-],
 "18620220": [
 22.5,
 "NFL",
@@ -18508,6 +18604,14 @@
 "NFL",
 "Caleb Williams",
 "Rush Yards",
+"CHI",
+"2027-01-03T16:25:00.000-05:00"
+],
+"18619599": [
+21.5,
+"NFL",
+"D'Andre Swift",
+"Receiving Yards",
 "CHI",
 "2027-01-03T16:25:00.000-05:00"
 ],
@@ -19664,7 +19768,7 @@
 "2027-01-03T20:20:00.000-05:00"
 ],
 "18580371": [
-222.5,
+220.5,
 "NFL",
 "Bo Nix",
 "Pass Yards",
@@ -19687,20 +19791,20 @@
 "NE",
 "2027-01-03T20:20:00.000-05:00"
 ],
+"18617989": [
+85.5,
+"NFL",
+"Rhamondre Stevenson",
+"Rush+Rec Yds",
+"NE",
+"2027-01-03T20:20:00.000-05:00"
+],
 "18626781": [
 85.5,
 "NFL",
 "Bo Nix",
 "Passer Rating",
 "DEN",
-"2027-01-03T20:20:00.000-05:00"
-],
-"18617989": [
-84.5,
-"NFL",
-"Rhamondre Stevenson",
-"Rush+Rec Yds",
-"NE",
 "2027-01-03T20:20:00.000-05:00"
 ],
 "18626782": [
@@ -22415,572 +22519,820 @@
 "UTAH",
 "2027-01-15T19:30:00.000-05:00"
 ],
-"18678449": [
-56.5,
-"SOCCER",
-"Rhys Youlley",
-"Passes Attempted",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678880": [
-49.5,
-"SOCCER",
-"Noah Maieroni",
-"Passes Attempted",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678866": [
-26.5,
-"SOCCER",
-"Sabit Ngor",
-"Passes Attempted",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678501": [
-18.5,
-"SOCCER",
-"Oriola Sunday",
-"Passes Attempted",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678333": [
-11.5,
-"SOCCER",
-"Alexandar Popovic",
-"Outfield Fantasy Score",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678793": [
-11.5,
-"SOCCER",
-"Tom Aldred",
-"Outfield Fantasy Score",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678451": [
-10.0,
-"SOCCER",
-"Rhys Youlley",
-"Outfield Fantasy Score",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678479": [
-10.0,
-"SOCCER",
-"Rhyan Grant",
-"Outfield Fantasy Score",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678260": [
-9.0,
-"SOCCER",
-"Harrison Devenish-Meares",
-"Goalie Fantasy Score",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678261": [
-8.5,
-"SOCCER",
-"George Plusnin",
-"Goalie Fantasy Score",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678881": [
-8.5,
-"SOCCER",
-"Noah Maieroni",
-"Outfield Fantasy Score",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678792": [
-6.5,
-"SOCCER",
-"Tom Aldred",
-"Clearances",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678867": [
-5.5,
-"SOCCER",
-"Sabit Ngor",
-"Attempted Dribbles",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678259": [
-3.0,
-"SOCCER",
-"George Plusnin",
-"Goalie Saves",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678517": [
-3.0,
-"SOCCER",
-"Al Hassan Touré",
-"Shots",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678258": [
-2.5,
-"SOCCER",
-"Harrison Devenish-Meares",
-"Goalie Saves",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678502": [
-2.5,
-"SOCCER",
-"Oriola Sunday",
-"Attempted Dribbles",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678477": [
-1.5,
-"SOCCER",
-"Rhyan Grant",
-"Tackles",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678450": [
-0.5,
-"SOCCER",
-"Rhys Youlley",
-"Attempted Dribbles",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678478": [
-0.5,
-"SOCCER",
-"Rhyan Grant",
-"Attempted Dribbles",
-"Sydney",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18678879": [
-0.5,
-"SOCCER",
-"Noah Maieroni",
-"Shots Assisted",
-"Brisbane",
-"2027-01-02T03:40:00.000-05:00"
-],
-"18725016": [
-3.5,
-"SOCCER",
-"Alexandre Mendy",
-"Shots",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18724954": [
-2.0,
-"SOCCER",
-"Théo Bongonda",
-"Shots",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18725035": [
-1.5,
-"SOCCER",
-"Teddy Okou",
-"Shots",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571404": [
-59.5,
-"SOCCER",
-"Andrei Girotto",
-"Passes Attempted",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571402": [
-24.5,
-"SOCCER",
-"Théo Bongonda",
-"Passes Attempted",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571397": [
-18.5,
-"SOCCER",
-"Teddy Okou",
-"Passes Attempted",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571390": [
-15.5,
-"SOCCER",
-"Alexandre Mendy",
-"Passes Attempted",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571413": [
-13.5,
-"SOCCER",
-"Alexandre Mendy",
-"Outfield Fantasy Score",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571409": [
-10.5,
-"SOCCER",
-"Théo Bongonda",
-"Outfield Fantasy Score",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571415": [
-9.5,
-"SOCCER",
-"Andrei Girotto",
-"Outfield Fantasy Score",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571435": [
-9.5,
-"SOCCER",
-"Teddy Okou",
-"Outfield Fantasy Score",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18724005": [
-9.5,
-"SOCCER",
-"Mohammed Al Hasawi",
-"Goalie Fantasy Score",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18724006": [
-9.5,
-"SOCCER",
-"Milan Borjan",
-"Goalie Fantasy Score",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571400": [
-6.5,
-"SOCCER",
-"Andrei Girotto",
-"Clearances",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571403": [
-4.0,
-"SOCCER",
-"Teddy Okou",
-"Crosses",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18724002": [
-3.5,
-"SOCCER",
-"Milan Borjan",
-"Goalie Saves",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18724001": [
-3.0,
-"SOCCER",
-"Mohammed Al Hasawi",
-"Goalie Saves",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571394": [
-2.5,
-"SOCCER",
-"Teddy Okou",
-"Attempted Dribbles",
-"Riyadh",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18571437": [
-2.0,
-"SOCCER",
-"Théo Bongonda",
-"Attempted Dribbles",
-"Faisaly",
-"2027-01-02T08:30:00.000-05:00"
-],
-"18700283": [
-4.0,
-"SOCCER",
-"Julián Quiñones",
-"Shots",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18700339": [
-2.5,
-"SOCCER",
-"Joshua King",
-"Shots",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18700285": [
-2.0,
-"SOCCER",
-"Julián Quiñones",
-"Shots On Target",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18700311": [
-2.0,
-"SOCCER",
-"Musab Al Juwayr",
-"Shots",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18728446": [
-1.5,
-"SOCCER",
-"Julian Weigl",
-"Tackles",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18722274": [
-63.5,
-"SOCCER",
-"Nacho",
-"Passes Attempted",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18571730": [
-54.5,
-"SOCCER",
-"Tijjani Reijnders",
-"Passes Attempted",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18571687": [
-30.5,
-"SOCCER",
-"Julián Quiñones",
-"Passes Attempted",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
-],
-"18571718": [
+"18701235": [
 25.5,
-"SOCCER",
-"Musa Barrow",
-"Passes Attempted",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"CS2",
+"tabseN",
+"MAPS 1-2 Kills",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18571688": [
-20.5,
-"SOCCER",
-"Julián Quiñones",
-"Outfield Fantasy Score",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18701236": [
+28.0,
+"CS2",
+"faveN",
+"MAPS 1-2 Kills",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18571696": [
-15.5,
-"SOCCER",
-"Musab Al Juwayr",
-"Outfield Fantasy Score",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18701237": [
+33.0,
+"CS2",
+"blameF",
+"MAPS 1-2 Kills",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18571755": [
-15.5,
-"SOCCER",
-"Tijjani Reijnders",
-"Outfield Fantasy Score",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18701238": [
+28.5,
+"CS2",
+"JDC",
+"MAPS 1-2 Kills",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18571757": [
-15.5,
-"SOCCER",
-"Joshua King",
-"Passes Attempted",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701239": [
+31.0,
+"CS2",
+"JBOEN",
+"MAPS 1-2 Kills",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18571759": [
-15.5,
-"SOCCER",
-"Joshua King",
-"Outfield Fantasy Score",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701240": [
+13.5,
+"CS2",
+"tabseN",
+"MAPS 1-2 Headshots",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18722278": [
+"18701241": [
+17.5,
+"CS2",
+"faveN",
+"MAPS 1-2 Headshots",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
+],
+"18701242": [
+15.0,
+"CS2",
+"blameF",
+"MAPS 1-2 Headshots",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
+],
+"18701243": [
+16.0,
+"CS2",
+"JDC",
+"MAPS 1-2 Headshots",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
+],
+"18701244": [
 11.5,
-"SOCCER",
-"Nacho",
-"Outfield Fantasy Score",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"CS2",
+"JBOEN",
+"MAPS 1-2 Headshots",
+"BIG",
+"2027-01-02T05:00:00.000-05:00"
 ],
-"18699737": [
+"18701175": [
+29.0,
+"CS2",
+"cptkurtka023",
+"MAPS 1-2 Kills",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701176": [
+31.5,
+"CS2",
+"headtr1ck",
+"MAPS 1-2 Kills",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701177": [
+28.5,
+"CS2",
+"zeRRoFIX",
+"MAPS 1-2 Kills",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701178": [
+25.5,
+"CS2",
+"3ippoch",
+"MAPS 1-2 Kills",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701179": [
+32.5,
+"CS2",
+"L1seYoung",
+"MAPS 1-2 Kills",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701180": [
+28.5,
+"CS2",
+"dav1g",
+"MAPS 1-2 Kills",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701181": [
+26.5,
+"CS2",
+"alex",
+"MAPS 1-2 Kills",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701182": [
+27.5,
+"CS2",
+"mopoz",
+"MAPS 1-2 Kills",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701183": [
+30.0,
+"CS2",
+"sausol",
+"MAPS 1-2 Kills",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701184": [
+27.0,
+"CS2",
+"Ag1l",
+"MAPS 1-2 Kills",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701185": [
+19.0,
+"CS2",
+"cptkurtka023",
+"MAPS 1-2 Headshots",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701186": [
+10.0,
+"CS2",
+"headtr1ck",
+"MAPS 1-2 Headshots",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701187": [
+15.5,
+"CS2",
+"zeRRoFIX",
+"MAPS 1-2 Headshots",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701188": [
+14.5,
+"CS2",
+"3ippoch",
+"MAPS 1-2 Headshots",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701189": [
+19.5,
+"CS2",
+"L1seYoung",
+"MAPS 1-2 Headshots",
+"Inner Circle",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701190": [
+11.5,
+"CS2",
+"dav1g",
+"MAPS 1-2 Headshots",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701191": [
+13.5,
+"CS2",
+"alex",
+"MAPS 1-2 Headshots",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701192": [
+15.5,
+"CS2",
+"mopoz",
+"MAPS 1-2 Headshots",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701193": [
+16.5,
+"CS2",
+"sausol",
+"MAPS 1-2 Headshots",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18701194": [
+15.0,
+"CS2",
+"Ag1l",
+"MAPS 1-2 Headshots",
+"KOI",
+"2027-01-02T08:00:00.000-05:00"
+],
+"18728977": [
+25.5,
+"CS2",
+"gafolo",
+"MAPS 1-2 Kills",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728978": [
+31.5,
+"CS2",
+"koala",
+"MAPS 1-2 Kills",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728980": [
+28.5,
+"CS2",
+"maxxkor",
+"MAPS 1-2 Kills",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728981": [
+30.5,
+"CS2",
+"rdnzao",
+"MAPS 1-2 Kills",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728982": [
+32.5,
+"CS2",
+"doc",
+"MAPS 1-2 Kills",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728983": [
+12.5,
+"CS2",
+"gafolo",
+"MAPS 1-2 Headshots",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728984": [
+14.5,
+"CS2",
+"koala",
+"MAPS 1-2 Headshots",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728985": [
+9.5,
+"CS2",
+"maxxkor",
+"MAPS 1-2 Headshots",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728986": [
+16.5,
+"CS2",
+"rdnzao",
+"MAPS 1-2 Headshots",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18728987": [
+16.5,
+"CS2",
+"doc",
+"MAPS 1-2 Headshots",
+"DENDELE",
+"2027-01-02T10:00:00.000-05:00"
+],
+"18701195": [
+23.5,
+"CS2",
+"fear",
+"MAPS 1-2 Kills",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701196": [
+31.0,
+"CS2",
+"jambo",
+"MAPS 1-2 Kills",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701197": [
+30.5,
+"CS2",
+"jackasmo",
+"MAPS 1-2 Kills",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701198": [
+31.5,
+"CS2",
+"cairne",
+"MAPS 1-2 Kills",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701199": [
+30.0,
+"CS2",
+"mazay",
+"MAPS 1-2 Kills",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701200": [
+24.5,
+"CS2",
+"dex",
+"MAPS 1-2 Kills",
+"Johnny Speeds",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701201": [
+21.0,
+"CS2",
+"hampus",
+"MAPS 1-2 Kills",
+"Johnny Speeds",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701202": [
+28.0,
+"CS2",
+"draken",
+"MAPS 1-2 Kills",
+"Johnny Speeds",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701203": [
+23.5,
+"CS2",
+"Svedjehed",
+"MAPS 1-2 Kills",
+"Johnny Speeds",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701204": [
+27.0,
+"CS2",
+"bsover",
+"MAPS 1-2 Kills",
+"Johnny Speeds",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701205": [
+11.5,
+"CS2",
+"fear",
+"MAPS 1-2 Headshots",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701206": [
+11.5,
+"CS2",
+"jambo",
+"MAPS 1-2 Headshots",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701207": [
+18.5,
+"CS2",
+"jackasmo",
+"MAPS 1-2 Headshots",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701208": [
+16.5,
+"CS2",
+"cairne",
+"MAPS 1-2 Headshots",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18701209": [
+17.5,
+"CS2",
+"mazay",
+"MAPS 1-2 Headshots",
+"fnatic",
+"2027-01-02T11:00:00.000-05:00"
+],
+"18728988": [
+29.5,
+"CS2",
+"tom1jed",
+"MAPS 1-2 Kills",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728989": [
+31.5,
+"CS2",
+"abizz",
+"MAPS 1-2 Kills",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728990": [
+27.5,
+"CS2",
+"naz",
+"MAPS 1-2 Kills",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728991": [
+30.5,
+"CS2",
+"guty",
+"MAPS 1-2 Kills",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728992": [
+29.5,
+"CS2",
+"atarax1a",
+"MAPS 1-2 Kills",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728993": [
+19.5,
+"CS2",
+"tom1jed",
+"MAPS 1-2 Headshots",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728994": [
+17.5,
+"CS2",
+"abizz",
+"MAPS 1-2 Headshots",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728995": [
+18.0,
+"CS2",
+"naz",
+"MAPS 1-2 Headshots",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728996": [
+18.5,
+"CS2",
+"guty",
+"MAPS 1-2 Headshots",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
+],
+"18728997": [
 10.5,
-"SOCCER",
-"Koen Casteels",
-"Goalie Fantasy Score",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"CS2",
+"atarax1a",
+"MAPS 1-2 Headshots",
+"ShindeN",
+"2027-01-02T13:00:00.000-05:00"
 ],
-"18571722": [
+"18701216": [
+29.5,
+"CS2",
+"mir",
+"MAPS 1-2 Kills",
+"Virtus.pro",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701217": [
+31.5,
+"CS2",
+"b1sT",
+"MAPS 1-2 Kills",
+"Virtus.Pro",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701218": [
+29.5,
+"CS2",
+"tO0RO",
+"MAPS 1-2 Kills",
+"Virtus.Pro",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701219": [
+28.5,
+"CS2",
+"AquaRS",
+"MAPS 1-2 Kills",
+"Virtus.pro",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701220": [
+31.5,
+"CS2",
+"pleynnn",
+"MAPS 1-2 Kills",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701221": [
+27.0,
+"CS2",
+"DAN9ARMATURA",
+"MAPS 1-2 Kills",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701222": [
+30.5,
+"CS2",
+"SquEzxc",
+"MAPS 1-2 Kills",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701223": [
+26.5,
+"CS2",
+"tw1sterzaza",
+"MAPS 1-2 Kills",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701224": [
+28.5,
+"CS2",
+"synyx",
+"MAPS 1-2 Kills",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701226": [
+16.0,
+"CS2",
+"mir",
+"MAPS 1-2 Headshots",
+"Virtus.pro",
+"2027-01-02T14:00:00.000-05:00"
+],
+"18701227": [
 9.5,
-"SOCCER",
-"Musa Barrow",
-"Outfield Fantasy Score",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"CS2",
+"b1sT",
+"MAPS 1-2 Headshots",
+"Virtus.Pro",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18699740": [
-9.5,
-"SOCCER",
-"Anthony Moris",
-"Goalie Fantasy Score",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701228": [
+18.0,
+"CS2",
+"tO0RO",
+"MAPS 1-2 Headshots",
+"Virtus.Pro",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18571770": [
-8.5,
-"SOCCER",
-"Kiki Kouyaté",
-"Clearances",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701229": [
+18.5,
+"CS2",
+"AquaRS",
+"MAPS 1-2 Headshots",
+"Virtus.pro",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18722276": [
-4.5,
-"SOCCER",
-"Nacho",
-"Clearances",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18701230": [
+17.5,
+"CS2",
+"pleynnn",
+"MAPS 1-2 Headshots",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18557100": [
-3.5,
-"SOCCER",
-"Tijjani Reijnders",
-"Shots",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18701231": [
+14.5,
+"CS2",
+"DAN9ARMATURA",
+"MAPS 1-2 Headshots",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18571727": [
-3.5,
-"SOCCER",
-"Musa Barrow",
-"Crosses",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701232": [
+10.5,
+"CS2",
+"SquEzxc",
+"MAPS 1-2 Headshots",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18571748": [
-3.5,
-"SOCCER",
-"Angelo Fulgini",
-"Attempted Dribbles",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701233": [
+14.5,
+"CS2",
+"tw1sterzaza",
+"MAPS 1-2 Headshots",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18699734": [
-3.5,
-"SOCCER",
-"Anthony Moris",
-"Goalie Saves",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18701234": [
+15.5,
+"CS2",
+"synyx",
+"MAPS 1-2 Headshots",
+"LUNTIKI",
+"2027-01-02T14:00:00.000-05:00"
 ],
-"18557148": [
-3.0,
-"SOCCER",
-"Mateo Retegui",
-"Shots",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18728998": [
+29.5,
+"CS2",
+"VINI",
+"MAPS 1-2 Kills",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18571698": [
-3.0,
-"SOCCER",
-"Musab Al Juwayr",
-"Shots Assisted",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18728999": [
+31.5,
+"CS2",
+"saadzin",
+"MAPS 1-2 Kills",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18571741": [
-2.5,
-"SOCCER",
-"Tijjani Reijnders",
-"Attempted Dribbles",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18729000": [
+29.5,
+"CS2",
+"decenty",
+"MAPS 1-2 Kills",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18699733": [
-2.5,
-"SOCCER",
-"Koen Casteels",
-"Goalie Saves",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18729001": [
+28.5,
+"CS2",
+"felps",
+"MAPS 1-2 Kills",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18571683": [
-2.0,
-"SOCCER",
-"Julián Quiñones",
-"Attempted Dribbles",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18729002": [
+28.5,
+"CS2",
+"tomate",
+"MAPS 1-2 Kills",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18571689": [
-1.5,
-"SOCCER",
-"Julián Quiñones",
-"Shots Assisted",
-"Qadsiah",
-"2027-01-02T11:30:00.000-05:00"
+"18729003": [
+13.5,
+"CS2",
+"VINI",
+"MAPS 1-2 Headshots",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
 ],
-"18571754": [
-1.5,
-"SOCCER",
-"Joshua King",
-"Attempted Dribbles",
-"Khaleej",
-"2027-01-02T11:30:00.000-05:00"
+"18729004": [
+11.0,
+"CS2",
+"saadzin",
+"MAPS 1-2 Headshots",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
+],
+"18729005": [
+16.5,
+"CS2",
+"decenty",
+"MAPS 1-2 Headshots",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
+],
+"18729006": [
+14.5,
+"CS2",
+"felps",
+"MAPS 1-2 Headshots",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
+],
+"18729007": [
+14.5,
+"CS2",
+"tomate",
+"MAPS 1-2 Headshots",
+"Imperial",
+"2027-01-02T16:00:00.000-05:00"
+],
+"18729008": [
+27.5,
+"CS2",
+"N1ssim",
+"MAPS 1-2 Kills",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729009": [
+28.5,
+"CS2",
+"biguzera",
+"MAPS 1-2 Kills",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729010": [
+28.5,
+"CS2",
+"Rkzinho",
+"MAPS 1-2 Kills",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729011": [
+30.5,
+"CS2",
+"snow",
+"MAPS 1-2 Kills",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729012": [
+31.5,
+"CS2",
+"gtw",
+"MAPS 1-2 Kills",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729013": [
+13.5,
+"CS2",
+"N1ssim",
+"MAPS 1-2 Headshots",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729015": [
+17.5,
+"CS2",
+"Rkzinho",
+"MAPS 1-2 Headshots",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729016": [
+15.5,
+"CS2",
+"snow",
+"MAPS 1-2 Headshots",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
+],
+"18729017": [
+18.5,
+"CS2",
+"gtw",
+"MAPS 1-2 Headshots",
+"paiN",
+"2027-01-02T19:00:00.000-05:00"
 ]
 }
